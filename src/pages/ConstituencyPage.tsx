@@ -6,6 +6,7 @@ import MapView from '../components/MapView'
 import { AgeChart, GenderChart } from '../components/Charts'
 import BoothTable from '../components/BoothTable'
 import BoothCard from '../components/BoothCard'
+import BoothMap, { loadBoothPoints } from '../components/BoothMap'
 import { fmt, loadAcsGeo, loadConstituency, loadState, pct, titleCase } from '../data'
 import { useAsync } from '../useAsync'
 import IssuesPanel from '../panels/IssuesPanel'
@@ -33,6 +34,7 @@ export default function ConstituencyPage() {
   const geoAll = useAsync(loadAcsGeo, [])
   const hasData = st.data?.constituencies.some(c => c.ac_no === acNo)
   const cd = useAsync(() => (hasData ? loadConstituency(acNo) : Promise.resolve(undefined)), [acNo, hasData])
+  const pts = useAsync(() => (hasData ? loadBoothPoints(acNo) : Promise.resolve(null)), [acNo, hasData])
   const feat = geoAll.data?.features.find(f => f.properties.ac_no === acNo)
   const geo = useMemo(() => feat && { type: 'FeatureCollection' as const, features: [feat] }, [feat])
   if (st.error || geoAll.error) return <div className="err">Failed to load: {st.error || geoAll.error}</div>
@@ -106,6 +108,11 @@ export default function ConstituencyPage() {
             <section className="card"><h2>Age profile</h2><AgeChart c={o} /><p className="muted small">Age unknown/unreadable: {fmt(o.age.unknown)}</p></section>
             <section className="card"><h2>Gender split</h2><GenderChart c={o} /><p className="muted small">Gender from OCR of each roll entry; printed cover totals: men {fmt(c.printed.male)}, women {fmt(c.printed.female)}, third {fmt(c.printed.third)}.</p></section>
           </div>
+          <section className="card">
+            <h2>Booth map</h2>
+            {geo && pts.data ? <BoothMap geo={geo} booths={c.booths} points={pts.data} onSelect={pn => nav(`/ac/${acNo}/booth/${pn}`)} />
+              : pts.data === null ? <p className="nodata-msg">Booth locations are not available for this seat yet.</p> : <div className="loading">Loading booth locations…</div>}
+          </section>
           <section className="card">
             <h2>Booths</h2>
             <BoothTable booths={c.booths} onOpen={pn => nav(`/ac/${acNo}/booth/${pn}`)} />

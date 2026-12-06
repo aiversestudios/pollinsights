@@ -1,0 +1,151 @@
+{
+ "seats": {
+  "2": {
+   "building": 4,
+   "locality": 194,
+   "area": 30,
+   "seat": 7
+  },
+  "3": {
+   "building": 12,
+   "locality": 171,
+   "area": 44,
+   "seat": 2
+  },
+  "4": {
+   "building": 128,
+   "locality": 159,
+   "area": 12,
+   "seat": 0
+  },
+  "43": {
+   "building": 13,
+   "locality": 337,
+   "area": 207,
+   "seat": 44
+  },
+  "44": {
+   "building": 47,
+   "locality": 341,
+   "area": 30,
+   "seat": 0
+  },
+  "45": {
+   "building": 100,
+   "locality": 259,
+   "area": 233,
+   "seat": 0
+  },
+  "46": {
+   "building": 50,
+   "locality": 248,
+   "area": 119,
+   "seat": 0
+  },
+  "47": {
+   "building": 116,
+   "locality": 160,
+   "area": 106,
+   "seat": 32
+  },
+  "57": {
+   "building": 99,
+   "locality": 167,
+   "area": 7,
+   "seat": 1
+  },
+  "58": {
+   "building": 44,
+   "locality": 200,
+   "area": 56,
+   "seat": 0
+  },
+  "59": {
+   "building": 58,
+   "locality": 132,
+   "area": 4,
+   "seat": 42
+  },
+  "60": {
+   "building": 17,
+   "locality": 87,
+   "area": 19,
+   "seat": 122
+  },
+  "61": {
+   "building": 10,
+   "locality": 96,
+   "area": 172,
+   "seat": 129
+  },
+  "62": {
+   "building": 0,
+   "locality": 54,
+   "area": 55,
+   "seat": 120
+  },
+  "63": {
+   "building": 47,
+   "locality": 218,
+   "area": 11,
+   "seat": 0
+  },
+  "64": {
+   "building": 23,
+   "locality": 185,
+   "area": 105,
+   "seat": 3
+  },
+  "65": {
+   "building": 12,
+   "locality": 144,
+   "area": 34,
+   "seat": 45
+  },
+  "66": {
+   "building": 3,
+   "locality": 62,
+   "area": 133,
+   "seat": 0
+  },
+  "67": {
+   "building": 3,
+   "locality": 157,
+   "area": 71,
+   "seat": 82
+  },
+  "68": {
+   "building": 15,
+   "locality": 182,
+   "area": 56,
+   "seat": 79
+  },
+  "69": {
+   "building": 35,
+   "locality": 212,
+   "area": 28,
+   "seat": 6
+  },
+  "70": {
+   "building": 46,
+   "locality": 155,
+   "area": 19,
+   "seat": 0
+  },
+  "71": {
+   "building": 37,
+   "locality": 153,
+   "area": 41,
+   "seat": 1
+  }
+ },
+ "total": {
+  "building": 919,
+  "locality": 4073,
+  "area": 1592,
+  "seat": 715
+ },
+ "booths": 7299,
+ "generated_at": "2026-12-06T23:02+0530",
+ "method": "Approximate map positions for polling stations (booths) of our 23 seats.\n\nSource text: the PUBLIC polling-station name/address/town/police-station printed on each roll cover (already in\npublic/data/constituencies/<ac>.json). No voter data is read or written.\n\nGeocoding (all OpenStreetMap data, (c) OpenStreetMap contributors, ODbL):\n  1. Overpass API: one request per seat downloads named places (village/hamlet/suburb/neighbourhood/locality)\n     and named schools/colleges/halls/offices inside the seat's bounding box; cached in geo-src/osm_places/.\n     Station names are matched to these offline with a transliteration-tolerant key\n     (palle/pally/palli, pet/peta, guda/gudem, doubled letters, vowels ...).\n  2. Nominatim search (https://nominatim.org) for names still unmatched: one request per ~1.1 s, identifying\n     User-Agent, bounded to the seat's bounding box, every answer cached in geo-src/geocode_cache.json.\nA point is accepted only if it lies inside the seat boundary (DataMeet AC polygon, ~600 m buffer).\n\nPrecision of each booth point (best first):\n  building  - the polling-station building itself (school / hall / office) was found in OSM\n  locality  - the colony / village / basti named in the station name or address was found\n  area      - only the wider area (town / police-station / post-office area) was found\n  seat      - nothing matched; placed near the seat's interior point\nBooths that share a point are spread on a small spiral (about 40-120 m) so each dot is clickable. Positions are\napproximate and for an overview map only."
+}
