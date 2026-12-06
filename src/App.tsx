@@ -19,6 +19,7 @@ export default function App() {
           <Route path="/issues" element={<ScopePanelPage kind="issues" />} />
           <Route path="/promises" element={<ScopePanelPage kind="promises" />} />
           <Route path="/roadmap" element={<ScopePanelPage kind="roadmap" />} />
+          <Route path="/talking" element={<ScopePanelPage kind="talking" />} />
           <Route path="/jobs" element={<ScopePanelPage kind="jobs" />} />
           <Route path="/d/:slug/jobs" element={<ScopePanelPage kind="jobs" />} />
           <Route path="/d/:slug" element={<DistrictPage />} />

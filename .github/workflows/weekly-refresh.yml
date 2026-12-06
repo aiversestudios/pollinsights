@@ -36,6 +36,11 @@ jobs:
           TZ: Asia/Kolkata
         run: python pipeline/news_weekly.py --backfill "${{ github.event.inputs.backfill || '0' }}" --sleep 1.0
 
+      - name: Rebuild talking points from the refreshed data (deterministic, stdlib only)
+        env:
+          TZ: Asia/Kolkata
+        run: python pipeline/build_talking_points.py
+
       - name: Privacy check (aggregates only)
         run: python pipeline/privacy.py public/data
 
@@ -43,11 +48,11 @@ jobs:
         run: |
           git config user.name "poll-insights-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add public/data/issues
+          git add public/data/issues public/data/talking_points
           if git diff --cached --quiet; then
             echo "No changes to commit"
           else
-            git commit -m "Weekly news refresh $(TZ=Asia/Kolkata date +%G-W%V)"
+            git commit -m "Weekly news + talking points refresh $(TZ=Asia/Kolkata date +%G-W%V)"
             git push
           fi
 

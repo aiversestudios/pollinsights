@@ -12,12 +12,13 @@ import IssuesPanel from '../panels/IssuesPanel'
 import PromisesPanel from '../panels/PromisesPanel'
 import RoadmapPanel from '../panels/RoadmapPanel'
 import JobsPanel from '../panels/JobsPanel'
+import TalkingPointsPanel from '../panels/TalkingPointsPanel'
 
-const TABS = [
+const TABS: { id: string; label: string; soon?: string }[] = [
   { id: 'overview', label: 'Voters & Booths' },
   { id: 'promises', label: 'Promises vs Delivery' },
   { id: 'issues', label: 'Issues & Trends' },
-  { id: 'talking', label: 'Talking Points', soon: 'Sourced speech drafts and booth-worker talking-point cards built from the promise gap, current issues and the booth audience profile.' },
+  { id: 'talking', label: 'Talking Points' },
   { id: 'roadmap', label: 'Roadmap (If Given Power)' },
   { id: 'jobs', label: 'Jobs (Booth to State)' },
 ]
@@ -87,6 +88,7 @@ export default function ConstituencyPage() {
       {tab === 'issues' && <IssuesPanel ac={acNo} seatName={titleCase(c.name)} />}
       {tab === 'roadmap' && <RoadmapPanel ac={acNo} seatName={titleCase(c.name)} />}
       {tab === 'jobs' && <JobsPanel ac={acNo} />}
+      {tab === 'talking' && <TalkingPointsPanel ac={acNo} seatName={titleCase(c.name)} />}
       {tab === 'overview' && (
         <>
           <div className="stats wide">
@@ -110,7 +112,7 @@ export default function ConstituencyPage() {
           </section>
         </>
       )}
-      {booth && <BoothCard b={booth} onClose={() => nav(`/ac/${acNo}`)} />}
+      {booth && <BoothCard ac={acNo} b={booth} onClose={() => nav(`/ac/${acNo}`)} />}
     </>
   )
 }

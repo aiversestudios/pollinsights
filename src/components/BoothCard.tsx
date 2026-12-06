@@ -2,8 +2,9 @@ import type { Booth } from '../types'
 import { fmt, pct } from '../data'
 import Stat from './Stat'
 import { AgeChart } from './Charts'
+import BoothWorkerCard from './BoothWorkerCard'
 
-export default function BoothCard({ b, onClose }: { b: Booth; onClose: () => void }) {
+export default function BoothCard({ ac, b, onClose }: { ac: number; b: Booth; onClose: () => void }) {
   const o = b.ocr
   return (
     <div className="drawer-bg" onClick={onClose}>
@@ -25,7 +26,8 @@ export default function BoothCard({ b, onClose }: { b: Booth; onClose: () => voi
         </div>
         <h3>Age profile</h3>
         <AgeChart c={o} />
-        <p className="muted small">Printed cover split: men {fmt(b.printed.male)}, women {fmt(b.printed.female)}, third {fmt(b.printed.third)}. Talking-point cards for this booth arrive in phase 2.</p>
+        <p className="muted small">Printed cover split: men {fmt(b.printed.male)}, women {fmt(b.printed.female)}, third {fmt(b.printed.third)}.</p>
+        <BoothWorkerCard ac={ac} part={b.part_no} />
       </aside>
     </div>
   )

@@ -1,4 +1,4 @@
-# Telangana Poll Insights — phase 2
+# Telangana Poll Insights — phase 3
 
 Dark-theme React + Vite (TypeScript) app with a drill-down map of Telangana:
 
@@ -33,7 +33,7 @@ Tabs now live (state level: top tab bar; seat level: `#/ac/<n>/t/<tab>`):
 | Jobs (Booth to State) | `#/jobs`, `#/d/<slug>/jobs`, `#/ac/<n>/t/jobs` | `public/data/jobs.json`, `public/data/jobs/<ac>.json` |
 | Big Government Ventures | `#/ventures`, `#/d/<slug>/ventures` | `public/data/ventures.json` |
 
-Talking Points stays a phase-3 placeholder. Every panel handles a missing or partial file (shows an explicit
+Talking Points is live since phase 3 (see below). Every panel handles a missing or partial file (shows an explicit
 "not available yet" message, never invented numbers).
 
 ### Weekly news pipeline — `pipeline/news_weekly.py` (stdlib only)
@@ -150,3 +150,25 @@ npm run preview   # or serve dist/ with any static server
 ```
 `vite.config.ts` uses `base: './'` and the app uses hash routing (`#/d/hyderabad`, `#/ac/61/booth/12`), so `dist/`
 works at a root GitHub Pages site (e.g. `pollinsights.github.io`) or under any sub-path without rewrites.
+
+## Phase 3 — Talking Points engine
+Routes: `#/talking` (state) and `#/ac/<n>/t/talking` (seat); every booth drawer (`#/ac/<n>/booth/<part>`) has a worker card.
+
+`pipeline/build_talking_points.py` (stdlib only, deterministic) reads only `public/data` and writes
+`public/data/talking_points/state.json` and `public/data/talking_points/<ac_no>.json`. It runs in the weekly workflow right
+after `news_weekly.py`. Telugu/Hindi labels live in `pipeline/tp_i18n.py`.
+
+Per seat:
+- **Speech outline**: opening on the seat's most-reported issue this week (headline links; falls back to the statewide issue when the
+  seat has no tagged headlines), 3 sourced points (pending local project, ruling-party promise gap, Musi where the seat is on the river,
+  jobs estimate), one **Proposal** commitment from the roadmap (horizon + cost or "internal review needed"), Golden Telangana closing.
+- **Languages**: English and Telugu for every seat; Hindi (Dakhni-friendly) for the Old City seats Charminar, Chandrayangutta,
+  Yakutpura, Bahadurpura, Karwan, Malakpet, Goshamahal and Nampally (language only).
+- **Audiences** (demographics only): youth & first-time voters, women, seniors; farmers for the Mancherial seats.
+- **Governance**: "sitting MLA / government" (finish or announce) and "opposition" (delivery gaps), plus delivered items to acknowledge.
+- **Do / Don't**: unverified items, opinion and partisan sources, overlapping costs, estimate labels, thin news signal.
+- **Booth worker cards**: 4 bullets chosen by booth shares vs seat averages + a door-to-door tip; templates per seat, booth totals only.
+
+Guards: a number check fails the build if any generated sentence contains a number that is not in the data files (or a template
+constant such as age bands and 100/365/1000-day horizons); Telugu/Hindi item labels fall back to English if their numbers no longer
+match the English source; the shared privacy guard runs on every file. Run: `python3 pipeline/build_talking_points.py`.

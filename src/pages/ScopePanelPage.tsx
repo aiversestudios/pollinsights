@@ -5,10 +5,11 @@ import IssuesPanel from '../panels/IssuesPanel'
 import PromisesPanel from '../panels/PromisesPanel'
 import RoadmapPanel from '../panels/RoadmapPanel'
 import JobsPanel from '../panels/JobsPanel'
+import TalkingPointsPanel from '../panels/TalkingPointsPanel'
 import { loadDistrictsGeo } from '../data'
 import { useAsync } from '../useAsync'
 
-const LABEL = { issues: 'Issues & Trends', promises: 'Promises vs Delivery', roadmap: 'Roadmap (If Given Power)', jobs: 'Jobs (Booth to State)' }
+const LABEL = { issues: 'Issues & Trends', promises: 'Promises vs Delivery', roadmap: 'Roadmap (If Given Power)', jobs: 'Jobs (Booth to State)', talking: 'Talking Points' }
 export default function ScopePanelPage({ kind }: { kind: keyof typeof LABEL }) {
   const { slug } = useParams()
   const dg = useAsync(loadDistrictsGeo, [])
@@ -22,6 +23,7 @@ export default function ScopePanelPage({ kind }: { kind: keyof typeof LABEL }) {
       {kind === 'promises' && <PromisesPanel />}
       {kind === 'roadmap' && <RoadmapPanel />}
       {kind === 'jobs' && <JobsPanel district={slug} />}
+      {kind === 'talking' && <TalkingPointsPanel />}
     </>
   )
 }

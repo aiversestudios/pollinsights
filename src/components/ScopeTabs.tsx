@@ -11,7 +11,7 @@ export default function ScopeTabs({ base }: { base: string }) {
       {isState && <NavLink to="/roadmap" className={cls}>Roadmap (If Given Power)</NavLink>}
       <NavLink to={`${b}/jobs`} className={cls}>Jobs (Booth to State)</NavLink>
       <NavLink to={`${b}/ventures`} className={cls}>Big Government Ventures</NavLink>
-      {isState && <span className="tabs-note muted small">Talking Points: phase 3</span>}
+      {isState && <NavLink to="/talking" className={cls}>Talking Points</NavLink>}
     </div>
   )
 }
