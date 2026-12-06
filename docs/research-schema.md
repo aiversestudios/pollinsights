@@ -45,10 +45,10 @@ File: `public/data/promises.json`. It is built from dated public sources. Rules:
 | `last_checked` | date | |
 | `note` | string? | Conflicting reports or caveats |
 
-### Roadmap (Hari's proposal, not a fact)
+### Roadmap (the aspirant's proposal, not a fact)
 | Field | Type | Notes |
 |---|---|---|
-| `label` | string | Always "Proposal (Hari's campaign roadmap) — not a government commitment". **Show it.** |
+| `label` | string | Always "Proposal (Aspirant's campaign roadmap) — not a government commitment". **Show it.** |
 | `horizon_days` | `100`\|`365`\|`1000` | Suggested bucket |
 | `rationale` | string | One line |
 | `cost.inr_crore` | number\|null | Only when a source gives a figure |

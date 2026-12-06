@@ -9,7 +9,7 @@ Rules:
 - Every fact and number comes from public/data (issues, promises, ventures, jobs, state, constituencies).
   A number check rejects any generated sentence containing a number that is not present in the data
   (or one of a few template constants such as age bands and roadmap horizons).
-- Roadmap / proposed-solution items are Hari's proposals and are always marked proposal=true.
+- Roadmap / proposed-solution items are the aspirant's proposals and are always marked proposal=true.
 - Audience variants use demographics only (age, gender, farm seats). No caste / religion / community.
 - Aggregates only: booth cards use booth-level totals; the shared privacy guard runs on every file.
 Run after pipeline/news_weekly.py:  python3 pipeline/build_talking_points.py
@@ -733,7 +733,7 @@ def build_seat(cs, cfull):
     dos.append(L("Name the source and date whenever you quote a figure — every point below lists its links.",
                  "ఏ అంకె చెప్పినా మూలం, తేదీ చెప్పండి – ప్రతి అంశం కింద లింకులు ఉన్నాయి.",
                  "कोई भी आँकड़ा बोलें तो स्रोत और तारीख़ बताएँ – हर बिंदु के नीचे लिंक हैं।"))
-    dos.append(L("Call roadmap items 'our proposal' — they are Hari's campaign roadmap, not government commitments.",
+    dos.append(L("Call roadmap items 'our proposal' — they are the aspirant's campaign roadmap, not government commitments.",
                  "రోడ్‌మ్యాప్ అంశాలను 'మా ప్రతిపాదన' అనే చెప్పండి – అవి ప్రభుత్వ హామీలు కావు.",
                  "रोडमैप की बातों को 'हमारा प्रस्ताव' कहें – ये सरकारी वादे नहीं हैं।"))
     if ack:

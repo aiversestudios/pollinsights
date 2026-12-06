@@ -2,7 +2,7 @@
  "schema_version": 1,
  "generated_at": "2026-12-06",
  "phase": 2,
- "note": "Manifesto promises from the 2023 Telangana Assembly election (INC, BRS, BJP) and pending local projects for our 23 seats. Every item has at least one dated source. Delivery status is tracked only for the ruling party (INC, in government since 7 Dec 2023). 'roadmap' blocks are Hari's campaign proposals, not government commitments. Costs appear only where a source gives a figure; otherwise 'Cost: internal review needed'.",
+ "note": "Manifesto promises from the 2023 Telangana Assembly election (INC, BRS, BJP) and pending local projects for our 23 seats. Every item has at least one dated source. Delivery status is tracked only for the ruling party (INC, in government since 7 Dec 2023). 'roadmap' blocks are the aspirant's campaign proposals, not government commitments. Costs appear only where a source gives a figure; otherwise 'Cost: internal review needed'.",
  "ethics": "Community-specific items (caste, religion or community-based schemes, quotas, caste census, UCC) are deliberately left out of this dataset under the project's no-caste/no-religion rule.",
  "status_values": [
   "delivered",
@@ -88,7 +88,7 @@
     "last_checked": "2026-12-06"
    },
    "roadmap": {
-    "label": "Proposal (Hari's campaign roadmap) — not a government commitment",
+    "label": "Proposal (Aspirant's campaign roadmap) — not a government commitment",
     "horizon_days": 365,
     "rationale": "Needs a recurring budget line, a clear eligibility rule and a beneficiary database. A full financial year allows a costed, phased launch rather than an announcement.",
     "cost": {
@@ -149,7 +149,7 @@
     "last_checked": "2026-12-06"
    },
    "roadmap": {
-    "label": "Proposal (Hari's campaign roadmap) — not a government commitment",
+    "label": "Proposal (Aspirant's campaign roadmap) — not a government commitment",
     "horizon_days": 100,
     "rationale": "Scheme machinery already exists. Widening the eligibility rules is an administrative decision that can be taken early.",
     "cost": {
@@ -260,7 +260,7 @@
     "last_checked": "2026-12-06"
    },
    "roadmap": {
-    "label": "Proposal (Hari's campaign roadmap) — not a government commitment",
+    "label": "Proposal (Aspirant's campaign roadmap) — not a government commitment",
     "horizon_days": 365,
     "rationale": "Raising the rate from ₹12,000 to ₹15,000 and adding a tenant-farmer channel needs a tenancy registry and a budget allocation. That fits one crop year.",
     "cost": {
@@ -316,7 +316,7 @@
     "note": "Reports conflict on how far this scheme was rolled out. The status is 'partial' because the Feb 2025 payments are documented."
    },
    "roadmap": {
-    "label": "Proposal (Hari's campaign roadmap) — not a government commitment",
+    "label": "Proposal (Aspirant's campaign roadmap) — not a government commitment",
     "horizon_days": 100,
     "rationale": "The beneficiary list (5.79 lakh families) already exists from NREGS data, so payouts can resume quickly.",
     "cost": {
@@ -371,7 +371,7 @@
     "last_checked": "2026-12-06"
    },
    "roadmap": {
-    "label": "Proposal (Hari's campaign roadmap) — not a government commitment",
+    "label": "Proposal (Aspirant's campaign roadmap) — not a government commitment",
     "horizon_days": 100,
     "rationale": "Clearing pending dues is a cash-management step and is the first credibility test with farmers.",
     "cost": {
@@ -482,7 +482,7 @@
     "last_checked": "2026-12-06"
    },
    "roadmap": {
-    "label": "Proposal (Hari's campaign roadmap) — not a government commitment",
+    "label": "Proposal (Aspirant's campaign roadmap) — not a government commitment",
     "horizon_days": 1000,
     "rationale": "Construction of the remaining houses (about 5.8 lakh of the 8 lakh target) runs past one year. Monthly completion targets should be published booth-wise.",
     "cost": {
@@ -542,7 +542,7 @@
     "last_checked": "2026-12-06"
    },
    "roadmap": {
-    "label": "Proposal (Hari's campaign roadmap) — not a government commitment",
+    "label": "Proposal (Aspirant's campaign roadmap) — not a government commitment",
     "horizon_days": 365,
     "rationale": "Needs an agreed verification method for activists and land identification before allotment.",
     "cost": {
@@ -597,7 +597,7 @@
     "last_checked": "2026-12-06"
    },
    "roadmap": {
-    "label": "Proposal (Hari's campaign roadmap) — not a government commitment",
+    "label": "Proposal (Aspirant's campaign roadmap) — not a government commitment",
     "horizon_days": 365,
     "rationale": "Can start as a bank-partnered education credit guarantee for the next academic year. Product design and a guarantee fund are needed first.",
     "cost": {
@@ -653,7 +653,7 @@
     "note": "What is being built differs from the promise: one school per constituency, not one per mandal."
    },
    "roadmap": {
-    "label": "Proposal (Hari's campaign roadmap) — not a government commitment",
+    "label": "Proposal (Aspirant's campaign roadmap) — not a government commitment",
     "horizon_days": 1000,
     "rationale": "Construction and staffing of residential campuses is a multi-year effort. Prioritise seats with the highest share of voters aged 18–22.",
     "cost": {
@@ -719,7 +719,7 @@
     "last_checked": "2026-12-06"
    },
    "roadmap": {
-    "label": "Proposal (Hari's campaign roadmap) — not a government commitment",
+    "label": "Proposal (Aspirant's campaign roadmap) — not a government commitment",
     "horizon_days": 365,
     "rationale": "A rise from ₹2,016 to ₹4,000 for about 42 lakh beneficiaries is a large recurring cost. It needs a phased schedule and a budget line.",
     "cost": {
@@ -874,7 +874,7 @@
     "last_checked": "2026-12-06"
    },
    "roadmap": {
-    "label": "Proposal (Hari's campaign roadmap) — not a government commitment",
+    "label": "Proposal (Aspirant's campaign roadmap) — not a government commitment",
     "horizon_days": 365,
     "rationale": "Publish a binding annual job calendar with notification dates by department and fill sanctioned vacancies within the year.",
     "cost": {
@@ -923,7 +923,7 @@
     "last_checked": "2026-12-06"
    },
    "roadmap": {
-    "label": "Proposal (Hari's campaign roadmap) — not a government commitment",
+    "label": "Proposal (Aspirant's campaign roadmap) — not a government commitment",
     "horizon_days": 365,
     "rationale": "Link any allowance to skilling and apprenticeship enrolment, piloting first in youth-heavy booths.",
     "cost": {
@@ -972,7 +972,7 @@
     "last_checked": "2026-12-06"
    },
    "roadmap": {
-    "label": "Proposal (Hari's campaign roadmap) — not a government commitment",
+    "label": "Proposal (Aspirant's campaign roadmap) — not a government commitment",
     "horizon_days": 100,
     "rationale": "Notifying a crop insurance scheme, under PMFBY or a state scheme, must happen before the next season's sowing. Missing that window costs a full season.",
     "cost": {
@@ -1021,7 +1021,7 @@
     "last_checked": "2026-12-06"
    },
    "roadmap": {
-    "label": "Proposal (Hari's campaign roadmap) — not a government commitment",
+    "label": "Proposal (Aspirant's campaign roadmap) — not a government commitment",
     "horizon_days": 365,
     "rationale": "Needs an actuarial study and a fiscal impact statement before any commitment.",
     "cost": {
@@ -1066,7 +1066,7 @@
     "last_checked": "2026-12-06"
    },
    "roadmap": {
-    "label": "Proposal (Hari's campaign roadmap) — not a government commitment",
+    "label": "Proposal (Aspirant's campaign roadmap) — not a government commitment",
     "horizon_days": 365,
     "rationale": "Coal-belt jobs are at risk as four mines close by 2027-28 (see the Singareni local item). Worker-family education and skilling should be packaged with the new-mine plan.",
     "cost": {
@@ -1584,7 +1584,7 @@
     }
    ],
    "roadmap": {
-    "label": "Proposal (Hari's campaign roadmap) — not a government commitment",
+    "label": "Proposal (Aspirant's campaign roadmap) — not a government commitment",
     "horizon_days": 1000,
     "rationale": "Civil construction only begins in 2027. Track the 55 remaining properties, including heritage structures, and fair compensation.",
     "cost": {
@@ -1651,7 +1651,7 @@
     }
    ],
    "roadmap": {
-    "label": "Proposal (Hari's campaign roadmap) — not a government commitment",
+    "label": "Proposal (Aspirant's campaign roadmap) — not a government commitment",
     "horizon_days": 365,
     "rationale": "The first milestone is central approval and a funding agreement. Construction would follow over about 3 years.",
     "cost": {
@@ -1715,7 +1715,7 @@
     }
    ],
    "roadmap": {
-    "label": "Proposal (Hari's campaign roadmap) — not a government commitment",
+    "label": "Proposal (Aspirant's campaign roadmap) — not a government commitment",
     "horizon_days": 365,
     "rationale": "The structure is substantially built, so a funded push on girders can finish it within a year.",
     "cost": {
@@ -1788,7 +1788,7 @@
     }
    ],
    "roadmap": {
-    "label": "Proposal (Hari's campaign roadmap) — not a government commitment",
+    "label": "Proposal (Aspirant's campaign roadmap) — not a government commitment",
     "horizon_days": 1000,
     "rationale": "Pending defence land and airport-tunnel clearances put completion beyond one year.",
     "cost": {
@@ -1852,7 +1852,7 @@
     }
    ],
    "roadmap": {
-    "label": "Proposal (Hari's campaign roadmap) — not a government commitment",
+    "label": "Proposal (Aspirant's campaign roadmap) — not a government commitment",
     "horizon_days": 365,
     "rationale": "The contract is awarded, so the task is to monitor progress against its 24-month schedule.",
     "cost": {
@@ -1916,7 +1916,7 @@
     }
    ],
    "roadmap": {
-    "label": "Proposal (Hari's campaign roadmap) — not a government commitment",
+    "label": "Proposal (Aspirant's campaign roadmap) — not a government commitment",
     "horizon_days": 365,
     "rationale": "Track it against the Dec 2027 deadline and plan staffing early.",
     "cost": {
@@ -2028,7 +2028,7 @@
     }
    ],
    "roadmap": {
-    "label": "Proposal (Hari's campaign roadmap) — not a government commitment",
+    "label": "Proposal (Aspirant's campaign roadmap) — not a government commitment",
     "horizon_days": 1000,
     "rationale": "A large pipeline and treatment-plant project with a 2027 target. Ensure the last-mile distribution reaches deficit colonies.",
     "cost": {
@@ -2105,7 +2105,7 @@
     }
    ],
    "roadmap": {
-    "label": "Proposal (Hari's campaign roadmap) — not a government commitment",
+    "label": "Proposal (Aspirant's campaign roadmap) — not a government commitment",
     "horizon_days": 365,
     "rationale": "Proposal: re-sequence so sewage interception and STPs come first and resettlement is in place, consistent with 'renovation without destruction'.",
     "cost": {
@@ -2157,7 +2157,7 @@
     }
    ],
    "roadmap": {
-    "label": "Proposal (Hari's campaign roadmap) — not a government commitment",
+    "label": "Proposal (Aspirant's campaign roadmap) — not a government commitment",
     "horizon_days": 365,
     "rationale": "Depends on a Union decision and the court. The local role is to press for the merger and prepare GHMC service-takeover plans.",
     "cost": {
@@ -2204,7 +2204,7 @@
     }
    ],
    "roadmap": {
-    "label": "Proposal (Hari's campaign roadmap) — not a government commitment",
+    "label": "Proposal (Aspirant's campaign roadmap) — not a government commitment",
     "horizon_days": 365,
     "rationale": "Clearing land acquisition is the critical path.",
     "cost": {
@@ -2256,7 +2256,7 @@
     }
    ],
    "roadmap": {
-    "label": "Proposal (Hari's campaign roadmap) — not a government commitment",
+    "label": "Proposal (Aspirant's campaign roadmap) — not a government commitment",
     "horizon_days": 365,
     "rationale": "A government junior and degree college needs land and a sanction. Water and road gaps can be mapped booth-wise first.",
     "cost": {
@@ -2315,7 +2315,7 @@
     }
    ],
    "roadmap": {
-    "label": "Proposal (Hari's campaign roadmap) — not a government commitment",
+    "label": "Proposal (Aspirant's campaign roadmap) — not a government commitment",
     "horizon_days": 365,
     "rationale": "Finish before the next monsoon and publish the final alignment.",
     "cost": {
@@ -2368,7 +2368,7 @@
     }
    ],
    "roadmap": {
-    "label": "Proposal (Hari's campaign roadmap) — not a government commitment",
+    "label": "Proposal (Aspirant's campaign roadmap) — not a government commitment",
     "horizon_days": 1000,
     "rationale": "A large irrigation project. The first step is an independent status review and a funding decision.",
     "cost": {
@@ -2420,7 +2420,7 @@
     }
    ],
    "roadmap": {
-    "label": "Proposal (Hari's campaign roadmap) — not a government commitment",
+    "label": "Proposal (Aspirant's campaign roadmap) — not a government commitment",
     "horizon_days": 365,
     "rationale": "Regularising house plots on Singareni land and a skill centre are the most voter-visible items.",
     "cost": {
@@ -2484,7 +2484,7 @@
     }
    ],
    "roadmap": {
-    "label": "Proposal (Hari's campaign roadmap) — not a government commitment",
+    "label": "Proposal (Aspirant's campaign roadmap) — not a government commitment",
     "horizon_days": 1000,
     "rationale": "New mines take years to open. A worker transition and skilling plan for the Mancherial belt is needed meanwhile.",
     "cost": {

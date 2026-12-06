@@ -264,7 +264,7 @@ function SeatTalkingPoints({ ac, seatName }: { ac: number; seatName?: string }) 
             <button className="chip btn" onClick={() => window.print()}>🖨 Print</button>
           </div>
         </div>
-        <p className="muted small">Built offline from the data files only — every point lists its sources; roadmap items are <span className="proposal-badge">Proposal</span> (Hari’s campaign roadmap, not government commitments). Audience variants use age and gender only.{seat.old_city ? ' Hindi version provided for this Old City seat (language only).' : ''}</p>
+        <p className="muted small">Built offline from the data files only — every point lists its sources; roadmap items are <span className="proposal-badge">Proposal</span> (Aspirant's campaign roadmap, not government commitments). Audience variants use age and gender only.{seat.old_city ? ' Hindi version provided for this Old City seat (language only).' : ''}</p>
       </section>
 
       <section className="card tp-section">

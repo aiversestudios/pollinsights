@@ -51,7 +51,7 @@ export default function RoadmapPanel({ ac, seatName }: { ac?: number; seatName?:
       <section className="card roadmap-head">
         <div className="row between">
           <div><h2>Roadmap — If Given Power{ac ? ` · ${seatName}` : ''}</h2>
-            <div className="muted small">Hari's campaign proposals — pending promises, local projects and venture solutions — on a 1000-day delivery timeline. These are proposals, not government commitments. Costs are shown only where a sourced figure exists; everything else says “Cost: internal review needed”.</div></div>
+            <div className="muted small">The aspirant's campaign proposals — pending promises, local projects and venture solutions — on a 1000-day delivery timeline. These are proposals, not government commitments. Costs are shown only where a sourced figure exists; everything else says “Cost: internal review needed”.</div></div>
           <div className="row">
             {(['promise', 'venture', 'case', 'roadmap'] as const).filter(k => kindCount(k) > 0).map(k => (
               <label key={k} className="chip btn on-toggle"><input type="checkbox" checked={kinds[k]} onChange={e => setKinds({ ...kinds, [k]: e.target.checked })} /> {({ promise: 'Manifesto promises', venture: 'Venture proposals', case: 'Musi case study', roadmap: 'Local projects' })[k]} ({kindCount(k)})</label>

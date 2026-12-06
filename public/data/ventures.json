@@ -1,7 +1,7 @@
 {
   "status": "researched",
   "phase": 2,
-  "note": "Researched in phase 2. Every factual item carries a source {title, url, publisher, date}. 'proposed_solutions' are Hari's campaign proposals, not government commitments. Costs appear only where a source gives a figure; otherwise 'Cost: internal review needed'. 'our_position' on the Musi is Hari's stance, kept verbatim.",
+  "note": "Researched in phase 2. Every factual item carries a source {title, url, publisher, date}. 'proposed_solutions' are the aspirant's campaign proposals, not government commitments. Costs appear only where a source gives a figure; otherwise 'Cost: internal review needed'. 'our_position' on the Musi is the aspirant's stance, kept verbatim.",
   "card_fields": [
     "current_situation",
     "existing_schemes",
@@ -102,25 +102,25 @@
       ],
       "proposed_solutions": [
         {
-          "label": "Proposal (Hari's campaign position) — not a government commitment",
+          "label": "Proposal (Aspirant's campaign position) — not a government commitment",
           "text": "Publish a booth- and colony-level water-supply gap map for Hyderabad and Medchal seats and prioritise tanker-dependent colonies until Godavari Ph II/III is commissioned.",
           "horizon": "100d",
           "cost": "Cost: internal review needed"
         },
         {
-          "label": "Proposal (Hari's campaign position) — not a government commitment",
+          "label": "Proposal (Aspirant's campaign position) — not a government commitment",
           "text": "Set up a district leak-response and SCADA monitoring cell for Mission Bhagiratha with published repair-time standards.",
           "horizon": "365d",
           "cost": "Cost: internal review needed"
         },
         {
-          "label": "Proposal (Hari's campaign position) — not a government commitment",
+          "label": "Proposal (Aspirant's campaign position) — not a government commitment",
           "text": "Have an independent expert panel review the NDSA recommendations, with a public timeline and costing for the Kaleshwaram barrage rehabilitation.",
           "horizon": "365d",
           "cost": "Cost: internal review needed"
         },
         {
-          "label": "Proposal (Hari's campaign position) — not a government commitment",
+          "label": "Proposal (Aspirant's campaign position) — not a government commitment",
           "text": "Restore lakes through survey-first boundary fixing and in-place rehabilitation, consistent with 'renovation without destruction'.",
           "horizon": "1000d",
           "cost": "Cost: internal review needed"
@@ -298,19 +298,19 @@
       ],
       "proposed_solutions": [
         {
-          "label": "Proposal (Hari's campaign position) — not a government commitment",
+          "label": "Proposal (Aspirant's campaign position) — not a government commitment",
           "text": "Publish a project tracker for every pending flyover, RUB and corridor in our seats, with monthly progress.",
           "horizon": "100d",
           "cost": "Cost: internal review needed"
         },
         {
-          "label": "Proposal (Hari's campaign position) — not a government commitment",
+          "label": "Proposal (Aspirant's campaign position) — not a government commitment",
           "text": "Push for central approval of Metro II-B (JBS–Medchal), backed by booth-level commuter and youth data for the Medchal and Quthbullapur seats.",
           "horizon": "365d",
           "cost": "Cost: internal review needed"
         },
         {
-          "label": "Proposal (Hari's campaign position) — not a government commitment",
+          "label": "Proposal (Aspirant's campaign position) — not a government commitment",
           "text": "Last-mile feeder buses and walkability works around Old City Metro stations, with heritage-sensitive design.",
           "horizon": "1000d",
           "cost": "Cost: internal review needed"
@@ -439,19 +439,19 @@
       ],
       "proposed_solutions": [
         {
-          "label": "Proposal (Hari's campaign position) — not a government commitment",
+          "label": "Proposal (Aspirant's campaign position) — not a government commitment",
           "text": "Notify crop insurance (PMFBY or a state scheme) before the next sowing season, with the premium handled for small and marginal farmers.",
           "horizon": "100d",
           "cost": "Cost: internal review needed"
         },
         {
-          "label": "Proposal (Hari's campaign position) — not a government commitment",
+          "label": "Proposal (Aspirant's campaign position) — not a government commitment",
           "text": "Weather-index cover for rain-fed red-soil areas of the Southern Telangana Zone (610–850 mm rainfall).",
           "horizon": "365d",
           "cost": "Cost: internal review needed"
         },
         {
-          "label": "Proposal (Hari's campaign position) — not a government commitment",
+          "label": "Proposal (Aspirant's campaign position) — not a government commitment",
           "text": "Publish Aarogyasri hospital-wise claim and denial data by district.",
           "horizon": "365d",
           "cost": "Cost: internal review needed"
@@ -595,7 +595,7 @@
       ],
       "proposed_solutions": [
         {
-          "label": "Proposal (Hari's campaign position) — not a government commitment",
+          "label": "Proposal (Aspirant's campaign position) — not a government commitment",
           "text": "Zone-wise crop plans. Southern red-soil, low-rainfall zone (610–850 mm): millets, pulses and groundnut with drip irrigation and weather-index insurance. Northern zone: turmeric and soybean value chains (processing near Nizamabad and Jagtial). Central zone: cotton and chilli with soil-health-card-based nutrient advice. High Altitude & Tribal zone: horticulture and chillies through tribal FPOs.",
           "horizon": "365d",
           "cost": "Cost: internal review needed",
@@ -607,19 +607,19 @@
           }
         },
         {
-          "label": "Proposal (Hari's campaign position) — not a government commitment",
+          "label": "Proposal (Aspirant's campaign position) — not a government commitment",
           "text": "A tenant-farmer registry so Rythu Bharosa reaches actual cultivators.",
           "horizon": "365d",
           "cost": "Cost: internal review needed"
         },
         {
-          "label": "Proposal (Hari's campaign position) — not a government commitment",
+          "label": "Proposal (Aspirant's campaign position) — not a government commitment",
           "text": "Bonus and procurement dues paid within 30 days, with a public dashboard.",
           "horizon": "100d",
           "cost": "Cost: internal review needed"
         },
         {
-          "label": "Proposal (Hari's campaign position) — not a government commitment",
+          "label": "Proposal (Aspirant's campaign position) — not a government commitment",
           "text": "Soil testing at mandal level with an open soil map, linked to crop advice by soil type (red chalka, red loam, black cotton).",
           "horizon": "1000d",
           "cost": "Cost: internal review needed"
@@ -782,13 +782,13 @@
       ],
       "proposed_solutions": [
         {
-          "label": "Proposal (Hari's campaign position) — not a government commitment",
+          "label": "Proposal (Aspirant's campaign position) — not a government commitment",
           "text": "Rooftop solar for Gruha Jyothi households, starting with high-consumption urban booths, to cut the subsidy bill.",
           "horizon": "1000d",
           "cost": "Cost: internal review needed"
         },
         {
-          "label": "Proposal (Hari's campaign position) — not a government commitment",
+          "label": "Proposal (Aspirant's campaign position) — not a government commitment",
           "text": "A transparent slab rule for Gruha Jyothi (charge only the units above 200) and a 7-day complaint resolution standard.",
           "horizon": "100d",
           "cost": "Cost: internal review needed"
@@ -909,19 +909,19 @@
       ],
       "proposed_solutions": [
         {
-          "label": "Proposal (Hari's campaign position) — not a government commitment",
+          "label": "Proposal (Aspirant's campaign position) — not a government commitment",
           "text": "A coal-belt transition plan for Mancherial: skilling for mine-family youth (using our booth youth counts), and repurposing closed mine land for solar and industry.",
           "horizon": "1000d",
           "cost": "Cost: internal review needed"
         },
         {
-          "label": "Proposal (Hari's campaign position) — not a government commitment",
+          "label": "Proposal (Aspirant's campaign position) — not a government commitment",
           "text": "Coal washing and quality upgrades so lower-grade coal can still be sold.",
           "horizon": "1000d",
           "cost": "Cost: internal review needed"
         },
         {
-          "label": "Proposal (Hari's campaign position) — not a government commitment",
+          "label": "Proposal (Aspirant's campaign position) — not a government commitment",
           "text": "Fast-track statutory clearances for the 6 pending new-mine proposals.",
           "horizon": "365d",
           "cost": "Cost: internal review needed"
@@ -1031,13 +1031,13 @@
       ],
       "proposed_solutions": [
         {
-          "label": "Proposal (Hari's campaign position) — not a government commitment",
+          "label": "Proposal (Aspirant's campaign position) — not a government commitment",
           "text": "Skill hubs near booth clusters with the highest share of voters aged 18–35 (from our roll data), linked to YISU courses.",
           "horizon": "365d",
           "cost": "Cost: internal review needed"
         },
         {
-          "label": "Proposal (Hari's campaign position) — not a government commitment",
+          "label": "Proposal (Aspirant's campaign position) — not a government commitment",
           "text": "Launch Vidya Bharosa as a bank-backed education credit guarantee.",
           "horizon": "365d",
           "cost": "Cost: internal review needed"
@@ -1116,13 +1116,13 @@
       ],
       "proposed_solutions": [
         {
-          "label": "Proposal (Hari's campaign position) — not a government commitment",
+          "label": "Proposal (Aspirant's campaign position) — not a government commitment",
           "text": "Senior-citizen health camps and Aarogyasri enrolment drives in booths where over 15% of voters are 60+ (from our roll data).",
           "horizon": "100d",
           "cost": "Cost: internal review needed"
         },
         {
-          "label": "Proposal (Hari's campaign position) — not a government commitment",
+          "label": "Proposal (Aspirant's campaign position) — not a government commitment",
           "text": "Plan staffing and an equipment timeline for the new OGH now, so it opens fully staffed.",
           "horizon": "365d",
           "cost": "Cost: internal review needed"
@@ -1209,13 +1209,13 @@
       ],
       "proposed_solutions": [
         {
-          "label": "Proposal (Hari's campaign position) — not a government commitment",
+          "label": "Proposal (Aspirant's campaign position) — not a government commitment",
           "text": "In-situ redevelopment (rebuild where people live) instead of distant relocation, for river-bed and slum families.",
           "horizon": "1000d",
           "cost": "Cost: internal review needed"
         },
         {
-          "label": "Proposal (Hari's campaign position) — not a government commitment",
+          "label": "Proposal (Aspirant's campaign position) — not a government commitment",
           "text": "Publish the beneficiary list and construction stage of every Indiramma house, booth by booth.",
           "horizon": "100d",
           "cost": "Cost: internal review needed"
@@ -1331,13 +1331,13 @@
       ],
       "proposed_solutions": [
         {
-          "label": "Proposal (Hari's campaign position) — not a government commitment",
+          "label": "Proposal (Aspirant's campaign position) — not a government commitment",
           "text": "Colony-level flood hotspot list with a pre-monsoon desilting deadline (for example, 'this nala desilted before June'), published booth-wise.",
           "horizon": "100d",
           "cost": "Cost: internal review needed"
         },
         {
-          "label": "Proposal (Hari's campaign position) — not a government commitment",
+          "label": "Proposal (Aspirant's campaign position) — not a government commitment",
           "text": "Finish the remaining SNDP links and set up a single drainage authority for GHMC plus the ORR municipalities.",
           "horizon": "1000d",
           "cost": "Cost: internal review needed"
@@ -1454,7 +1454,7 @@
       ],
       "proposed_solutions": [
         {
-          "label": "Proposal (Hari's campaign position) — not a government commitment",
+          "label": "Proposal (Aspirant's campaign position) — not a government commitment",
           "text": "A booth-to-state jobs model (see the Jobs tab): estimate working-age job seekers per booth and match them to skilling and nearby industry.",
           "horizon": "365d",
           "cost": "Cost: internal review needed"
@@ -1503,10 +1503,10 @@
       "problem": "**Pollution and sewage:** Hyderabad generates about 2,752 MLD of sewage, and Telangana reports a 729.26 MLD treatment gap against installed capacity (Feb 2026). A 2019 CPCB report found 51% of the city's sewage reached the river untreated. **Flood risk:** the 28 Sep 1908 flood devastated the city along both banks. **Encroachment:** a 2018 revenue mapping counted about 8,000 structures on the former stream, about 400 on the riverbed itself. In 2024 the government counted 2,116 houses on the riverbed and 7,850 in the buffer zone.",
       "current_government_approach": "The **Musi Riverfront Development Project** (MRDP) was pitched with a reported overall cost of about ₹1.5 lakh crore, and the opposition questioned that figure. Revenue teams surveyed the river in Sep 2024 and marked houses 'RB-X' (riverbed extreme), which led to protests in Chaitanyapuri and Kothapet. **Demolitions began on 1 Oct 2024** at Musanagar, Shankar Nagar and Rasoolpura (Chaderghat). About 140 houses whose owners had agreed to move were demolished first, and 1,600 riverbed houses were served notices. The government set aside about **15,000 2BHK units** for resettlement, many 10–15 km away. Around 100 residents obtained High Court stays. On **2 Jul 2026** the Cabinet approved **Phase-1** (21 km from Himayatsagar/Osmansagar to Bapughat) at **₹7,345.12 crore**, excluding land acquisition, funded by a ₹4,500 crore ADB loan plus ₹2,845.12 crore from HMDA/TGIIC. Tenders drew bidders from 48 countries. Separately, 39 STPs (₹3,849.10 crore) were sanctioned under AMRUT 2.0, and Godavari water (2.5 TMC) is planned to restore flow.",
       "our_position": "Renovation does not need destruction — clean the river, rehabilitate in place, develop tourism, a modern Golden Telangana.",
-      "our_position_source": "Stance provided by Hari (campaign position, not a factual claim)",
+      "our_position_source": "Stance provided by the aspirant (campaign position, not a factual claim)",
       "proposed_solutions": [
         {
-          "label": "Proposal (Hari's campaign position) — not a government commitment",
+          "label": "Proposal (Aspirant's campaign position) — not a government commitment",
           "text": "Sewage first: intercept every nala outfall into the Musi and close the 729 MLD treatment gap before any riverfront construction. Publish STP-wise discharge quality monthly.",
           "horizon": "365d",
           "cost": "Cost: internal review needed",
@@ -1518,7 +1518,7 @@
           }
         },
         {
-          "label": "Proposal (Hari's campaign position) — not a government commitment",
+          "label": "Proposal (Aspirant's campaign position) — not a government commitment",
           "text": "Clean the river without demolition: desilting, removing solid waste and debris, and restoring wetlands at the edges within the existing channel.",
           "horizon": "100d",
           "cost": "Cost: internal review needed",
@@ -1530,7 +1530,7 @@
           }
         },
         {
-          "label": "Proposal (Hari's campaign position) — not a government commitment",
+          "label": "Proposal (Aspirant's campaign position) — not a government commitment",
           "text": "Rehabilitate people where they live: in-situ redevelopment or plots within 2–3 km for riverbed families (the demand residents told Frontline), applying the RFCTLARR Act 2013. No demolition before alternative housing is ready and accepted.",
           "horizon": "1000d",
           "cost": "Cost: internal review needed",
@@ -1542,7 +1542,7 @@
           }
         },
         {
-          "label": "Proposal (Hari's campaign position) — not a government commitment",
+          "label": "Proposal (Aspirant's campaign position) — not a government commitment",
           "text": "Make flood safety evidence-based: publish the surveyed FTL and buffer boundary and flood model before any marking, with an independent review of 'RB-X' markings that residents contest.",
           "horizon": "100d",
           "cost": "Cost: internal review needed",
@@ -1554,7 +1554,7 @@
           }
         },
         {
-          "label": "Proposal (Hari's campaign position) — not a government commitment",
+          "label": "Proposal (Aspirant's campaign position) — not a government commitment",
           "text": "Heritage and tourism: restore the Old City bridges (Puranapul and others) and riverside heritage as a walkable circuit linked to Charminar, as a showcase of a modern Golden Telangana.",
           "horizon": "1000d",
           "cost": "Cost: internal review needed",
@@ -1566,7 +1566,7 @@
           }
         },
         {
-          "label": "Proposal (Hari's campaign position) — not a government commitment",
+          "label": "Proposal (Aspirant's campaign position) — not a government commitment",
           "text": "Restore flow with Godavari water (2.5 TMC through the twin reservoirs) so the river runs with clean water, not just sewage.",
           "horizon": "1000d",
           "cost": "Cost: internal review needed",

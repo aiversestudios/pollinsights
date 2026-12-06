@@ -120,7 +120,7 @@ Featured case studies (pinned above the sector grid; linked from sectors via `"c
   "sources": []                         // [{ "title", "url", "date" }]
 }]
 ```
-`our_position` is Hari's stated campaign stance; every other field stays empty until backed by a source.
+`our_position` is the aspirant's stated campaign stance; every other field stays empty until backed by a source.
 
 Sectors: Water, Connectivity (roads, metro, rail, internet), Insurance, Farmers (plans by region / soil type),
 Electricity, Coal (Singareni / Mancherial belt), Education, Health, Housing, Urban infrastructure, Others.
