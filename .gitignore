@@ -1,0 +1,10 @@
+node_modules
+dist
+.venv
+geo-src
+*.log
+.DS_Store
+__pycache__/
+*.tmp
+# raw Udyam exports contain personal details — never commit (kept outside the repo in /workspace/telangana-jobs-src)
+*.xlsx

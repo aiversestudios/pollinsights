@@ -1,0 +1,2499 @@
+{
+ "schema_version": 1,
+ "generated_at": "2026-12-06",
+ "phase": 2,
+ "note": "Manifesto promises from the 2023 Telangana Assembly election (INC, BRS, BJP) and pending local projects for our 23 seats. Every item has at least one dated source. Delivery status is tracked only for the ruling party (INC, in government since 7 Dec 2023). 'roadmap' blocks are Hari's campaign proposals, not government commitments. Costs appear only where a source gives a figure; otherwise 'Cost: internal review needed'.",
+ "ethics": "Community-specific items (caste, religion or community-based schemes, quotas, caste census, UCC) are deliberately left out of this dataset under the project's no-caste/no-religion rule.",
+ "status_values": [
+  "delivered",
+  "partial",
+  "in_progress",
+  "stalled",
+  "not_started",
+  "unverified"
+ ],
+ "categories": [
+  "water",
+  "roads/connectivity",
+  "housing",
+  "jobs",
+  "health",
+  "education",
+  "farmers",
+  "power",
+  "welfare",
+  "women",
+  "urban",
+  "other"
+ ],
+ "parties": {
+  "INC": "Indian National Congress (ruling since Dec 2023)",
+  "BRS": "Bharat Rashtra Samithi",
+  "BJP": "Bharatiya Janata Party"
+ },
+ "promises": [
+  {
+   "id": "inc-mahalakshmi-2500",
+   "party": "INC",
+   "manifesto": "Abhaya Hastham (INC Telangana manifesto 2023)",
+   "group": "Six Guarantees › Mahalakshmi",
+   "text": "₹2,500 per month financial assistance to women.",
+   "category": "women",
+   "scope": "state",
+   "districts": [],
+   "ac_nos": [],
+   "sources": [
+    {
+     "title": "Congress Unveils 'Abhaya Hastham' Manifesto for Telangana",
+     "url": "https://www.deccanchronicle.com/nation/politics/171123/congress-unveils-6-guarantees-in-telangana-assembly-poll-manifesto.html",
+     "publisher": "Deccan Chronicle",
+     "date": "2023-11-17"
+    },
+    {
+     "title": "The Six Guarantees of the new government in Telangana",
+     "url": "https://telanganatoday.com/the-six-guarantees-of-the-new-government-in-telangana",
+     "publisher": "Telangana Today",
+     "date": "2023-12-08"
+    }
+   ],
+   "delivery": {
+    "status": "not_started",
+    "evidence_summary": "No payments have been made. Replying in the Legislative Council in March 2025, the Minister for Legislative Affairs said the existing Kalyana Lakshmi scheme would continue and did not address the ₹2,500 allowance. Reviews in Aug–Sep 2026 report the allowance has not been launched.",
+    "evidence_sources": [
+     {
+      "title": "Telangana Government Clarifies: No ₹2,500 for Women, Kalyana Lakshmi to Continue",
+      "url": "https://munsifdaily.com/telangana-no-2500-for-women-kalyana-lakshmi-to-continue/",
+      "publisher": "Munsif Daily",
+      "date": "2025-03-18"
+     },
+     {
+      "title": "Six Guarantees: 500 days, and Telangana still waits",
+      "url": "https://telanganatoday.com/six-guarantees-500-days-and-telangana-still-waits",
+      "publisher": "Telangana Today",
+      "date": "2025-04-19"
+     },
+     {
+      "title": "Promises kept, promises broken: How the Congress government in Telangana has fared",
+      "url": "https://thesouthfirst.com/opinion/promises-kept-promises-broken-how-the-congress-government-in-telangana-has-fared/",
+      "publisher": "The South First (opinion)",
+      "date": "2026-08-14"
+     },
+     {
+      "title": "Revanth Reddy government: A hundred has become a thousand—adding a zero!",
+      "url": "https://thesouthfirst.com/telangana/revanth-reddy-government-a-hundred-has-become-a-thousand-adding-a-zero/",
+      "publisher": "The South First (opinion/analysis)",
+      "date": "2026-09-05"
+     }
+    ],
+    "last_checked": "2026-12-06"
+   },
+   "roadmap": {
+    "label": "Proposal (Hari's campaign roadmap) — not a government commitment",
+    "horizon_days": 365,
+    "rationale": "Needs a recurring budget line, a clear eligibility rule and a beneficiary database. A full financial year allows a costed, phased launch rather than an announcement.",
+    "cost": {
+     "inr_crore": null,
+     "text": "Cost: internal review needed",
+     "basis": null,
+     "source": null
+    }
+   }
+  },
+  {
+   "id": "inc-mahalakshmi-lpg500",
+   "party": "INC",
+   "manifesto": "Abhaya Hastham (INC Telangana manifesto 2023)",
+   "group": "Six Guarantees › Mahalakshmi",
+   "text": "LPG cylinder at ₹500.",
+   "category": "welfare",
+   "scope": "state",
+   "districts": [],
+   "ac_nos": [],
+   "sources": [
+    {
+     "title": "Congress Unveils 'Abhaya Hastham' Manifesto for Telangana",
+     "url": "https://www.deccanchronicle.com/nation/politics/171123/congress-unveils-6-guarantees-in-telangana-assembly-poll-manifesto.html",
+     "publisher": "Deccan Chronicle",
+     "date": "2023-11-17"
+    },
+    {
+     "title": "The Six Guarantees of the new government in Telangana",
+     "url": "https://telanganatoday.com/the-six-guarantees-of-the-new-government-in-telangana",
+     "publisher": "Telangana Today",
+     "date": "2023-12-08"
+    }
+   ],
+   "delivery": {
+    "status": "partial",
+    "evidence_summary": "Launched on 27 Feb 2024. The government's Socio-Economic Outlook 2026 says the subsidised cylinder benefits 42.90 lakh eligible households. A Sep 2026 analysis puts this against roughly 90 lakh white-ration-card families, so coverage is restricted by eligibility conditions.",
+    "evidence_sources": [
+     {
+      "title": "CM Revanth Reddy launches 200 units of free electricity, LPG refills at Rs 500",
+      "url": "https://www.newindianexpress.com/states/telangana/2024/Feb/28/cm-revanth-reddy-launches-200-units-of-free-electricity-lpg-refills-at-rs-500",
+      "publisher": "The New Indian Express",
+      "date": "2024-02-28"
+     },
+     {
+      "title": "Telangana Socio-Economic Outlook 2026",
+      "url": "https://www.telangana.gov.in/wp-content/uploads/2026/08/Socio-Economic-Outlook-2026.pdf",
+      "publisher": "Government of Telangana (Planning Dept.)",
+      "date": "2026-08"
+     },
+     {
+      "title": "Revanth Reddy government: A hundred has become a thousand—adding a zero!",
+      "url": "https://thesouthfirst.com/telangana/revanth-reddy-government-a-hundred-has-become-a-thousand-adding-a-zero/",
+      "publisher": "The South First (opinion/analysis)",
+      "date": "2026-09-05"
+     }
+    ],
+    "last_checked": "2026-12-06"
+   },
+   "roadmap": {
+    "label": "Proposal (Hari's campaign roadmap) — not a government commitment",
+    "horizon_days": 100,
+    "rationale": "Scheme machinery already exists. Widening the eligibility rules is an administrative decision that can be taken early.",
+    "cost": {
+     "inr_crore": null,
+     "text": "Cost: internal review needed",
+     "basis": null,
+     "source": null
+    }
+   }
+  },
+  {
+   "id": "inc-mahalakshmi-bus",
+   "party": "INC",
+   "manifesto": "Abhaya Hastham (INC Telangana manifesto 2023)",
+   "group": "Six Guarantees › Mahalakshmi",
+   "text": "Free travel for women in TSRTC buses across the state.",
+   "category": "women",
+   "scope": "state",
+   "districts": [],
+   "ac_nos": [],
+   "sources": [
+    {
+     "title": "Congress Unveils 'Abhaya Hastham' Manifesto for Telangana",
+     "url": "https://www.deccanchronicle.com/nation/politics/171123/congress-unveils-6-guarantees-in-telangana-assembly-poll-manifesto.html",
+     "publisher": "Deccan Chronicle",
+     "date": "2023-11-17"
+    },
+    {
+     "title": "The Six Guarantees of the new government in Telangana",
+     "url": "https://telanganatoday.com/the-six-guarantees-of-the-new-government-in-telangana",
+     "publisher": "Telangana Today",
+     "date": "2023-12-08"
+    }
+   ],
+   "delivery": {
+    "status": "delivered",
+    "evidence_summary": "Launched on 9 Dec 2023. The Socio-Economic Outlook 2026 reports about 269.68 crore trips by women as of January 2026, with women making up about 67% of ridership.",
+    "evidence_sources": [
+     {
+      "title": "Telangana Chief Minister launches free bus rides for women and enhanced Aarogyasri Scheme",
+      "url": "https://www.thehindu.com/news/national/telangana/telangana-chief-minister-launches-free-bus-rides-for-women-and-enhanced-aarogyasri-scheme/article67621023.ece",
+      "publisher": "The Hindu",
+      "date": "2023-12-09"
+     },
+     {
+      "title": "Telangana Socio-Economic Outlook 2026",
+      "url": "https://www.telangana.gov.in/wp-content/uploads/2026/08/Socio-Economic-Outlook-2026.pdf",
+      "publisher": "Government of Telangana (Planning Dept.)",
+      "date": "2026-08"
+     }
+    ],
+    "last_checked": "2026-12-06"
+   }
+  },
+  {
+   "id": "inc-rythu-bharosa-15000",
+   "party": "INC",
+   "manifesto": "Abhaya Hastham (INC Telangana manifesto 2023)",
+   "group": "Six Guarantees › Rythu Bharosa",
+   "text": "₹15,000 per acre per year to farmers and tenant farmers.",
+   "category": "farmers",
+   "scope": "state",
+   "districts": [],
+   "ac_nos": [],
+   "sources": [
+    {
+     "title": "Congress Unveils 'Abhaya Hastham' Manifesto for Telangana",
+     "url": "https://www.deccanchronicle.com/nation/politics/171123/congress-unveils-6-guarantees-in-telangana-assembly-poll-manifesto.html",
+     "publisher": "Deccan Chronicle",
+     "date": "2023-11-17"
+    },
+    {
+     "title": "The Six Guarantees of the new government in Telangana",
+     "url": "https://telanganatoday.com/the-six-guarantees-of-the-new-government-in-telangana",
+     "publisher": "Telangana Today",
+     "date": "2023-12-08"
+    }
+   ],
+   "delivery": {
+    "status": "partial",
+    "evidence_summary": "Rythu Bharosa began on 26 Jan 2025 at ₹12,000 per acre per year (₹6,000 per season), not ₹15,000. During Vanakalam 2025, ₹8,744.13 crore went to 69.40 lakh pattadars. Payments go to landholders recorded on Bhu Bharati, so tenant farmers are not covered by this mechanism.",
+    "evidence_sources": [
+     {
+      "title": "Telangana government begins disbursal of Rythu Bharosa benefits",
+      "url": "https://www.newindianexpress.com/states/telangana/2025/Jan/28/telangana-government-begins-disbursal-of-rythu-bharosa-benefits",
+      "publisher": "The New Indian Express",
+      "date": "2025-01-28"
+     },
+     {
+      "title": "Rythu Bharosa disbursement touches ₹8,284.66 crore; 67 Lakh farmers benefit",
+      "url": "https://www.thehindu.com/news/national/telangana/rythu-bharosa-disbursement-touches-828466-crore-67-lakh-farmers-benefit-from-financial-assistance-scheme/article69727043.ece",
+      "publisher": "The Hindu",
+      "date": "2025-06-23"
+     },
+     {
+      "title": "Telangana Socio-Economic Outlook 2026",
+      "url": "https://www.telangana.gov.in/wp-content/uploads/2026/08/Socio-Economic-Outlook-2026.pdf",
+      "publisher": "Government of Telangana (Planning Dept.)",
+      "date": "2026-08"
+     },
+     {
+      "title": "Revanth Reddy government: A hundred has become a thousand—adding a zero!",
+      "url": "https://thesouthfirst.com/telangana/revanth-reddy-government-a-hundred-has-become-a-thousand-adding-a-zero/",
+      "publisher": "The South First (opinion/analysis)",
+      "date": "2026-09-05"
+     }
+    ],
+    "last_checked": "2026-12-06"
+   },
+   "roadmap": {
+    "label": "Proposal (Hari's campaign roadmap) — not a government commitment",
+    "horizon_days": 365,
+    "rationale": "Raising the rate from ₹12,000 to ₹15,000 and adding a tenant-farmer channel needs a tenancy registry and a budget allocation. That fits one crop year.",
+    "cost": {
+     "inr_crore": null,
+     "text": "Cost: internal review needed",
+     "basis": null,
+     "source": null
+    }
+   }
+  },
+  {
+   "id": "inc-rythu-bharosa-labour",
+   "party": "INC",
+   "manifesto": "Abhaya Hastham (INC Telangana manifesto 2023)",
+   "group": "Six Guarantees › Rythu Bharosa",
+   "text": "₹12,000 per year to agricultural labourers (implemented as Indiramma Atmiya Bharosa).",
+   "category": "farmers",
+   "scope": "state",
+   "districts": [],
+   "ac_nos": [],
+   "sources": [
+    {
+     "title": "Congress Unveils 'Abhaya Hastham' Manifesto for Telangana",
+     "url": "https://www.deccanchronicle.com/nation/politics/171123/congress-unveils-6-guarantees-in-telangana-assembly-poll-manifesto.html",
+     "publisher": "Deccan Chronicle",
+     "date": "2023-11-17"
+    },
+    {
+     "title": "The Six Guarantees of the new government in Telangana",
+     "url": "https://telanganatoday.com/the-six-guarantees-of-the-new-government-in-telangana",
+     "publisher": "Telangana Today",
+     "date": "2023-12-08"
+    }
+   ],
+   "delivery": {
+    "status": "partial",
+    "evidence_summary": "Launched on 26 Jan 2025. By Feb 2025, ₹50.65 crore (a first ₹6,000 instalment) had reached 83,240 workers, out of 5,79,452 eligible landless families identified from NREGS data. A Sep 2026 analysis says the scheme has not moved since then. Wider payouts after Feb 2025 could not be verified.",
+    "evidence_sources": [
+     {
+      "title": "Telangana Releases Rs.39 Crore Atmiya Bharosa Funds",
+      "url": "https://www.deccanchronicle.com/southern-states/telangana/telangana-releases-rs39-crore-atmiya-bharosa-funds-1863687",
+      "publisher": "Deccan Chronicle",
+      "date": "2025-02-26"
+     },
+     {
+      "title": "Revanth Reddy government: A hundred has become a thousand—adding a zero!",
+      "url": "https://thesouthfirst.com/telangana/revanth-reddy-government-a-hundred-has-become-a-thousand-adding-a-zero/",
+      "publisher": "The South First (opinion/analysis)",
+      "date": "2026-09-05"
+     }
+    ],
+    "last_checked": "2026-12-06",
+    "note": "Reports conflict on how far this scheme was rolled out. The status is 'partial' because the Feb 2025 payments are documented."
+   },
+   "roadmap": {
+    "label": "Proposal (Hari's campaign roadmap) — not a government commitment",
+    "horizon_days": 100,
+    "rationale": "The beneficiary list (5.79 lakh families) already exists from NREGS data, so payouts can resume quickly.",
+    "cost": {
+     "inr_crore": null,
+     "text": "Cost: internal review needed",
+     "basis": null,
+     "source": null
+    }
+   }
+  },
+  {
+   "id": "inc-paddy-bonus-500",
+   "party": "INC",
+   "manifesto": "Abhaya Hastham (INC Telangana manifesto 2023)",
+   "group": "Six Guarantees › Rythu Bharosa",
+   "text": "₹500 per quintal bonus on paddy.",
+   "category": "farmers",
+   "scope": "state",
+   "districts": [],
+   "ac_nos": [],
+   "sources": [
+    {
+     "title": "Congress Unveils 'Abhaya Hastham' Manifesto for Telangana",
+     "url": "https://www.deccanchronicle.com/nation/politics/171123/congress-unveils-6-guarantees-in-telangana-assembly-poll-manifesto.html",
+     "publisher": "Deccan Chronicle",
+     "date": "2023-11-17"
+    },
+    {
+     "title": "The Six Guarantees of the new government in Telangana",
+     "url": "https://telanganatoday.com/the-six-guarantees-of-the-new-government-in-telangana",
+     "publisher": "Telangana Today",
+     "date": "2023-12-08"
+    }
+   ],
+   "delivery": {
+    "status": "partial",
+    "evidence_summary": "The bonus is paid only on fine (sanna) varieties, not all paddy. In Oct 2025, Telangana Today reported about ₹1,160 crore of bonus dues for the 2025 Yasangi season pending for around three months.",
+    "evidence_sources": [
+     {
+      "title": "Telangana farmers in despair: Rs 1,160 crore bonus delay clouds record kharif paddy harvest",
+      "url": "https://telanganatoday.com/telangana-farmers-in-despair-rs-1160-crore-bonus-delay-clouds-record-kharif-paddy-harvest",
+      "publisher": "Telangana Today",
+      "date": "2025-10-24"
+     },
+     {
+      "title": "Revanth Reddy government: A hundred has become a thousand—adding a zero!",
+      "url": "https://thesouthfirst.com/telangana/revanth-reddy-government-a-hundred-has-become-a-thousand-adding-a-zero/",
+      "publisher": "The South First (opinion/analysis)",
+      "date": "2026-09-05"
+     }
+    ],
+    "last_checked": "2026-12-06"
+   },
+   "roadmap": {
+    "label": "Proposal (Hari's campaign roadmap) — not a government commitment",
+    "horizon_days": 100,
+    "rationale": "Clearing pending dues is a cash-management step and is the first credibility test with farmers.",
+    "cost": {
+     "inr_crore": null,
+     "text": "Cost: internal review needed",
+     "basis": null,
+     "source": null
+    }
+   }
+  },
+  {
+   "id": "inc-gruha-jyothi",
+   "party": "INC",
+   "manifesto": "Abhaya Hastham (INC Telangana manifesto 2023)",
+   "group": "Six Guarantees › Gruha Jyothi",
+   "text": "200 units of free electricity for households.",
+   "category": "power",
+   "scope": "state",
+   "districts": [],
+   "ac_nos": [],
+   "sources": [
+    {
+     "title": "Congress Unveils 'Abhaya Hastham' Manifesto for Telangana",
+     "url": "https://www.deccanchronicle.com/nation/politics/171123/congress-unveils-6-guarantees-in-telangana-assembly-poll-manifesto.html",
+     "publisher": "Deccan Chronicle",
+     "date": "2023-11-17"
+    },
+    {
+     "title": "The Six Guarantees of the new government in Telangana",
+     "url": "https://telanganatoday.com/the-six-guarantees-of-the-new-government-in-telangana",
+     "publisher": "Telangana Today",
+     "date": "2023-12-08"
+    }
+   ],
+   "delivery": {
+    "status": "delivered",
+    "evidence_summary": "Implemented from 1 Mar 2024 for eligible white-ration-card households. Beneficiaries grew from 39.86 lakh at launch to 50.37 lakh by Feb 2025, with ₹1,775 crore reimbursed to discoms in the first year. The Socio-Economic Outlook 2026 reports 53.09 lakh families. Eligibility conditions apply, and analysts report billing complaints when use goes above 200 units.",
+    "evidence_sources": [
+     {
+      "title": "50.37 lakh BPL households in Telangana save ₹1,775 cr on energy bills in one year through Gruha Jyothi scheme",
+      "url": "https://www.thehindu.com/news/national/telangana/5037-lakh-bpl-households-in-telangana-save-1775-cr-on-energy-bills-in-one-year-through-gruha-jyothi-scheme/article69313135.ece",
+      "publisher": "The Hindu",
+      "date": "2025-03-10"
+     },
+     {
+      "title": "Telangana Socio-Economic Outlook 2026",
+      "url": "https://www.telangana.gov.in/wp-content/uploads/2026/08/Socio-Economic-Outlook-2026.pdf",
+      "publisher": "Government of Telangana (Planning Dept.)",
+      "date": "2026-08"
+     },
+     {
+      "title": "Revanth Reddy government: A hundred has become a thousand—adding a zero!",
+      "url": "https://thesouthfirst.com/telangana/revanth-reddy-government-a-hundred-has-become-a-thousand-adding-a-zero/",
+      "publisher": "The South First (opinion/analysis)",
+      "date": "2026-09-05"
+     }
+    ],
+    "last_checked": "2026-12-06"
+   }
+  },
+  {
+   "id": "inc-indiramma-indlu",
+   "party": "INC",
+   "manifesto": "Abhaya Hastham (INC Telangana manifesto 2023)",
+   "group": "Six Guarantees › Indiramma Indlu",
+   "text": "House site and ₹5 lakh for families without a house.",
+   "category": "housing",
+   "scope": "state",
+   "districts": [],
+   "ac_nos": [],
+   "sources": [
+    {
+     "title": "Congress Unveils 'Abhaya Hastham' Manifesto for Telangana",
+     "url": "https://www.deccanchronicle.com/nation/politics/171123/congress-unveils-6-guarantees-in-telangana-assembly-poll-manifesto.html",
+     "publisher": "Deccan Chronicle",
+     "date": "2023-11-17"
+    },
+    {
+     "title": "The Six Guarantees of the new government in Telangana",
+     "url": "https://telanganatoday.com/the-six-guarantees-of-the-new-government-in-telangana",
+     "publisher": "Telangana Today",
+     "date": "2023-12-08"
+    }
+   ],
+   "delivery": {
+    "status": "in_progress",
+    "evidence_summary": "On 4 Dec 2026, the Housing Minister said 8 lakh houses had been taken up at an estimated ₹40,000 crore. Of these, 2.21 lakh were complete and ₹8,500 crore had been paid to 2.60 lakh beneficiaries. The ₹5 lakh is going to people who already have a site. A Sep 2026 analysis notes that house sites for people without land have not been addressed.",
+    "evidence_sources": [
+     {
+      "title": "State earmarks ₹40,000 crore eight lakh Indiramma houses",
+      "url": "https://www.thehindu.com/news/national/telangana/state-earmarks-40000-crore-eight-lakh-indiramma-houses/article71776732.ece",
+      "publisher": "The Hindu",
+      "date": "2026-12-04"
+     },
+     {
+      "title": "Telangana Socio-Economic Outlook 2026",
+      "url": "https://www.telangana.gov.in/wp-content/uploads/2026/08/Socio-Economic-Outlook-2026.pdf",
+      "publisher": "Government of Telangana (Planning Dept.)",
+      "date": "2026-08"
+     },
+     {
+      "title": "Revanth Reddy government: A hundred has become a thousand—adding a zero!",
+      "url": "https://thesouthfirst.com/telangana/revanth-reddy-government-a-hundred-has-become-a-thousand-adding-a-zero/",
+      "publisher": "The South First (opinion/analysis)",
+      "date": "2026-09-05"
+     }
+    ],
+    "last_checked": "2026-12-06"
+   },
+   "roadmap": {
+    "label": "Proposal (Hari's campaign roadmap) — not a government commitment",
+    "horizon_days": 1000,
+    "rationale": "Construction of the remaining houses (about 5.8 lakh of the 8 lakh target) runs past one year. Monthly completion targets should be published booth-wise.",
+    "cost": {
+     "inr_crore": 40000,
+     "text": "₹40,000 crore",
+     "basis": "Government estimate for the full 8-lakh-house programme (not the remaining cost)",
+     "source": {
+      "title": "State earmarks ₹40,000 crore eight lakh Indiramma houses",
+      "url": "https://www.thehindu.com/news/national/telangana/state-earmarks-40000-crore-eight-lakh-indiramma-houses/article71776732.ece",
+      "publisher": "The Hindu",
+      "date": "2026-12-04"
+     }
+    }
+   }
+  },
+  {
+   "id": "inc-indiramma-activists-plot",
+   "party": "INC",
+   "manifesto": "Abhaya Hastham (INC Telangana manifesto 2023)",
+   "group": "Six Guarantees › Indiramma Indlu",
+   "text": "250 sq. yard house site for Telangana movement fighters.",
+   "category": "housing",
+   "scope": "state",
+   "districts": [],
+   "ac_nos": [],
+   "sources": [
+    {
+     "title": "Congress Unveils 'Abhaya Hastham' Manifesto for Telangana",
+     "url": "https://www.deccanchronicle.com/nation/politics/171123/congress-unveils-6-guarantees-in-telangana-assembly-poll-manifesto.html",
+     "publisher": "Deccan Chronicle",
+     "date": "2023-11-17"
+    },
+    {
+     "title": "The Six Guarantees of the new government in Telangana",
+     "url": "https://telanganatoday.com/the-six-guarantees-of-the-new-government-in-telangana",
+     "publisher": "Telangana Today",
+     "date": "2023-12-08"
+    }
+   ],
+   "delivery": {
+    "status": "not_started",
+    "evidence_summary": "Reviews in Aug and Sep 2026 say movement activists have not been identified and no plots have been given.",
+    "evidence_sources": [
+     {
+      "title": "Promises kept, promises broken: How the Congress government in Telangana has fared",
+      "url": "https://thesouthfirst.com/opinion/promises-kept-promises-broken-how-the-congress-government-in-telangana-has-fared/",
+      "publisher": "The South First (opinion)",
+      "date": "2026-08-14"
+     },
+     {
+      "title": "Revanth Reddy government: A hundred has become a thousand—adding a zero!",
+      "url": "https://thesouthfirst.com/telangana/revanth-reddy-government-a-hundred-has-become-a-thousand-adding-a-zero/",
+      "publisher": "The South First (opinion/analysis)",
+      "date": "2026-09-05"
+     }
+    ],
+    "last_checked": "2026-12-06"
+   },
+   "roadmap": {
+    "label": "Proposal (Hari's campaign roadmap) — not a government commitment",
+    "horizon_days": 365,
+    "rationale": "Needs an agreed verification method for activists and land identification before allotment.",
+    "cost": {
+     "inr_crore": null,
+     "text": "Cost: internal review needed",
+     "basis": null,
+     "source": null
+    }
+   }
+  },
+  {
+   "id": "inc-vidya-bharosa",
+   "party": "INC",
+   "manifesto": "Abhaya Hastham (INC Telangana manifesto 2023)",
+   "group": "Six Guarantees › Yuva Vikasam",
+   "text": "Vidya Bharosa card worth ₹5 lakh for students.",
+   "category": "education",
+   "scope": "state",
+   "districts": [],
+   "ac_nos": [],
+   "sources": [
+    {
+     "title": "Congress Unveils 'Abhaya Hastham' Manifesto for Telangana",
+     "url": "https://www.deccanchronicle.com/nation/politics/171123/congress-unveils-6-guarantees-in-telangana-assembly-poll-manifesto.html",
+     "publisher": "Deccan Chronicle",
+     "date": "2023-11-17"
+    },
+    {
+     "title": "The Six Guarantees of the new government in Telangana",
+     "url": "https://telanganatoday.com/the-six-guarantees-of-the-new-government-in-telangana",
+     "publisher": "Telangana Today",
+     "date": "2023-12-08"
+    }
+   ],
+   "delivery": {
+    "status": "not_started",
+    "evidence_summary": "Not launched. Reviews in Aug and Sep 2026 say the card is still on paper, with only talks with banks reported.",
+    "evidence_sources": [
+     {
+      "title": "Promises kept, promises broken: How the Congress government in Telangana has fared",
+      "url": "https://thesouthfirst.com/opinion/promises-kept-promises-broken-how-the-congress-government-in-telangana-has-fared/",
+      "publisher": "The South First (opinion)",
+      "date": "2026-08-14"
+     },
+     {
+      "title": "Revanth Reddy government: A hundred has become a thousand—adding a zero!",
+      "url": "https://thesouthfirst.com/telangana/revanth-reddy-government-a-hundred-has-become-a-thousand-adding-a-zero/",
+      "publisher": "The South First (opinion/analysis)",
+      "date": "2026-09-05"
+     }
+    ],
+    "last_checked": "2026-12-06"
+   },
+   "roadmap": {
+    "label": "Proposal (Hari's campaign roadmap) — not a government commitment",
+    "horizon_days": 365,
+    "rationale": "Can start as a bank-partnered education credit guarantee for the next academic year. Product design and a guarantee fund are needed first.",
+    "cost": {
+     "inr_crore": null,
+     "text": "Cost: internal review needed",
+     "basis": null,
+     "source": null
+    }
+   }
+  },
+  {
+   "id": "inc-intl-schools",
+   "party": "INC",
+   "manifesto": "Abhaya Hastham (INC Telangana manifesto 2023)",
+   "group": "Six Guarantees › Yuva Vikasam",
+   "text": "Telangana International School in every mandal.",
+   "category": "education",
+   "scope": "state",
+   "districts": [],
+   "ac_nos": [],
+   "sources": [
+    {
+     "title": "Congress Unveils 'Abhaya Hastham' Manifesto for Telangana",
+     "url": "https://www.deccanchronicle.com/nation/politics/171123/congress-unveils-6-guarantees-in-telangana-assembly-poll-manifesto.html",
+     "publisher": "Deccan Chronicle",
+     "date": "2023-11-17"
+    },
+    {
+     "title": "The Six Guarantees of the new government in Telangana",
+     "url": "https://telanganatoday.com/the-six-guarantees-of-the-new-government-in-telangana",
+     "publisher": "Telangana Today",
+     "date": "2023-12-08"
+    }
+   ],
+   "delivery": {
+    "status": "in_progress",
+    "evidence_summary": "The government is building Young India Integrated Residential Schools: 105 schools sanctioned at about ₹200 crore each, one per Assembly constituency rather than per mandal. The Deputy CM said in Nov 2026 that several would open next academic year. None is operational yet.",
+    "evidence_sources": [
+     {
+      "title": "Young India Residential Schools to be ready from next academic year: Telangana Deputy CM",
+      "url": "https://www.thehindu.com/news/national/telangana/young-india-residential-schools-to-be-ready-from-next-academic-year-telangana-deputy-cm/article71689442.ece",
+      "publisher": "The Hindu",
+      "date": "2026-11-11"
+     },
+     {
+      "title": "Promises kept, promises broken: How the Congress government in Telangana has fared",
+      "url": "https://thesouthfirst.com/opinion/promises-kept-promises-broken-how-the-congress-government-in-telangana-has-fared/",
+      "publisher": "The South First (opinion)",
+      "date": "2026-08-14"
+     }
+    ],
+    "last_checked": "2026-12-06",
+    "note": "What is being built differs from the promise: one school per constituency, not one per mandal."
+   },
+   "roadmap": {
+    "label": "Proposal (Hari's campaign roadmap) — not a government commitment",
+    "horizon_days": 1000,
+    "rationale": "Construction and staffing of residential campuses is a multi-year effort. Prioritise seats with the highest share of voters aged 18–22.",
+    "cost": {
+     "inr_crore": 21000,
+     "text": "₹21,000 crore",
+     "basis": "105 schools × about ₹200 crore each, as stated by the Deputy CM (government estimate)",
+     "source": {
+      "title": "Young India Residential Schools to be ready from next academic year: Telangana Deputy CM",
+      "url": "https://www.thehindu.com/news/national/telangana/young-india-residential-schools-to-be-ready-from-next-academic-year-telangana-deputy-cm/article71689442.ece",
+      "publisher": "The Hindu",
+      "date": "2026-11-11"
+     }
+    }
+   }
+  },
+  {
+   "id": "inc-cheyutha-4000",
+   "party": "INC",
+   "manifesto": "Abhaya Hastham (INC Telangana manifesto 2023)",
+   "group": "Six Guarantees › Cheyutha",
+   "text": "₹4,000 monthly pension for senior citizens, widows, disabled, beedi workers, single women, toddy tappers, weavers, AIDS/filaria patients and dialysis patients.",
+   "category": "welfare",
+   "scope": "state",
+   "districts": [],
+   "ac_nos": [],
+   "sources": [
+    {
+     "title": "Congress Unveils 'Abhaya Hastham' Manifesto for Telangana",
+     "url": "https://www.deccanchronicle.com/nation/politics/171123/congress-unveils-6-guarantees-in-telangana-assembly-poll-manifesto.html",
+     "publisher": "Deccan Chronicle",
+     "date": "2023-11-17"
+    },
+    {
+     "title": "The Six Guarantees of the new government in Telangana",
+     "url": "https://telanganatoday.com/the-six-guarantees-of-the-new-government-in-telangana",
+     "publisher": "Telangana Today",
+     "date": "2023-12-08"
+    }
+   ],
+   "delivery": {
+    "status": "not_started",
+    "evidence_summary": "As of Oct 2026, the pension remained ₹2,016 per month. Senior citizens on the pension fell from about 16.44 lakh before 2023 to 14.65 lakh. The Socio-Economic Outlook 2026 lists 42.23 lakh Cheyutha beneficiaries across all categories.",
+    "evidence_sources": [
+     {
+      "title": "Three years on, Telangana senior citizens still await Congress' Rs 4,000 pension promise",
+      "url": "https://eveningstandard.in/three-years-on-telangana-senior-citizens-still-await-congress-rs-4000-pension-promise/",
+      "publisher": "Evening Standard (Hyderabad)",
+      "date": "2026-10-16"
+     },
+     {
+      "title": "Telangana Socio-Economic Outlook 2026",
+      "url": "https://www.telangana.gov.in/wp-content/uploads/2026/08/Socio-Economic-Outlook-2026.pdf",
+      "publisher": "Government of Telangana (Planning Dept.)",
+      "date": "2026-08"
+     },
+     {
+      "title": "Promises kept, promises broken: How the Congress government in Telangana has fared",
+      "url": "https://thesouthfirst.com/opinion/promises-kept-promises-broken-how-the-congress-government-in-telangana-has-fared/",
+      "publisher": "The South First (opinion)",
+      "date": "2026-08-14"
+     }
+    ],
+    "last_checked": "2026-12-06"
+   },
+   "roadmap": {
+    "label": "Proposal (Hari's campaign roadmap) — not a government commitment",
+    "horizon_days": 365,
+    "rationale": "A rise from ₹2,016 to ₹4,000 for about 42 lakh beneficiaries is a large recurring cost. It needs a phased schedule and a budget line.",
+    "cost": {
+     "inr_crore": null,
+     "text": "Cost: internal review needed",
+     "basis": null,
+     "source": null
+    }
+   }
+  },
+  {
+   "id": "inc-aarogyasri-10l",
+   "party": "INC",
+   "manifesto": "Abhaya Hastham (INC Telangana manifesto 2023)",
+   "group": "Six Guarantees › Cheyutha",
+   "text": "Rajiv Aarogyasri health insurance up to ₹10 lakh.",
+   "category": "health",
+   "scope": "state",
+   "districts": [],
+   "ac_nos": [],
+   "sources": [
+    {
+     "title": "Congress Unveils 'Abhaya Hastham' Manifesto for Telangana",
+     "url": "https://www.deccanchronicle.com/nation/politics/171123/congress-unveils-6-guarantees-in-telangana-assembly-poll-manifesto.html",
+     "publisher": "Deccan Chronicle",
+     "date": "2023-11-17"
+    },
+    {
+     "title": "The Six Guarantees of the new government in Telangana",
+     "url": "https://telanganatoday.com/the-six-guarantees-of-the-new-government-in-telangana",
+     "publisher": "Telangana Today",
+     "date": "2023-12-08"
+    }
+   ],
+   "delivery": {
+    "status": "delivered",
+    "evidence_summary": "Coverage was raised from ₹5 lakh to ₹10 lakh per family per year on 9 Dec 2023. The Socio-Economic Outlook 2026 confirms ₹10 lakh cashless coverage and 163 added procedures.",
+    "evidence_sources": [
+     {
+      "title": "Telangana government doubles coverage under Aarogyasri scheme to ₹10 lakh",
+      "url": "https://www.thehindu.com/news/national/telangana/telangana-government-doubles-coverage-under-aarogyasri-scheme-to-10-lakh/article67624705.ece",
+      "publisher": "The Hindu",
+      "date": "2023-12-10"
+     },
+     {
+      "title": "Telangana Chief Minister launches free bus rides for women and enhanced Aarogyasri Scheme",
+      "url": "https://www.thehindu.com/news/national/telangana/telangana-chief-minister-launches-free-bus-rides-for-women-and-enhanced-aarogyasri-scheme/article67621023.ece",
+      "publisher": "The Hindu",
+      "date": "2023-12-09"
+     },
+     {
+      "title": "Telangana Socio-Economic Outlook 2026",
+      "url": "https://www.telangana.gov.in/wp-content/uploads/2026/08/Socio-Economic-Outlook-2026.pdf",
+      "publisher": "Government of Telangana (Planning Dept.)",
+      "date": "2026-08"
+     }
+    ],
+    "last_checked": "2026-12-06"
+   }
+  },
+  {
+   "id": "inc-crop-loan-waiver",
+   "party": "INC",
+   "manifesto": "Abhaya Hastham (INC Telangana manifesto 2023)",
+   "group": "Warangal Rythu Declaration (part of manifesto)",
+   "text": "Crop loan waiver up to ₹2 lakh.",
+   "category": "farmers",
+   "scope": "state",
+   "districts": [],
+   "ac_nos": [],
+   "sources": [
+    {
+     "title": "Congress Unveils 'Abhaya Hastham' Manifesto for Telangana",
+     "url": "https://www.deccanchronicle.com/nation/politics/171123/congress-unveils-6-guarantees-in-telangana-assembly-poll-manifesto.html",
+     "publisher": "Deccan Chronicle",
+     "date": "2023-11-17"
+    },
+    {
+     "title": "Revanth says crop loan waiver a 'watershed' moment in Telangana history; dares Harish Rao to resign",
+     "url": "https://www.thehindu.com/news/national/telangana/revanth-says-crop-loan-waiver-a-watershed-moment-in-telangana-history-dares-harish-rao-to-resign/article68529673.ece",
+     "publisher": "The Hindu",
+     "date": "2024-08-16"
+    }
+   ],
+   "delivery": {
+    "status": "delivered",
+    "evidence_summary": "The CM announced completion on 15 Aug 2024: ₹17,934 crore in three instalments to 22.38 lakh farmers. Loans above ₹2 lakh were to be handled separately. A later Aug 2026 review cites more than ₹20,000 crore to about 25 lakh farmers.",
+    "evidence_sources": [
+     {
+      "title": "Revanth says crop loan waiver a 'watershed' moment in Telangana history; dares Harish Rao to resign",
+      "url": "https://www.thehindu.com/news/national/telangana/revanth-says-crop-loan-waiver-a-watershed-moment-in-telangana-history-dares-harish-rao-to-resign/article68529673.ece",
+      "publisher": "The Hindu",
+      "date": "2024-08-16"
+     },
+     {
+      "title": "Promises kept, promises broken: How the Congress government in Telangana has fared",
+      "url": "https://thesouthfirst.com/opinion/promises-kept-promises-broken-how-the-congress-government-in-telangana-has-fared/",
+      "publisher": "The South First (opinion)",
+      "date": "2026-08-14"
+     }
+    ],
+    "last_checked": "2026-12-06"
+   }
+  },
+  {
+   "id": "inc-2-lakh-jobs",
+   "party": "INC",
+   "manifesto": "Abhaya Hastham (INC Telangana manifesto 2023)",
+   "group": "Hyderabad Youth Declaration (part of manifesto)",
+   "text": "Fill 2 lakh government vacancies in the first year and publish an annual job calendar.",
+   "category": "jobs",
+   "scope": "state",
+   "districts": [],
+   "ac_nos": [],
+   "sources": [
+    {
+     "title": "Congress Unveils 'Abhaya Hastham' Manifesto for Telangana",
+     "url": "https://www.deccanchronicle.com/nation/politics/171123/congress-unveils-6-guarantees-in-telangana-assembly-poll-manifesto.html",
+     "publisher": "Deccan Chronicle",
+     "date": "2023-11-17"
+    },
+    {
+     "title": "Promises kept, promises broken: How the Congress government in Telangana has fared",
+     "url": "https://thesouthfirst.com/opinion/promises-kept-promises-broken-how-the-congress-government-in-telangana-has-fared/",
+     "publisher": "The South First (opinion)",
+     "date": "2026-08-14"
+    }
+   ],
+   "delivery": {
+    "status": "partial",
+    "evidence_summary": "In the Assembly on 25 Mar 2026, the government said recruitment for 67,763 posts was complete. That includes 16,978 posts from its own notifications and 50,785 from notifications issued by the previous government. Dec 2025 reporting put it at 61,379 filled and 8,632 in the final stages. That is well short of 2 lakh in year one.",
+    "evidence_sources": [
+     {
+      "title": "Telangana issued 16 notifications to fill 31,798 posts; recruitment for 67,763 direct posts completed since Congress formed Govt: Bhatti",
+      "url": "https://www.thehindu.com/news/national/telangana/telangana-issued-16-notifications-to-fill-31798-posts-recruitment-for-67763-direct-posts-completed-since-congress-formed-govt-bhatti/article70783449.ece",
+      "publisher": "The Hindu",
+      "date": "2026-03-25"
+     },
+     {
+      "title": "61K Posts Filled in 2 Years; Telangana Sets 1L Jobs Target by June",
+      "url": "https://www.deccanchronicle.com/southern-states/telangana/61k-posts-filled-in-2-years-telangana-sets-1l-jobs-target-by-june-1921718",
+      "publisher": "Deccan Chronicle",
+      "date": "2025-12-05"
+     },
+     {
+      "title": "Promises kept, promises broken: How the Congress government in Telangana has fared",
+      "url": "https://thesouthfirst.com/opinion/promises-kept-promises-broken-how-the-congress-government-in-telangana-has-fared/",
+      "publisher": "The South First (opinion)",
+      "date": "2026-08-14"
+     }
+    ],
+    "last_checked": "2026-12-06"
+   },
+   "roadmap": {
+    "label": "Proposal (Hari's campaign roadmap) — not a government commitment",
+    "horizon_days": 365,
+    "rationale": "Publish a binding annual job calendar with notification dates by department and fill sanctioned vacancies within the year.",
+    "cost": {
+     "inr_crore": null,
+     "text": "Cost: internal review needed",
+     "basis": null,
+     "source": null
+    }
+   }
+  },
+  {
+   "id": "inc-unemployment-allowance",
+   "party": "INC",
+   "manifesto": "Abhaya Hastham (INC Telangana manifesto 2023)",
+   "group": "Hyderabad Youth Declaration (part of manifesto)",
+   "text": "₹4,000 monthly unemployment allowance to qualified youth until employed.",
+   "category": "jobs",
+   "scope": "state",
+   "districts": [],
+   "ac_nos": [],
+   "sources": [
+    {
+     "title": "Promises kept, promises broken: How the Congress government in Telangana has fared",
+     "url": "https://thesouthfirst.com/opinion/promises-kept-promises-broken-how-the-congress-government-in-telangana-has-fared/",
+     "publisher": "The South First (opinion)",
+     "date": "2026-08-14"
+    }
+   ],
+   "delivery": {
+    "status": "not_started",
+    "evidence_summary": "Not introduced, and left out of the 2026-27 budget according to an Aug 2026 review. (The separate Rajiv Yuva Vikasam self-employment scheme had its first-phase support announced for 19 Nov 2026.)",
+    "evidence_sources": [
+     {
+      "title": "Promises kept, promises broken: How the Congress government in Telangana has fared",
+      "url": "https://thesouthfirst.com/opinion/promises-kept-promises-broken-how-the-congress-government-in-telangana-has-fared/",
+      "publisher": "The South First (opinion)",
+      "date": "2026-08-14"
+     },
+     {
+      "title": "'Rajiv Yuva Vikasam' assistance from November 19: Bhatti",
+      "url": "https://www.thehindu.com/news/national/telangana/rajiv-yuva-vikasam-assistance-from-november-19-bhatti/article71469191.ece",
+      "publisher": "The Hindu",
+      "date": "2026-09-15"
+     }
+    ],
+    "last_checked": "2026-12-06"
+   },
+   "roadmap": {
+    "label": "Proposal (Hari's campaign roadmap) — not a government commitment",
+    "horizon_days": 365,
+    "rationale": "Link any allowance to skilling and apprenticeship enrolment, piloting first in youth-heavy booths.",
+    "cost": {
+     "inr_crore": null,
+     "text": "Cost: internal review needed",
+     "basis": null,
+     "source": null
+    }
+   }
+  },
+  {
+   "id": "inc-crop-insurance",
+   "party": "INC",
+   "manifesto": "Abhaya Hastham (INC Telangana manifesto 2023)",
+   "group": "Manifesto (farmers)",
+   "text": "Insurance scheme for major crops.",
+   "category": "farmers",
+   "scope": "state",
+   "districts": [],
+   "ac_nos": [],
+   "sources": [
+    {
+     "title": "Telangana Assembly elections results 2023 | What election promises did Congress make?",
+     "url": "https://www.thehindu.com/elections/telangana-assembly/telangana-elections-results-2023-what-election-promises-did-congress-make/article67600494.ece",
+     "publisher": "The Hindu",
+     "date": "2023-12-03"
+    }
+   ],
+   "delivery": {
+    "status": "not_started",
+    "evidence_summary": "Telangana left PMFBY in 2019. In 2024 the government announced it would rejoin, but Deccan Chronicle (Jun 2026) reported no follow-up and no crop insurance for Kharif 2026. TOI (Nov 2026) reported that the government had yet to decide.",
+    "evidence_sources": [
+     {
+      "title": "TG Farmers Walking Into El Nino Year Without Crop Insurance",
+      "url": "https://www.deccanchronicle.com/southern-states/telangana/tg-farmers-walking-into-el-nino-year-without-crop-insurance-1961991",
+      "publisher": "Deccan Chronicle",
+      "date": "2026-06-07"
+     },
+     {
+      "title": "El Nino: Telangana govt yet to take call on crop insurance",
+      "url": "https://timesofindia.indiatimes.com/city/hyderabad/el-nino-telangana-govt-yet-to-take-call-on-crop-insurance/articleshow/136002869.cms",
+      "publisher": "The Times of India",
+      "date": "2026-11-20"
+     }
+    ],
+    "last_checked": "2026-12-06"
+   },
+   "roadmap": {
+    "label": "Proposal (Hari's campaign roadmap) — not a government commitment",
+    "horizon_days": 100,
+    "rationale": "Notifying a crop insurance scheme, under PMFBY or a state scheme, must happen before the next season's sowing. Missing that window costs a full season.",
+    "cost": {
+     "inr_crore": null,
+     "text": "Cost: internal review needed",
+     "basis": null,
+     "source": null
+    }
+   }
+  },
+  {
+   "id": "inc-ops",
+   "party": "INC",
+   "manifesto": "Abhaya Hastham (INC Telangana manifesto 2023)",
+   "group": "Manifesto (employees)",
+   "text": "Restore the Old Pension Scheme for government employees.",
+   "category": "other",
+   "scope": "state",
+   "districts": [],
+   "ac_nos": [],
+   "sources": [
+    {
+     "title": "Telangana Assembly elections results 2023 | What election promises did Congress make?",
+     "url": "https://www.thehindu.com/elections/telangana-assembly/telangana-elections-results-2023-what-election-promises-did-congress-make/article67600494.ece",
+     "publisher": "The Hindu",
+     "date": "2023-12-03"
+    }
+   ],
+   "delivery": {
+    "status": "not_started",
+    "evidence_summary": "In Sep 2026 the government agreed to a committee to study replacing CPS with OPS. Employees staged mass leave on 17 Nov 2026 demanding restoration, and no order has been issued.",
+    "evidence_sources": [
+     {
+      "title": "Govt. requests Payment Revision Commission to expedite its report and recommendations",
+      "url": "https://www.thehindu.com/news/national/telangana/govt-requests-payment-revision-commission-to-expedite-its-report-and-recommendations/article71447195.ece",
+      "publisher": "The Hindu",
+      "date": "2026-09-09"
+     },
+     {
+      "title": "Telangana govt employees to take mass leave on November 17, demand restoration of Old Pension Scheme",
+      "url": "https://telanganatoday.com/telangana-govt-employees-to-take-mass-leave-on-november-17-demand-restoration-of-old-pension-scheme",
+      "publisher": "Telangana Today",
+      "date": "2026-11-16"
+     }
+    ],
+    "last_checked": "2026-12-06"
+   },
+   "roadmap": {
+    "label": "Proposal (Hari's campaign roadmap) — not a government commitment",
+    "horizon_days": 365,
+    "rationale": "Needs an actuarial study and a fiscal impact statement before any commitment.",
+    "cost": {
+     "inr_crore": null,
+     "text": "Cost: internal review needed",
+     "basis": null,
+     "source": null
+    }
+   }
+  },
+  {
+   "id": "inc-singareni-workers",
+   "party": "INC",
+   "manifesto": "Abhaya Hastham (INC Telangana manifesto 2023)",
+   "group": "Manifesto (Singareni workers)",
+   "text": "Review the compassionate appointment system, ensure the safety and development of Singareni workers, and set up modern educational institutions in Singareni areas.",
+   "category": "jobs",
+   "scope": "district",
+   "districts": [
+    "Mancherial",
+    "Peddapalli",
+    "Bhadradri Kothagudem",
+    "Jayashankar"
+   ],
+   "ac_nos": [
+    2,
+    3,
+    4
+   ],
+   "sources": [
+    {
+     "title": "Congress Unveils 'Abhaya Hastham' Manifesto for Telangana",
+     "url": "https://www.deccanchronicle.com/nation/politics/171123/congress-unveils-6-guarantees-in-telangana-assembly-poll-manifesto.html",
+     "publisher": "Deccan Chronicle",
+     "date": "2023-11-17"
+    }
+   ],
+   "delivery": {
+    "status": "unverified",
+    "evidence_summary": "No dated evidence of implementation was found in this research pass. Needs local verification with SCCL unions and the district administration.",
+    "evidence_sources": [],
+    "last_checked": "2026-12-06"
+   },
+   "roadmap": {
+    "label": "Proposal (Hari's campaign roadmap) — not a government commitment",
+    "horizon_days": 365,
+    "rationale": "Coal-belt jobs are at risk as four mines close by 2027-28 (see the Singareni local item). Worker-family education and skilling should be packaged with the new-mine plan.",
+    "cost": {
+     "inr_crore": null,
+     "text": "Cost: internal review needed",
+     "basis": null,
+     "source": null
+    }
+   }
+  },
+  {
+   "id": "brs-kcr-bhima",
+   "party": "BRS",
+   "manifesto": "BRS manifesto 2023",
+   "group": "BRS manifesto 2023",
+   "text": "KCR Bhima: ₹5 lakh life insurance through LIC for every white-ration-card (BPL) family, about 93 lakh families, with 100% of the premium paid by the government.",
+   "category": "welfare",
+   "scope": "state",
+   "districts": [],
+   "ac_nos": [],
+   "sources": [
+    {
+     "title": "BRS Election Manifesto – 2023",
+     "url": "https://www.thehansindia.com/telangana/kcr-releases-brs-manifesto-830021",
+     "publisher": "The Hans India",
+     "date": "2023-10-15"
+    },
+    {
+     "title": "BRS promises monthly honorarium of ₹3,000 for women, superfine rice supply through PDS in manifesto",
+     "url": "https://www.thehindu.com/elections/telangana-assembly/brs-chief-kcr-releases-the-partys-manifesto-for-telangana-assembly-elections-2023/article67423344.ece",
+     "publisher": "The Hindu",
+     "date": "2023-10-15"
+    },
+    {
+     "title": "KCR promises Rs 16,000 per acre for farmers; free life insurance cover: BRS manifesto details",
+     "url": "https://www.thenewsminute.com/telangana/kcr-promises-rs-16000-per-acre-for-farmers-free-life-insurance-cover-brs-manifesto-details",
+     "publisher": "The News Minute",
+     "date": "2023-10-15"
+    }
+   ]
+  },
+  {
+   "id": "brs-saubhagya-lakshmi",
+   "party": "BRS",
+   "manifesto": "BRS manifesto 2023",
+   "group": "BRS manifesto 2023",
+   "text": "Saubhagya Lakshmi: ₹3,000 per month to eligible poor women.",
+   "category": "women",
+   "scope": "state",
+   "districts": [],
+   "ac_nos": [],
+   "sources": [
+    {
+     "title": "BRS promises monthly honorarium of ₹3,000 for women, superfine rice supply through PDS in manifesto",
+     "url": "https://www.thehindu.com/elections/telangana-assembly/brs-chief-kcr-releases-the-partys-manifesto-for-telangana-assembly-elections-2023/article67423344.ece",
+     "publisher": "The Hindu",
+     "date": "2023-10-15"
+    },
+    {
+     "title": "BRS Election Manifesto – 2023",
+     "url": "https://www.thehansindia.com/telangana/kcr-releases-brs-manifesto-830021",
+     "publisher": "The Hans India",
+     "date": "2023-10-15"
+    }
+   ]
+  },
+  {
+   "id": "brs-lpg-400",
+   "party": "BRS",
+   "manifesto": "BRS manifesto 2023",
+   "group": "BRS manifesto 2023",
+   "text": "Gas cylinder at ₹400 for eligible BPL families.",
+   "category": "welfare",
+   "scope": "state",
+   "districts": [],
+   "ac_nos": [],
+   "sources": [
+    {
+     "title": "KCR promises Rs 16,000 per acre for farmers; free life insurance cover: BRS manifesto details",
+     "url": "https://www.thenewsminute.com/telangana/kcr-promises-rs-16000-per-acre-for-farmers-free-life-insurance-cover-brs-manifesto-details",
+     "publisher": "The News Minute",
+     "date": "2023-10-15"
+    },
+    {
+     "title": "BRS manifesto attempts to trump Cong's six guarantees",
+     "url": "https://www.thehindu.com/elections/telangana-assembly/brs-manifesto-attempts-to-trump-congs-six-guarantees/article67423441.ece",
+     "publisher": "The Hindu",
+     "date": "2023-10-15"
+    }
+   ]
+  },
+  {
+   "id": "brs-aasara-5000",
+   "party": "BRS",
+   "manifesto": "BRS manifesto 2023",
+   "group": "BRS manifesto 2023",
+   "text": "Aasara pension raised from ₹2,016 to ₹5,000 over five years (₹3,016 in year one), and pensions for differently-abled people raised from ₹4,016 to ₹6,016.",
+   "category": "welfare",
+   "scope": "state",
+   "districts": [],
+   "ac_nos": [],
+   "sources": [
+    {
+     "title": "BRS Election Manifesto – 2023",
+     "url": "https://www.thehansindia.com/telangana/kcr-releases-brs-manifesto-830021",
+     "publisher": "The Hans India",
+     "date": "2023-10-15"
+    },
+    {
+     "title": "BRS promises monthly honorarium of ₹3,000 for women, superfine rice supply through PDS in manifesto",
+     "url": "https://www.thehindu.com/elections/telangana-assembly/brs-chief-kcr-releases-the-partys-manifesto-for-telangana-assembly-elections-2023/article67423344.ece",
+     "publisher": "The Hindu",
+     "date": "2023-10-15"
+    }
+   ]
+  },
+  {
+   "id": "brs-rythu-bandhu-16000",
+   "party": "BRS",
+   "manifesto": "BRS manifesto 2023",
+   "group": "BRS manifesto 2023",
+   "text": "Rythu Bandhu raised from ₹10,000 to ₹12,000 per acre per year in year one, rising to ₹16,000 over five years.",
+   "category": "farmers",
+   "scope": "state",
+   "districts": [],
+   "ac_nos": [],
+   "sources": [
+    {
+     "title": "BRS Election Manifesto – 2023",
+     "url": "https://www.thehansindia.com/telangana/kcr-releases-brs-manifesto-830021",
+     "publisher": "The Hans India",
+     "date": "2023-10-15"
+    },
+    {
+     "title": "KCR promises Rs 16,000 per acre for farmers; free life insurance cover: BRS manifesto details",
+     "url": "https://www.thenewsminute.com/telangana/kcr-promises-rs-16000-per-acre-for-farmers-free-life-insurance-cover-brs-manifesto-details",
+     "publisher": "The News Minute",
+     "date": "2023-10-15"
+    }
+   ]
+  },
+  {
+   "id": "brs-aarogyasri-15l",
+   "party": "BRS",
+   "manifesto": "BRS manifesto 2023",
+   "group": "BRS manifesto 2023",
+   "text": "Aarogyasri coverage raised to ₹15 lakh.",
+   "category": "health",
+   "scope": "state",
+   "districts": [],
+   "ac_nos": [],
+   "sources": [
+    {
+     "title": "BRS Election Manifesto – 2023",
+     "url": "https://www.thehansindia.com/telangana/kcr-releases-brs-manifesto-830021",
+     "publisher": "The Hans India",
+     "date": "2023-10-15"
+    },
+    {
+     "title": "KCR promises Rs 16,000 per acre for farmers; free life insurance cover: BRS manifesto details",
+     "url": "https://www.thenewsminute.com/telangana/kcr-promises-rs-16000-per-acre-for-farmers-free-life-insurance-cover-brs-manifesto-details",
+     "publisher": "The News Minute",
+     "date": "2023-10-15"
+    }
+   ]
+  },
+  {
+   "id": "brs-annapurna-rice",
+   "party": "BRS",
+   "manifesto": "BRS manifesto 2023",
+   "group": "BRS manifesto 2023",
+   "text": "Telangana Annapurna: superfine rice through PDS to all ration-card holders.",
+   "category": "welfare",
+   "scope": "state",
+   "districts": [],
+   "ac_nos": [],
+   "sources": [
+    {
+     "title": "BRS promises monthly honorarium of ₹3,000 for women, superfine rice supply through PDS in manifesto",
+     "url": "https://www.thehindu.com/elections/telangana-assembly/brs-chief-kcr-releases-the-partys-manifesto-for-telangana-assembly-elections-2023/article67423344.ece",
+     "publisher": "The Hindu",
+     "date": "2023-10-15"
+    }
+   ]
+  },
+  {
+   "id": "brs-2bhk-hyderabad",
+   "party": "BRS",
+   "manifesto": "BRS manifesto 2023",
+   "group": "BRS manifesto 2023",
+   "text": "One lakh 2BHK houses in Hyderabad for the poor (2BHK Dignity Housing).",
+   "category": "housing",
+   "scope": "district",
+   "districts": [
+    "Hyderabad"
+   ],
+   "ac_nos": [],
+   "sources": [
+    {
+     "title": "KCR promises Rs 16,000 per acre for farmers; free life insurance cover: BRS manifesto details",
+     "url": "https://www.thenewsminute.com/telangana/kcr-promises-rs-16000-per-acre-for-farmers-free-life-insurance-cover-brs-manifesto-details",
+     "publisher": "The News Minute",
+     "date": "2023-10-15"
+    }
+   ]
+  },
+  {
+   "id": "bjp-paddy-3100",
+   "party": "BJP",
+   "manifesto": "Sakala Janula Saubhagya Telangana (BJP manifesto 2023)",
+   "group": "BJP manifesto 2023",
+   "text": "₹3,100 per quintal MSP for paddy and procurement of all rice, including parboiled.",
+   "category": "farmers",
+   "scope": "state",
+   "districts": [],
+   "ac_nos": [],
+   "sources": [
+    {
+     "title": "Sakala Janula Saubhagya Telangana — BJP Telangana manifesto 2023 (Pragathi Pranalika, PDF copy)",
+     "url": "https://nlcbharat.org/wp-content/uploads/2024/02/VS-Telangana-BJP-2023.pdf",
+     "publisher": "BJP Telangana (hosted by NLC Bharat)",
+     "date": "2023-11-18"
+    },
+    {
+     "title": "BJP's manifesto for Telangana dodges anti-freebies policy, promises several sops",
+     "url": "https://www.thehindu.com/elections/telangana-assembly/bjps-manifesto-for-telangana-dodges-anti-freebies-policy-promises-several-sops/article67548286.ece",
+     "publisher": "The Hindu",
+     "date": "2023-11-18"
+    }
+   ]
+  },
+  {
+   "id": "bjp-input-2500",
+   "party": "BJP",
+   "manifesto": "Sakala Janula Saubhagya Telangana (BJP manifesto 2023)",
+   "group": "BJP manifesto 2023",
+   "text": "₹2,500 per acre input assistance to small and marginal farmers for seeds and fertiliser, on top of PM-Kisan and the central fertiliser subsidy.",
+   "category": "farmers",
+   "scope": "state",
+   "districts": [],
+   "ac_nos": [],
+   "sources": [
+    {
+     "title": "Sakala Janula Saubhagya Telangana — BJP Telangana manifesto 2023 (Pragathi Pranalika, PDF copy)",
+     "url": "https://nlcbharat.org/wp-content/uploads/2024/02/VS-Telangana-BJP-2023.pdf",
+     "publisher": "BJP Telangana (hosted by NLC Bharat)",
+     "date": "2023-11-18"
+    },
+    {
+     "title": "BJP's manifesto for Telangana dodges anti-freebies policy, promises several sops",
+     "url": "https://www.thehindu.com/elections/telangana-assembly/bjps-manifesto-for-telangana-dodges-anti-freebies-policy-promises-several-sops/article67548286.ece",
+     "publisher": "The Hindu",
+     "date": "2023-11-18"
+    },
+    {
+     "title": "BJP manifesto for Telangana Assembly polls: 10 lakh jobs for women, 4 cylinders",
+     "url": "https://www.indiatoday.in/elections/telangana-assembly-polls-2023/story/telangana-assembly-election-bjp-election-manifesto-promises-jobs-for-women-gas-cylinders-2464663-2023-11-18",
+     "publisher": "India Today",
+     "date": "2023-11-18"
+    }
+   ]
+  },
+  {
+   "id": "bjp-free-fertiliser",
+   "party": "BJP",
+   "manifesto": "Sakala Janula Saubhagya Telangana (BJP manifesto 2023)",
+   "group": "BJP manifesto 2023",
+   "text": "Free fertiliser for every farmer, per acre per crop for two crops: 4 bags of urea and 2 bags of DAP.",
+   "category": "farmers",
+   "scope": "state",
+   "districts": [],
+   "ac_nos": [],
+   "sources": [
+    {
+     "title": "Sakala Janula Saubhagya Telangana — BJP Telangana manifesto 2023 (Pragathi Pranalika, PDF copy)",
+     "url": "https://nlcbharat.org/wp-content/uploads/2024/02/VS-Telangana-BJP-2023.pdf",
+     "publisher": "BJP Telangana (hosted by NLC Bharat)",
+     "date": "2023-11-18"
+    }
+   ]
+  },
+  {
+   "id": "bjp-crop-insurance",
+   "party": "BJP",
+   "manifesto": "Sakala Janula Saubhagya Telangana (BJP manifesto 2023)",
+   "group": "BJP manifesto 2023",
+   "text": "Implement PMFBY with the state paying farmers' premium, and minimum ₹15,000 compensation for crop loss.",
+   "category": "farmers",
+   "scope": "state",
+   "districts": [],
+   "ac_nos": [],
+   "sources": [
+    {
+     "title": "Sakala Janula Saubhagya Telangana — BJP Telangana manifesto 2023 (Pragathi Pranalika, PDF copy)",
+     "url": "https://nlcbharat.org/wp-content/uploads/2024/02/VS-Telangana-BJP-2023.pdf",
+     "publisher": "BJP Telangana (hosted by NLC Bharat)",
+     "date": "2023-11-18"
+    },
+    {
+     "title": "BJP's manifesto for Telangana dodges anti-freebies policy, promises several sops",
+     "url": "https://www.thehindu.com/elections/telangana-assembly/bjps-manifesto-for-telangana-dodges-anti-freebies-policy-promises-several-sops/article67548286.ece",
+     "publisher": "The Hindu",
+     "date": "2023-11-18"
+    }
+   ]
+  },
+  {
+   "id": "bjp-4-lpg",
+   "party": "BJP",
+   "manifesto": "Sakala Janula Saubhagya Telangana (BJP manifesto 2023)",
+   "group": "BJP manifesto 2023",
+   "text": "Four free LPG cylinders a year to Ujjwala beneficiaries.",
+   "category": "welfare",
+   "scope": "state",
+   "districts": [],
+   "ac_nos": [],
+   "sources": [
+    {
+     "title": "Sakala Janula Saubhagya Telangana — BJP Telangana manifesto 2023 (Pragathi Pranalika, PDF copy)",
+     "url": "https://nlcbharat.org/wp-content/uploads/2024/02/VS-Telangana-BJP-2023.pdf",
+     "publisher": "BJP Telangana (hosted by NLC Bharat)",
+     "date": "2023-11-18"
+    },
+    {
+     "title": "BJP's manifesto for Telangana dodges anti-freebies policy, promises several sops",
+     "url": "https://www.thehindu.com/elections/telangana-assembly/bjps-manifesto-for-telangana-dodges-anti-freebies-policy-promises-several-sops/article67548286.ece",
+     "publisher": "The Hindu",
+     "date": "2023-11-18"
+    },
+    {
+     "title": "BJP manifesto for Telangana Assembly polls: 10 lakh jobs for women, 4 cylinders",
+     "url": "https://www.indiatoday.in/elections/telangana-assembly-polls-2023/story/telangana-assembly-election-bjp-election-manifesto-promises-jobs-for-women-gas-cylinders-2464663-2023-11-18",
+     "publisher": "India Today",
+     "date": "2023-11-18"
+    }
+   ]
+  },
+  {
+   "id": "bjp-girl-fd",
+   "party": "BJP",
+   "manifesto": "Sakala Janula Saubhagya Telangana (BJP manifesto 2023)",
+   "group": "BJP manifesto 2023",
+   "text": "Aada-Bidda Bharosa: a government fixed deposit at the birth of a girl, redeemable for ₹2 lakh at age 21.",
+   "category": "women",
+   "scope": "state",
+   "districts": [],
+   "ac_nos": [],
+   "sources": [
+    {
+     "title": "Sakala Janula Saubhagya Telangana — BJP Telangana manifesto 2023 (Pragathi Pranalika, PDF copy)",
+     "url": "https://nlcbharat.org/wp-content/uploads/2024/02/VS-Telangana-BJP-2023.pdf",
+     "publisher": "BJP Telangana (hosted by NLC Bharat)",
+     "date": "2023-11-18"
+    },
+    {
+     "title": "BJP's manifesto for Telangana dodges anti-freebies policy, promises several sops",
+     "url": "https://www.thehindu.com/elections/telangana-assembly/bjps-manifesto-for-telangana-dodges-anti-freebies-policy-promises-several-sops/article67548286.ece",
+     "publisher": "The Hindu",
+     "date": "2023-11-18"
+    }
+   ]
+  },
+  {
+   "id": "bjp-laptops",
+   "party": "BJP",
+   "manifesto": "Sakala Janula Saubhagya Telangana (BJP manifesto 2023)",
+   "group": "BJP manifesto 2023",
+   "text": "Free laptops for girl students in degree and professional colleges.",
+   "category": "education",
+   "scope": "state",
+   "districts": [],
+   "ac_nos": [],
+   "sources": [
+    {
+     "title": "Sakala Janula Saubhagya Telangana — BJP Telangana manifesto 2023 (Pragathi Pranalika, PDF copy)",
+     "url": "https://nlcbharat.org/wp-content/uploads/2024/02/VS-Telangana-BJP-2023.pdf",
+     "publisher": "BJP Telangana (hosted by NLC Bharat)",
+     "date": "2023-11-18"
+    },
+    {
+     "title": "BJP's manifesto for Telangana dodges anti-freebies policy, promises several sops",
+     "url": "https://www.thehindu.com/elections/telangana-assembly/bjps-manifesto-for-telangana-dodges-anti-freebies-policy-promises-several-sops/article67548286.ece",
+     "publisher": "The Hindu",
+     "date": "2023-11-18"
+    }
+   ]
+  },
+  {
+   "id": "bjp-shg-1pc",
+   "party": "BJP",
+   "manifesto": "Sakala Janula Saubhagya Telangana (BJP manifesto 2023)",
+   "group": "BJP manifesto 2023",
+   "text": "Loans to women's self-help groups at 1% interest.",
+   "category": "women",
+   "scope": "state",
+   "districts": [],
+   "ac_nos": [],
+   "sources": [
+    {
+     "title": "Sakala Janula Saubhagya Telangana — BJP Telangana manifesto 2023 (Pragathi Pranalika, PDF copy)",
+     "url": "https://nlcbharat.org/wp-content/uploads/2024/02/VS-Telangana-BJP-2023.pdf",
+     "publisher": "BJP Telangana (hosted by NLC Bharat)",
+     "date": "2023-11-18"
+    }
+   ]
+  },
+  {
+   "id": "bjp-turmeric",
+   "party": "BJP",
+   "manifesto": "Sakala Janula Saubhagya Telangana (BJP manifesto 2023)",
+   "group": "BJP manifesto 2023",
+   "text": "Market intervention fund for turmeric and a Turmeric City in Nizamabad.",
+   "category": "farmers",
+   "scope": "district",
+   "districts": [
+    "Nizamabad"
+   ],
+   "ac_nos": [],
+   "sources": [
+    {
+     "title": "Sakala Janula Saubhagya Telangana — BJP Telangana manifesto 2023 (Pragathi Pranalika, PDF copy)",
+     "url": "https://nlcbharat.org/wp-content/uploads/2024/02/VS-Telangana-BJP-2023.pdf",
+     "publisher": "BJP Telangana (hosted by NLC Bharat)",
+     "date": "2023-11-18"
+    },
+    {
+     "title": "BJP's manifesto for Telangana dodges anti-freebies policy, promises several sops",
+     "url": "https://www.thehindu.com/elections/telangana-assembly/bjps-manifesto-for-telangana-dodges-anti-freebies-policy-promises-several-sops/article67548286.ece",
+     "publisher": "The Hindu",
+     "date": "2023-11-18"
+    }
+   ]
+  },
+  {
+   "id": "bjp-probe",
+   "party": "BJP",
+   "manifesto": "Sakala Janula Saubhagya Telangana (BJP manifesto 2023)",
+   "group": "BJP manifesto 2023",
+   "text": "Probe by a retired Supreme Court judge into alleged irregularities in BRS-era projects and schemes, including the Dharani portal.",
+   "category": "other",
+   "scope": "state",
+   "districts": [],
+   "ac_nos": [],
+   "sources": [
+    {
+     "title": "BJP's manifesto for Telangana dodges anti-freebies policy, promises several sops",
+     "url": "https://www.thehindu.com/elections/telangana-assembly/bjps-manifesto-for-telangana-dodges-anti-freebies-policy-promises-several-sops/article67548286.ece",
+     "publisher": "The Hindu",
+     "date": "2023-11-18"
+    }
+   ]
+  }
+ ],
+ "local_items": [
+  {
+   "id": "loc-oldcity-metro",
+   "type": "pending_project",
+   "title": "Old City Metro: MGBS–Chandrayangutta corridor (7.5 km, part of Metro Phase II-A)",
+   "category": "roads/connectivity",
+   "scope": "constituency",
+   "districts": [
+    "Hyderabad"
+   ],
+   "ac_nos": [
+    66,
+    67
+   ],
+   "ac_basis": "Corridor runs through the Old City to Chandrayangutta (Charminar and Chandrayangutta seats). Exact AC split not verified.",
+   "owner": "Govt of Telangana / HMRL (Phase II-A approved by the Centre)",
+   "delivery": {
+    "status": "in_progress",
+    "evidence_summary": "Cost ₹2,886 crore. 833 of 888 affected properties have been acquired, with more than ₹800 crore paid in compensation. Civil-works tenders were expected in late Nov or early Dec 2026, with pillar work targeted for Jan 2027. The Centre approved Phase II-A (5 corridors, 76.4 km, ₹24,269 crore, target 2029).",
+    "evidence_sources": [
+     {
+      "title": "Old City Metro: Demolitions Accelerated at Chandrayangutta",
+      "url": "https://www.deccanchronicle.com/southern-states/telangana/old-city-metro-demolitions-accelerated-at-chandrayangutta-1995569",
+      "publisher": "Deccan Chronicle",
+      "date": "2026-10-13"
+     },
+     {
+      "title": "Preparatory works gather pace for Darulshifa-Chandrayangutta Metro corridor",
+      "url": "https://telanganatoday.com/preparatory-works-gather-pace-for-darulshifa-chandrayangutta-metro-corridor",
+      "publisher": "Telangana Today",
+      "date": "2026-11-10"
+     },
+     {
+      "title": "Govt of India approves ₹24,269 crore Hyderabad Metro Phase 2 Project with five new corridors",
+      "url": "https://metrorailtoday.com/news/govt-of-india-approves-24269-crore-hyderabad-metro-phase-2-project-with-five-new-corridors",
+      "publisher": "Rail & Metro Today",
+      "date": null,
+      "accessed": "2026-12-06"
+     }
+    ],
+    "last_checked": "2026-12-06"
+   },
+   "sources": [
+    {
+     "title": "Old City Metro: Demolitions Accelerated at Chandrayangutta",
+     "url": "https://www.deccanchronicle.com/southern-states/telangana/old-city-metro-demolitions-accelerated-at-chandrayangutta-1995569",
+     "publisher": "Deccan Chronicle",
+     "date": "2026-10-13"
+    },
+    {
+     "title": "Preparatory works gather pace for Darulshifa-Chandrayangutta Metro corridor",
+     "url": "https://telanganatoday.com/preparatory-works-gather-pace-for-darulshifa-chandrayangutta-metro-corridor",
+     "publisher": "Telangana Today",
+     "date": "2026-11-10"
+    },
+    {
+     "title": "Govt of India approves ₹24,269 crore Hyderabad Metro Phase 2 Project with five new corridors",
+     "url": "https://metrorailtoday.com/news/govt-of-india-approves-24269-crore-hyderabad-metro-phase-2-project-with-five-new-corridors",
+     "publisher": "Rail & Metro Today",
+     "date": null,
+     "accessed": "2026-12-06"
+    }
+   ],
+   "roadmap": {
+    "label": "Proposal (Hari's campaign roadmap) — not a government commitment",
+    "horizon_days": 1000,
+    "rationale": "Civil construction only begins in 2027. Track the 55 remaining properties, including heritage structures, and fair compensation.",
+    "cost": {
+     "inr_crore": 2886,
+     "text": "₹2,886 crore",
+     "basis": "Project estimate reported for the 7.5 km corridor",
+     "source": {
+      "title": "Old City Metro: Demolitions Accelerated at Chandrayangutta",
+      "url": "https://www.deccanchronicle.com/southern-states/telangana/old-city-metro-demolitions-accelerated-at-chandrayangutta-1995569",
+      "publisher": "Deccan Chronicle",
+      "date": "2026-10-13"
+     }
+    }
+   }
+  },
+  {
+   "id": "loc-metro-2b-medchal",
+   "type": "pending_project",
+   "title": "Metro Phase II-B: JBS–Medchal (24.5 km) and JBS–Shamirpet (22 km) corridors",
+   "category": "roads/connectivity",
+   "scope": "constituency",
+   "districts": [
+    "Hyderabad",
+    "Medchal Malkajgiri"
+   ],
+   "ac_nos": [
+    71,
+    45,
+    43
+   ],
+   "ac_basis": "Route via Bowenpally (Secunderabad Cantt) and Kompally (Quthbullapur) to Medchal, as named in the reporting. Not verified against the AC map.",
+   "owner": "Govt of Telangana / HMRL; awaiting Government of India approval",
+   "delivery": {
+    "status": "not_started",
+    "evidence_summary": "The state cabinet approved Phase II-B and the DPR was sent to the Centre in Jun 2025: JBS–Medchal ₹6,946 crore and JBS–Shamirpet ₹5,465 crore. In Aug 2026 residents rallied for approval, and the proposal was still awaiting central sanction.",
+    "evidence_sources": [
+     {
+      "title": "Metro Rail Phase 2 (B) proposal submitted to GoI (press note, 21.06.2025)",
+      "url": "https://hmrl.co.in/wp-content/uploads/2025/06/Metro-Rail-Phase-2-B-proposal-submitted-to-GoI.pdf",
+      "publisher": "Hyderabad Metro Rail Ltd (HMRL)",
+      "date": "2025-06-21"
+     },
+     {
+      "title": "'Bring the Metro to Medchal': Residents take out rally seeking approval for Phase-II extension",
+      "url": "https://newsmeter.in/hyderabad/bring-the-metro-to-medchal-residents-take-out-rally-seeking-approval-for-phase-ii-extension-772862",
+      "publisher": "NewsMeter",
+      "date": "2026-08-02"
+     }
+    ],
+    "last_checked": "2026-12-06"
+   },
+   "sources": [
+    {
+     "title": "Metro Rail Phase 2 (B) proposal submitted to GoI (press note, 21.06.2025)",
+     "url": "https://hmrl.co.in/wp-content/uploads/2025/06/Metro-Rail-Phase-2-B-proposal-submitted-to-GoI.pdf",
+     "publisher": "Hyderabad Metro Rail Ltd (HMRL)",
+     "date": "2025-06-21"
+    },
+    {
+     "title": "'Bring the Metro to Medchal': Residents take out rally seeking approval for Phase-II extension",
+     "url": "https://newsmeter.in/hyderabad/bring-the-metro-to-medchal-residents-take-out-rally-seeking-approval-for-phase-ii-extension-772862",
+     "publisher": "NewsMeter",
+     "date": "2026-08-02"
+    }
+   ],
+   "roadmap": {
+    "label": "Proposal (Hari's campaign roadmap) — not a government commitment",
+    "horizon_days": 365,
+    "rationale": "The first milestone is central approval and a funding agreement. Construction would follow over about 3 years.",
+    "cost": {
+     "inr_crore": 6946,
+     "text": "₹6,946 crore",
+     "basis": "HMRL estimate, JBS–Medchal corridor only (JBS–Shamirpet: ₹5,465 crore)",
+     "source": {
+      "title": "Metro Rail Phase 2 (B) proposal submitted to GoI (press note, 21.06.2025)",
+      "url": "https://hmrl.co.in/wp-content/uploads/2025/06/Metro-Rail-Phase-2-B-proposal-submitted-to-GoI.pdf",
+      "publisher": "Hyderabad Metro Rail Ltd (HMRL)",
+      "date": "2025-06-21"
+     }
+    }
+   }
+  },
+  {
+   "id": "loc-uppal-elevated",
+   "type": "pending_project",
+   "title": "Uppal–Narapally elevated corridor (6.2 km, NH-163)",
+   "category": "roads/connectivity",
+   "scope": "constituency",
+   "districts": [
+    "Medchal Malkajgiri"
+   ],
+   "ac_nos": [
+    47
+   ],
+   "ac_basis": "Uppal is named in the project title.",
+   "owner": "Union MoRTH / State R&B",
+   "delivery": {
+    "status": "stalled",
+    "evidence_summary": "Started in 2018. The piers are complete, but girder placement had not begun by Oct 2026. The R&B Minister set a revised deadline of June 2027 (Sep 2026), which Telangana Today reports may slip.",
+    "evidence_sources": [
+     {
+      "title": "Uppal–Narapally flyover to open by June 2027: Telangana Minister Komatireddy",
+      "url": "https://www.thehindu.com/news/cities/Hyderabad/uppalnarapally-flyover-to-open-by-june-2027-telangana-minister-komatireddy/article71451390.ece",
+      "publisher": "The Hindu",
+      "date": "2026-09-10"
+     },
+     {
+      "title": "Eight years after launch, Uppal elevated corridor work drags on, commuters fume",
+      "url": "https://telanganatoday.com/eight-years-after-launch-uppal-elevated-corridor-work-drags-on-commuters-fume",
+      "publisher": "Telangana Today",
+      "date": "2026-10-25"
+     }
+    ],
+    "last_checked": "2026-12-06"
+   },
+   "sources": [
+    {
+     "title": "Uppal–Narapally flyover to open by June 2027: Telangana Minister Komatireddy",
+     "url": "https://www.thehindu.com/news/cities/Hyderabad/uppalnarapally-flyover-to-open-by-june-2027-telangana-minister-komatireddy/article71451390.ece",
+     "publisher": "The Hindu",
+     "date": "2026-09-10"
+    },
+    {
+     "title": "Eight years after launch, Uppal elevated corridor work drags on, commuters fume",
+     "url": "https://telanganatoday.com/eight-years-after-launch-uppal-elevated-corridor-work-drags-on-commuters-fume",
+     "publisher": "Telangana Today",
+     "date": "2026-10-25"
+    }
+   ],
+   "roadmap": {
+    "label": "Proposal (Hari's campaign roadmap) — not a government commitment",
+    "horizon_days": 365,
+    "rationale": "The structure is substantially built, so a funded push on girders can finish it within a year.",
+    "cost": {
+     "inr_crore": null,
+     "text": "Cost: internal review needed",
+     "basis": null,
+     "source": null
+    }
+   }
+  },
+  {
+   "id": "loc-paradise-corridors",
+   "type": "pending_project",
+   "title": "Paradise–Shamirpet (SH-1, about 18 km) and Paradise–Dairy Farm (NH-44, 5.4 km) elevated corridors",
+   "category": "roads/connectivity",
+   "scope": "constituency",
+   "districts": [
+    "Hyderabad",
+    "Medchal Malkajgiri"
+   ],
+   "ac_nos": [
+    71,
+    43
+   ],
+   "ac_basis": "Runs through Secunderabad Cantonment (Bowenpally, Tadbund) towards Shamirpet (Medchal AC).",
+   "owner": "HMDA",
+   "delivery": {
+    "status": "in_progress",
+    "evidence_summary": "The twin corridors are reported at ₹5,750 crore combined. NH-44 (₹1,487 crore) is waiting on defence permission for 1 km and on airport clearance for a 600 m tunnel. SH-1 is expected to finish by early 2028.",
+    "evidence_sources": [
+     {
+      "title": "Work gathers pace on Hyderabad's Rs 5,750-crore twin elevated corridors",
+      "url": "https://www.newindianexpress.com/cities/hyderabad/2026/Jul/05/work-gathers-pace-on-hyderabads-rs-5750-crore-twin-elevated-corridors",
+      "publisher": "The New Indian Express",
+      "date": "2026-07-05"
+     },
+     {
+      "title": "HMDA's Elevated Corridor Construction From Paradise to Dairy Farm Gained Speed",
+      "url": "https://www.deccanchronicle.com/southern-states/telangana/hmdas-elevated-corridor-construction-from-paradise-to-dairy-farm-gained-speed-1968440",
+      "publisher": "Deccan Chronicle",
+      "date": "2026-07-04"
+     },
+     {
+      "title": "Hyderabad's Paradise-Shamirpet elevated corridor hopes to take long-distance traffic off local roads",
+      "url": "https://www.thehindu.com/news/cities/Hyderabad/hyderabads-paradise-shamirpet-elevated-corridor-hopes-to-take-long-distance-traffic-off-local-roads/article71488339.ece",
+      "publisher": "The Hindu",
+      "date": "2026-09-21"
+     }
+    ],
+    "last_checked": "2026-12-06"
+   },
+   "sources": [
+    {
+     "title": "Work gathers pace on Hyderabad's Rs 5,750-crore twin elevated corridors",
+     "url": "https://www.newindianexpress.com/cities/hyderabad/2026/Jul/05/work-gathers-pace-on-hyderabads-rs-5750-crore-twin-elevated-corridors",
+     "publisher": "The New Indian Express",
+     "date": "2026-07-05"
+    },
+    {
+     "title": "HMDA's Elevated Corridor Construction From Paradise to Dairy Farm Gained Speed",
+     "url": "https://www.deccanchronicle.com/southern-states/telangana/hmdas-elevated-corridor-construction-from-paradise-to-dairy-farm-gained-speed-1968440",
+     "publisher": "Deccan Chronicle",
+     "date": "2026-07-04"
+    },
+    {
+     "title": "Hyderabad's Paradise-Shamirpet elevated corridor hopes to take long-distance traffic off local roads",
+     "url": "https://www.thehindu.com/news/cities/Hyderabad/hyderabads-paradise-shamirpet-elevated-corridor-hopes-to-take-long-distance-traffic-off-local-roads/article71488339.ece",
+     "publisher": "The Hindu",
+     "date": "2026-09-21"
+    }
+   ],
+   "roadmap": {
+    "label": "Proposal (Hari's campaign roadmap) — not a government commitment",
+    "horizon_days": 1000,
+    "rationale": "Pending defence land and airport-tunnel clearances put completion beyond one year.",
+    "cost": {
+     "inr_crore": 5750,
+     "text": "₹5,750 crore",
+     "basis": "Combined estimate for both corridors as reported",
+     "source": {
+      "title": "Work gathers pace on Hyderabad's Rs 5,750-crore twin elevated corridors",
+      "url": "https://www.newindianexpress.com/cities/hyderabad/2026/Jul/05/work-gathers-pace-on-hyderabads-rs-5750-crore-twin-elevated-corridors",
+      "publisher": "The New Indian Express",
+      "date": "2026-07-05"
+     }
+    }
+   }
+  },
+  {
+   "id": "loc-kukatpally-flyovers",
+   "type": "pending_project",
+   "title": "Twin flyovers at Kukatpally 'Y' junction and IDL Lake junction (NH-65, H-CITI)",
+   "category": "roads/connectivity",
+   "scope": "constituency",
+   "districts": [
+    "Medchal Malkajgiri"
+   ],
+   "ac_nos": [
+    46
+   ],
+   "ac_basis": "Kukatpally is named in the project.",
+   "owner": "GHMC",
+   "delivery": {
+    "status": "in_progress",
+    "evidence_summary": "₹180 crore project, sanctioned Dec 2024. The Kukatpally 'Y' junction work was awarded to KNR Constructions for ₹72.80 crore on a 24-month schedule (Sep 2025). Progress on site was not verified.",
+    "evidence_sources": [
+     {
+      "title": "GHMC to build twin three-lane flyovers at Kukatpally 'Y' junction",
+      "url": "https://www.newindianexpress.com/states/telangana/2025/Jun/20/ghmc-to-build-twin-three-lane-flyovers-at-kukatpally-y-junction",
+      "publisher": "The New Indian Express",
+      "date": "2025-06-20"
+     },
+     {
+      "title": "KNR Constructions Ltd receives LoA from GHMC for flyover construction",
+      "url": "https://www.equitybulls.com/news/362265/knr-constructions-ltd-receives-loa-from-ghmc-for-flyover-construction",
+      "publisher": "EquityBulls",
+      "date": "2025-09-30"
+     }
+    ],
+    "last_checked": "2026-12-06"
+   },
+   "sources": [
+    {
+     "title": "GHMC to build twin three-lane flyovers at Kukatpally 'Y' junction",
+     "url": "https://www.newindianexpress.com/states/telangana/2025/Jun/20/ghmc-to-build-twin-three-lane-flyovers-at-kukatpally-y-junction",
+     "publisher": "The New Indian Express",
+     "date": "2025-06-20"
+    },
+    {
+     "title": "KNR Constructions Ltd receives LoA from GHMC for flyover construction",
+     "url": "https://www.equitybulls.com/news/362265/knr-constructions-ltd-receives-loa-from-ghmc-for-flyover-construction",
+     "publisher": "EquityBulls",
+     "date": "2025-09-30"
+    }
+   ],
+   "roadmap": {
+    "label": "Proposal (Hari's campaign roadmap) — not a government commitment",
+    "horizon_days": 365,
+    "rationale": "The contract is awarded, so the task is to monitor progress against its 24-month schedule.",
+    "cost": {
+     "inr_crore": 180,
+     "text": "₹180 crore",
+     "basis": "Sanctioned project cost (both junctions)",
+     "source": {
+      "title": "GHMC to build twin three-lane flyovers at Kukatpally 'Y' junction",
+      "url": "https://www.newindianexpress.com/states/telangana/2025/Jun/20/ghmc-to-build-twin-three-lane-flyovers-at-kukatpally-y-junction",
+      "publisher": "The New Indian Express",
+      "date": "2025-06-20"
+     }
+    }
+   }
+  },
+  {
+   "id": "loc-ogh-goshamahal",
+   "type": "pending_project",
+   "title": "New Osmania General Hospital at Goshamahal (2,000 beds)",
+   "category": "health",
+   "scope": "constituency",
+   "districts": [
+    "Hyderabad"
+   ],
+   "ac_nos": [
+    65
+   ],
+   "ac_basis": "Goshamahal is named in the project.",
+   "owner": "Govt of Telangana",
+   "delivery": {
+    "status": "in_progress",
+    "evidence_summary": "Foundation stone laid on 31 Jan 2025, cost ₹2,700 crore. About 25% complete by Oct 2026, targeted for 31 Dec 2027.",
+    "evidence_sources": [
+     {
+      "title": "₹2700 crore new Osmania General Hospital in Hyderabad to be ready in two years",
+      "url": "https://www.thehindu.com/news/cities/Hyderabad/telangana-cm-lays-foundation-stone-for-new-osmania-general-hospital-in-hyderabads-goshamahal/article69162829.ece",
+      "publisher": "The Hindu",
+      "date": "2025-01-31"
+     },
+     {
+      "title": "New OGH Construction Reaches 25 Per Cent",
+      "url": "https://www.deccanchronicle.com/southern-states/telangana/new-ogh-construction-reaches-25-per-cent-1993921",
+      "publisher": "Deccan Chronicle",
+      "date": "2026-10-07"
+     }
+    ],
+    "last_checked": "2026-12-06"
+   },
+   "sources": [
+    {
+     "title": "₹2700 crore new Osmania General Hospital in Hyderabad to be ready in two years",
+     "url": "https://www.thehindu.com/news/cities/Hyderabad/telangana-cm-lays-foundation-stone-for-new-osmania-general-hospital-in-hyderabads-goshamahal/article69162829.ece",
+     "publisher": "The Hindu",
+     "date": "2025-01-31"
+    },
+    {
+     "title": "New OGH Construction Reaches 25 Per Cent",
+     "url": "https://www.deccanchronicle.com/southern-states/telangana/new-ogh-construction-reaches-25-per-cent-1993921",
+     "publisher": "Deccan Chronicle",
+     "date": "2026-10-07"
+    }
+   ],
+   "roadmap": {
+    "label": "Proposal (Hari's campaign roadmap) — not a government commitment",
+    "horizon_days": 365,
+    "rationale": "Track it against the Dec 2027 deadline and plan staffing early.",
+    "cost": {
+     "inr_crore": 2700,
+     "text": "₹2,700 crore",
+     "basis": "Government estimate including equipment",
+     "source": {
+      "title": "₹2700 crore new Osmania General Hospital in Hyderabad to be ready in two years",
+      "url": "https://www.thehindu.com/news/cities/Hyderabad/telangana-cm-lays-foundation-stone-for-new-osmania-general-hospital-in-hyderabads-goshamahal/article69162829.ece",
+      "publisher": "The Hindu",
+      "date": "2025-01-31"
+     }
+    }
+   }
+  },
+  {
+   "id": "loc-amberpet-flyover",
+   "type": "pending_project",
+   "title": "Amberpet–Golnaka flyover",
+   "category": "roads/connectivity",
+   "scope": "constituency",
+   "districts": [
+    "Hyderabad"
+   ],
+   "ac_nos": [
+    59
+   ],
+   "ac_basis": "Amberpet is named in the project.",
+   "owner": "National Highway project",
+   "delivery": {
+    "status": "delivered",
+    "evidence_summary": "Opened to traffic on 26 Feb 2025. Congestion continues below the flyover.",
+    "evidence_sources": [
+     {
+      "title": "New Amberpet flyover in Hyderabad opened for motorists",
+      "url": "https://www.deccanchronicle.com/southern-states/telangana/new-amberpet-flyover-in-hyderabad-opened-for-motorists-1863596",
+      "publisher": "Deccan Chronicle",
+      "date": "2025-02-26"
+     },
+     {
+      "title": "Amberpet flyover opens, but traffic chaos continues under it",
+      "url": "https://www.thehindu.com/news/cities/Hyderabad/17-km-hyderabads-amberpet-flyover-opened-to-people-sans-ceremony/article69265338.ece",
+      "publisher": "The Hindu",
+      "date": "2025-02-26"
+     }
+    ],
+    "last_checked": "2026-12-06"
+   },
+   "sources": [
+    {
+     "title": "New Amberpet flyover in Hyderabad opened for motorists",
+     "url": "https://www.deccanchronicle.com/southern-states/telangana/new-amberpet-flyover-in-hyderabad-opened-for-motorists-1863596",
+     "publisher": "Deccan Chronicle",
+     "date": "2025-02-26"
+    },
+    {
+     "title": "Amberpet flyover opens, but traffic chaos continues under it",
+     "url": "https://www.thehindu.com/news/cities/Hyderabad/17-km-hyderabads-amberpet-flyover-opened-to-people-sans-ceremony/article69265338.ece",
+     "publisher": "The Hindu",
+     "date": "2025-02-26"
+    }
+   ]
+  },
+  {
+   "id": "loc-godavari-water",
+   "type": "pending_project",
+   "title": "Godavari Drinking Water Supply Scheme Phase II & III (Mallannasagar → Hyderabad, 20 TMC)",
+   "category": "water",
+   "scope": "district",
+   "districts": [
+    "Hyderabad",
+    "Medchal Malkajgiri",
+    "Ranga Reddy"
+   ],
+   "ac_nos": [],
+   "ac_basis": "City-wide supply scheme; not tied to specific seats.",
+   "owner": "HMWSSB",
+   "delivery": {
+    "status": "in_progress",
+    "evidence_summary": "Orders to start works were issued in Aug 2026, with completion targeted for Oct 2027. It includes 2.5 TMC to refill Osmansagar and Himayatsagar and to support the Musi.",
+    "evidence_sources": [
+     {
+      "title": "Green Light for Rs 7,360-Cr Godavari Water Project To Fill Twin Reservoirs and Rejuvenate Musi",
+      "url": "https://www.deccanchronicle.com/southern-states/telangana/green-light-for-rs-7360-cr-godavari-water-project-to-fill-twin-reservoirs-and-rejuvenate-musi-1983832",
+      "publisher": "Deccan Chronicle",
+      "date": "2026-08-31"
+     },
+     {
+      "title": "Godavari Water Project Works Expedited; Completion Targeted By October 2027",
+      "url": "https://www.deccanchronicle.com/southern-states/telangana/godavari-water-project-works-expedited-completion-targeted-by-october-2027-1980536",
+      "publisher": "Deccan Chronicle",
+      "date": "2026-08-19"
+     }
+    ],
+    "last_checked": "2026-12-06"
+   },
+   "sources": [
+    {
+     "title": "Green Light for Rs 7,360-Cr Godavari Water Project To Fill Twin Reservoirs and Rejuvenate Musi",
+     "url": "https://www.deccanchronicle.com/southern-states/telangana/green-light-for-rs-7360-cr-godavari-water-project-to-fill-twin-reservoirs-and-rejuvenate-musi-1983832",
+     "publisher": "Deccan Chronicle",
+     "date": "2026-08-31"
+    },
+    {
+     "title": "Godavari Water Project Works Expedited; Completion Targeted By October 2027",
+     "url": "https://www.deccanchronicle.com/southern-states/telangana/godavari-water-project-works-expedited-completion-targeted-by-october-2027-1980536",
+     "publisher": "Deccan Chronicle",
+     "date": "2026-08-19"
+    }
+   ],
+   "roadmap": {
+    "label": "Proposal (Hari's campaign roadmap) — not a government commitment",
+    "horizon_days": 1000,
+    "rationale": "A large pipeline and treatment-plant project with a 2027 target. Ensure the last-mile distribution reaches deficit colonies.",
+    "cost": {
+     "inr_crore": 7360,
+     "text": "₹7,360 crore",
+     "basis": "Project estimate",
+     "source": {
+      "title": "Green Light for Rs 7,360-Cr Godavari Water Project To Fill Twin Reservoirs and Rejuvenate Musi",
+      "url": "https://www.deccanchronicle.com/southern-states/telangana/green-light-for-rs-7360-cr-godavari-water-project-to-fill-twin-reservoirs-and-rejuvenate-musi-1983832",
+      "publisher": "Deccan Chronicle",
+      "date": "2026-08-31"
+     }
+    }
+   }
+  },
+  {
+   "id": "loc-musi-phase1",
+   "type": "pending_project",
+   "title": "Musi Riverfront Development Phase-1 (21 km, Himayatsagar/Osmansagar to Bapughat)",
+   "category": "urban",
+   "scope": "district",
+   "districts": [
+    "Hyderabad",
+    "Ranga Reddy"
+   ],
+   "ac_nos": [
+    64
+   ],
+   "ac_basis": "Phase-1 ends at Bapughat/Langar Houz. On the AC map, the Musi line intersects Karwan. Most of Phase-1 is upstream in Rajendranagar (not one of our seats).",
+   "owner": "Musi Riverfront Development Corporation",
+   "delivery": {
+    "status": "in_progress",
+    "evidence_summary": "Cabinet approval on 2 Jul 2026 at ₹7,345.12 crore, excluding land acquisition. Funding: ₹4,500 crore ADB loan and ₹2,845.12 crore from HMDA/TGIIC. Tenders drew interest from firms in 48 countries (Nov 2026). See the Musi case study in ventures.json.",
+    "evidence_sources": [
+     {
+      "title": "Telangana Cabinet Approves Musi Phase-1 Works at a Cost of Rs 7,345 Cr",
+      "url": "https://www.deccanchronicle.com/southern-states/telangana/telangana-cabinet-approves-musi-phase-1-works-at-a-cost-of-rs-7345-cr-1967967",
+      "publisher": "Deccan Chronicle",
+      "date": "2026-07-03"
+     },
+     {
+      "title": "Sliding rupee value comes as a blessing for Telangana's Musi project",
+      "url": "https://www.thehindu.com/news/national/telangana/sliding-rupee-value-comes-as-a-blessing-for-telanganas-musi-project/article71203497.ece",
+      "publisher": "The Hindu",
+      "date": "2026-07-10"
+     },
+     {
+      "title": "Musi project draws interest from firms in 48 countries",
+      "url": "https://hyderabadmail.com/musi-riverfront-project-global-tenders-48-countries-hyderabad/",
+      "publisher": "Hyderabad Mail",
+      "date": "2026-11-07"
+     }
+    ],
+    "last_checked": "2026-12-06"
+   },
+   "sources": [
+    {
+     "title": "Telangana Cabinet Approves Musi Phase-1 Works at a Cost of Rs 7,345 Cr",
+     "url": "https://www.deccanchronicle.com/southern-states/telangana/telangana-cabinet-approves-musi-phase-1-works-at-a-cost-of-rs-7345-cr-1967967",
+     "publisher": "Deccan Chronicle",
+     "date": "2026-07-03"
+    },
+    {
+     "title": "Sliding rupee value comes as a blessing for Telangana's Musi project",
+     "url": "https://www.thehindu.com/news/national/telangana/sliding-rupee-value-comes-as-a-blessing-for-telanganas-musi-project/article71203497.ece",
+     "publisher": "The Hindu",
+     "date": "2026-07-10"
+    },
+    {
+     "title": "Musi project draws interest from firms in 48 countries",
+     "url": "https://hyderabadmail.com/musi-riverfront-project-global-tenders-48-countries-hyderabad/",
+     "publisher": "Hyderabad Mail",
+     "date": "2026-11-07"
+    }
+   ],
+   "roadmap": {
+    "label": "Proposal (Hari's campaign roadmap) — not a government commitment",
+    "horizon_days": 365,
+    "rationale": "Proposal: re-sequence so sewage interception and STPs come first and resettlement is in place, consistent with 'renovation without destruction'.",
+    "cost": {
+     "inr_crore": 7345.12,
+     "text": "₹7,345.12 crore",
+     "basis": "Phase-1 administrative sanction, excluding land acquisition",
+     "source": {
+      "title": "Sliding rupee value comes as a blessing for Telangana's Musi project",
+      "url": "https://www.thehindu.com/news/national/telangana/sliding-rupee-value-comes-as-a-blessing-for-telanganas-musi-project/article71203497.ece",
+      "publisher": "The Hindu",
+      "date": "2026-07-10"
+     }
+    }
+   }
+  },
+  {
+   "id": "loc-cantonment-merger",
+   "type": "pending_project",
+   "title": "Merger of Secunderabad Cantonment civil areas with GHMC",
+   "category": "urban",
+   "scope": "constituency",
+   "districts": [
+    "Hyderabad"
+   ],
+   "ac_nos": [
+    71
+   ],
+   "ac_basis": "Secunderabad Cantonment AC.",
+   "owner": "Union Ministry of Defence",
+   "delivery": {
+    "status": "stalled",
+    "evidence_summary": "The Centre decided in principle to excise civil areas, but the matter is before the Telangana High Court (Rajya Sabha reply, 9 Feb 2026). The local MLA staged a hunger strike for the merger.",
+    "evidence_sources": [
+     {
+      "title": "Secunderabad Cantonment merger back in focus",
+      "url": "https://www.thehindu.com/news/cities/Hyderabad/secunderabad-cantonment-merger-back-in-focus/article70614723.ece",
+      "publisher": "The Hindu",
+      "date": "2026-02-10"
+     }
+    ],
+    "last_checked": "2026-12-06"
+   },
+   "sources": [
+    {
+     "title": "Secunderabad Cantonment merger back in focus",
+     "url": "https://www.thehindu.com/news/cities/Hyderabad/secunderabad-cantonment-merger-back-in-focus/article70614723.ece",
+     "publisher": "The Hindu",
+     "date": "2026-02-10"
+    }
+   ],
+   "roadmap": {
+    "label": "Proposal (Hari's campaign roadmap) — not a government commitment",
+    "horizon_days": 365,
+    "rationale": "Depends on a Union decision and the court. The local role is to press for the merger and prepare GHMC service-takeover plans.",
+    "cost": {
+     "inr_crore": null,
+     "text": "Cost: internal review needed",
+     "basis": null,
+     "source": null
+    }
+   }
+  },
+  {
+   "id": "loc-malkajgiri-rub",
+   "type": "pending_project",
+   "title": "Vajpayee Nagar RUB and Safilguda limited-height subway, Malkajgiri",
+   "category": "roads/connectivity",
+   "scope": "constituency",
+   "districts": [
+    "Medchal Malkajgiri"
+   ],
+   "ac_nos": [
+    44
+   ],
+   "ac_basis": "Malkajgiri/Neredmet named in source.",
+   "owner": "South Central Railway / State",
+   "delivery": {
+    "status": "in_progress",
+    "evidence_summary": "Vajpayee Nagar RUB was awarded on 23 Jan 2026 (₹74.47 crore sanctioned). As of Jun 2026, work was delayed by pending land acquisition, with only drain works under way.",
+    "evidence_sources": [
+     {
+      "title": "Malkajgiri RUB works delayed due to pending land acquisition: SCR",
+      "url": "https://www.siasat.com/malkajgiri-rub-works-delayed-due-to-pending-land-acquisition-scr-3482255/",
+      "publisher": "The Siasat Daily",
+      "date": "2026-06-03"
+     }
+    ],
+    "last_checked": "2026-12-06"
+   },
+   "sources": [
+    {
+     "title": "Malkajgiri RUB works delayed due to pending land acquisition: SCR",
+     "url": "https://www.siasat.com/malkajgiri-rub-works-delayed-due-to-pending-land-acquisition-scr-3482255/",
+     "publisher": "The Siasat Daily",
+     "date": "2026-06-03"
+    }
+   ],
+   "roadmap": {
+    "label": "Proposal (Hari's campaign roadmap) — not a government commitment",
+    "horizon_days": 365,
+    "rationale": "Clearing land acquisition is the critical path.",
+    "cost": {
+     "inr_crore": 74.47,
+     "text": "₹74.47 crore",
+     "basis": "RUB sanctioned amount (per SCR RTI reply)",
+     "source": {
+      "title": "Malkajgiri RUB works delayed due to pending land acquisition: SCR",
+      "url": "https://www.siasat.com/malkajgiri-rub-works-delayed-due-to-pending-land-acquisition-scr-3482255/",
+      "publisher": "The Siasat Daily",
+      "date": "2026-06-03"
+     }
+    }
+   }
+  },
+  {
+   "id": "loc-jubilee-hills-assurances",
+   "type": "pending_project",
+   "title": "Jubilee Hills (by-election Nov 2025): drinking-water gaps, internal roads, a government junior and degree college",
+   "category": "urban",
+   "scope": "constituency",
+   "districts": [
+    "Hyderabad"
+   ],
+   "ac_nos": [
+    61
+   ],
+   "ac_basis": "Jubilee Hills AC.",
+   "owner": "Sitting MLA / GHMC",
+   "delivery": {
+    "status": "unverified",
+    "evidence_summary": "After the Nov 2025 by-election, residents listed unmet needs: drinking-water gaps, poor internal roads and no government junior or degree college. They cited campaign assurances such as a community hall and pensions. Delivery was not verified.",
+    "evidence_sources": [
+     {
+      "title": "Residents Expect Naveen to Deliver on Assurances",
+      "url": "https://www.deccanchronicle.com/southern-states/telangana/new-mla-urged-to-fix-basics-in-jubilee-hills-1917126",
+      "publisher": "Deccan Chronicle",
+      "date": "2025-11-14"
+     }
+    ],
+    "last_checked": "2026-12-06"
+   },
+   "sources": [
+    {
+     "title": "Residents Expect Naveen to Deliver on Assurances",
+     "url": "https://www.deccanchronicle.com/southern-states/telangana/new-mla-urged-to-fix-basics-in-jubilee-hills-1917126",
+     "publisher": "Deccan Chronicle",
+     "date": "2025-11-14"
+    }
+   ],
+   "roadmap": {
+    "label": "Proposal (Hari's campaign roadmap) — not a government commitment",
+    "horizon_days": 365,
+    "rationale": "A government junior and degree college needs land and a sanction. Water and road gaps can be mapped booth-wise first.",
+    "cost": {
+     "inr_crore": null,
+     "text": "Cost: internal review needed",
+     "basis": null,
+     "source": null
+    }
+   }
+  },
+  {
+   "id": "loc-mancherial-rallavagu",
+   "type": "pending_project",
+   "title": "Rallavagu 'Karakatta' flood-protection wall, Mancherial town (6.7 km)",
+   "category": "water",
+   "scope": "constituency",
+   "districts": [
+    "Mancherial"
+   ],
+   "ac_nos": [
+    4
+   ],
+   "ac_basis": "Mancherial town.",
+   "owner": "Govt of Telangana (Irrigation)",
+   "delivery": {
+    "status": "in_progress",
+    "evidence_summary": "Under construction at ₹264.17 crore to protect low-lying colonies such as Ramnagar and NTR Nagar from Godavari backwater floods (Mar 2026). The alignment changes were criticised in Nov 2025.",
+    "evidence_sources": [
+     {
+      "title": "Flood Protection Wall Karakatta Under Construction Along Rallavagu in Mancherial",
+      "url": "https://www.deccanchronicle.com/southern-states/telangana/flood-protection-wall-karakatta-under-construction-along-rallavagu-in-mancherial-1943147",
+      "publisher": "Deccan Chronicle",
+      "date": "2026-03-11"
+     },
+     {
+      "title": "Rallavagu retaining wall project faces flak over alignment changes",
+      "url": "https://telanganatoday.com/rallavagu-retaining-wall-project-faces-flak-over-alignment-changes",
+      "publisher": "Telangana Today",
+      "date": "2025-11-22"
+     }
+    ],
+    "last_checked": "2026-12-06"
+   },
+   "sources": [
+    {
+     "title": "Flood Protection Wall Karakatta Under Construction Along Rallavagu in Mancherial",
+     "url": "https://www.deccanchronicle.com/southern-states/telangana/flood-protection-wall-karakatta-under-construction-along-rallavagu-in-mancherial-1943147",
+     "publisher": "Deccan Chronicle",
+     "date": "2026-03-11"
+    },
+    {
+     "title": "Rallavagu retaining wall project faces flak over alignment changes",
+     "url": "https://telanganatoday.com/rallavagu-retaining-wall-project-faces-flak-over-alignment-changes",
+     "publisher": "Telangana Today",
+     "date": "2025-11-22"
+    }
+   ],
+   "roadmap": {
+    "label": "Proposal (Hari's campaign roadmap) — not a government commitment",
+    "horizon_days": 365,
+    "rationale": "Finish before the next monsoon and publish the final alignment.",
+    "cost": {
+     "inr_crore": 264.17,
+     "text": "₹264.17 crore",
+     "basis": "Estimated cost",
+     "source": {
+      "title": "Flood Protection Wall Karakatta Under Construction Along Rallavagu in Mancherial",
+      "url": "https://www.deccanchronicle.com/southern-states/telangana/flood-protection-wall-karakatta-under-construction-along-rallavagu-in-mancherial-1943147",
+      "publisher": "Deccan Chronicle",
+      "date": "2026-03-11"
+     }
+    }
+   }
+  },
+  {
+   "id": "loc-chennur-lift",
+   "type": "pending_project",
+   "title": "Chennur lift irrigation scheme (3 lifts, about 1 lakh acres)",
+   "category": "farmers",
+   "scope": "constituency",
+   "districts": [
+    "Mancherial"
+   ],
+   "ac_nos": [
+    2
+   ],
+   "ac_basis": "Chennur AC.",
+   "owner": "Govt of Telangana (Irrigation)",
+   "delivery": {
+    "status": "unverified",
+    "evidence_summary": "Foundation laid under the previous government at ₹1,658 crore. A BRS-aligned daily reported in Mar 2025 that it has not moved since Dec 2023. This needs confirmation from a neutral source.",
+    "evidence_sources": [
+     {
+      "title": "నీళ్లు కాదు.. నిధులు కావాలే.. (Chennur lift irrigation scheme, Telugu)",
+      "url": "https://www.ntnews.com/adilabad/farmers-want-mla-to-focus-on-completing-lift-irrigation-1932033",
+      "publisher": "Namasthe Telangana (BRS-aligned Telugu daily)",
+      "date": "2025-03-26"
+     }
+    ],
+    "last_checked": "2026-12-06",
+    "note": "The only source is an opposition-aligned newspaper."
+   },
+   "sources": [
+    {
+     "title": "నీళ్లు కాదు.. నిధులు కావాలే.. (Chennur lift irrigation scheme, Telugu)",
+     "url": "https://www.ntnews.com/adilabad/farmers-want-mla-to-focus-on-completing-lift-irrigation-1932033",
+     "publisher": "Namasthe Telangana (BRS-aligned Telugu daily)",
+     "date": "2025-03-26"
+    }
+   ],
+   "roadmap": {
+    "label": "Proposal (Hari's campaign roadmap) — not a government commitment",
+    "horizon_days": 1000,
+    "rationale": "A large irrigation project. The first step is an independent status review and a funding decision.",
+    "cost": {
+     "inr_crore": 1658,
+     "text": "₹1,658 crore",
+     "basis": "Sanctioned estimate as reported (partisan source; verify)",
+     "source": {
+      "title": "నీళ్లు కాదు.. నిధులు కావాలే.. (Chennur lift irrigation scheme, Telugu)",
+      "url": "https://www.ntnews.com/adilabad/farmers-want-mla-to-focus-on-completing-lift-irrigation-1932033",
+      "publisher": "Namasthe Telangana (BRS-aligned Telugu daily)",
+      "date": "2025-03-26"
+     }
+    }
+   }
+  },
+  {
+   "id": "loc-bellampalli-package",
+   "type": "pending_project",
+   "title": "Bellampalli: special development package sought (skill centre, hospital upgrade, roads, drainage, house plots on Singareni land under G.O. 76)",
+   "category": "urban",
+   "scope": "constituency",
+   "districts": [
+    "Mancherial"
+   ],
+   "ac_nos": [
+    3
+   ],
+   "ac_basis": "Bellampalli AC.",
+   "owner": "Sitting MLA / Govt of Telangana",
+   "delivery": {
+    "status": "unverified",
+    "evidence_summary": "In Jul 2026 the MLA asked for a special package: a skill centre, a hospital upgrade, internal roads, new drainage, and house plots for families on Singareni land. Whether it was sanctioned is not verified.",
+    "evidence_sources": [
+     {
+      "title": "బెల్లంపల్లి అభివృద్ధికి ప్రత్యేక ప్యాకేజీ ఇవ్వాలి (Special package sought for Bellampalli, Telugu)",
+      "url": "https://prabhanews.com/a-special-package-must-be-provided-for-the-development-of-bellampalli/",
+      "publisher": "Andhra Prabha",
+      "date": "2026-07-18"
+     }
+    ],
+    "last_checked": "2026-12-06"
+   },
+   "sources": [
+    {
+     "title": "బెల్లంపల్లి అభివృద్ధికి ప్రత్యేక ప్యాకేజీ ఇవ్వాలి (Special package sought for Bellampalli, Telugu)",
+     "url": "https://prabhanews.com/a-special-package-must-be-provided-for-the-development-of-bellampalli/",
+     "publisher": "Andhra Prabha",
+     "date": "2026-07-18"
+    }
+   ],
+   "roadmap": {
+    "label": "Proposal (Hari's campaign roadmap) — not a government commitment",
+    "horizon_days": 365,
+    "rationale": "Regularising house plots on Singareni land and a skill centre are the most voter-visible items.",
+    "cost": {
+     "inr_crore": null,
+     "text": "Cost: internal review needed",
+     "basis": null,
+     "source": null
+    }
+   }
+  },
+  {
+   "id": "loc-singareni-new-mines",
+   "type": "pending_project",
+   "title": "Singareni (SCCL): 9 new mine projects to offset the closure of 4 mines by 2027-28",
+   "category": "jobs",
+   "scope": "district",
+   "districts": [
+    "Mancherial",
+    "Peddapalli",
+    "Bhadradri Kothagudem",
+    "Jayashankar"
+   ],
+   "ac_nos": [
+    2,
+    3,
+    4
+   ],
+   "ac_basis": "Mancherial is in the Singareni coal belt. Which mines fall in which of our three seats is not verified.",
+   "owner": "SCCL / Govt of Telangana",
+   "delivery": {
+    "status": "in_progress",
+    "evidence_summary": "The closure of four mines by 2027-28 will cut output by 12.51 MT a year. SCCL has submitted 9 new-mine proposals for clearance, and 3 are approved (May 2026). It also secured three new blocks: Naini, Tadicherla-II and Manuguru PKOC-II (Aug 2026).",
+    "evidence_sources": [
+     {
+      "title": "Singareni plans to focus on 9 new mine projects for sustainable production",
+      "url": "https://www.thehindu.com/news/national/telangana/singareni-plans-to-focus-on-9-new-mine-projects-for-sustainable-production/article70959767.ece",
+      "publisher": "The Hindu",
+      "date": "2026-05-09"
+     },
+     {
+      "title": "Singareni Gets Fresh Lease of Life With Three New Coal Blocks",
+      "url": "https://www.deccanchronicle.com/southern-states/telangana/singareni-gets-fresh-lease-of-life-with-three-new-coal-blocks-1976679",
+      "publisher": "Deccan Chronicle",
+      "date": "2026-08-05"
+     }
+    ],
+    "last_checked": "2026-12-06"
+   },
+   "sources": [
+    {
+     "title": "Singareni plans to focus on 9 new mine projects for sustainable production",
+     "url": "https://www.thehindu.com/news/national/telangana/singareni-plans-to-focus-on-9-new-mine-projects-for-sustainable-production/article70959767.ece",
+     "publisher": "The Hindu",
+     "date": "2026-05-09"
+    },
+    {
+     "title": "Singareni Gets Fresh Lease of Life With Three New Coal Blocks",
+     "url": "https://www.deccanchronicle.com/southern-states/telangana/singareni-gets-fresh-lease-of-life-with-three-new-coal-blocks-1976679",
+     "publisher": "Deccan Chronicle",
+     "date": "2026-08-05"
+    }
+   ],
+   "roadmap": {
+    "label": "Proposal (Hari's campaign roadmap) — not a government commitment",
+    "horizon_days": 1000,
+    "rationale": "New mines take years to open. A worker transition and skilling plan for the Mancherial belt is needed meanwhile.",
+    "cost": {
+     "inr_crore": null,
+     "text": "Cost: internal review needed",
+     "basis": null,
+     "source": null
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,1987 @@
+{
+  "status": "researched",
+  "phase": 2,
+  "note": "Researched in phase 2. Every factual item carries a source {title, url, publisher, date}. 'proposed_solutions' are Hari's campaign proposals, not government commitments. Costs appear only where a source gives a figure; otherwise 'Cost: internal review needed'. 'our_position' on the Musi is Hari's stance, kept verbatim.",
+  "card_fields": [
+    "current_situation",
+    "existing_schemes",
+    "gaps",
+    "proposed_solutions",
+    "sources",
+    "affected_districts",
+    "affected_seats"
+  ],
+  "sectors": [
+    {
+      "id": "water",
+      "title": "Water",
+      "subtitle": "Problems, policies, solutions",
+      "icon": "💧",
+      "subtopics": [
+        "Drinking water",
+        "Irrigation",
+        "Groundwater",
+        "Lakes & flooding"
+      ],
+      "current_situation": "**Hyderabad** relies on Krishna, Godavari and Manjeera sources. A new **Godavari Phase II & III** scheme (20 TMC from Mallannasagar, ₹7,360 crore) started work in Aug 2026, targeting Oct 2027. It includes 2.5 TMC to refill Osmansagar and Himayatsagar and support the Musi. **Irrigation:** In Apr 2025 the NDSA final report on Kaleshwaram's Medigadda barrage found Block-7 irreversibly damaged and recommended rehabilitation of all three barrages. **Rural drinking water:** Mission Bhagiratha pipelines see repeated leaks and supply cuts (for example, Nagarkurnool, Jul 2026). **Lakes:** HYDRAA has restored encroached lakes, such as Sunnam Cheruvu (+18 acres) and Saroornagar (FTL had shrunk from 150.8 to 71.2 acres).",
+      "existing_schemes": [
+        {
+          "name": "Godavari Drinking Water Supply Scheme Ph II & III",
+          "department": "HMWSSB",
+          "launched": "2026 (works order Aug 2026)",
+          "budget": "₹7,360 crore (estimate)",
+          "source": {
+            "title": "Green Light for Rs 7,360-Cr Godavari Water Project To Fill Twin Reservoirs and Rejuvenate Musi",
+            "url": "https://www.deccanchronicle.com/southern-states/telangana/green-light-for-rs-7360-cr-godavari-water-project-to-fill-twin-reservoirs-and-rejuvenate-musi-1983832",
+            "publisher": "Deccan Chronicle",
+            "date": "2026-08-31"
+          }
+        },
+        {
+          "name": "Mission Bhagiratha (rural drinking water grid)",
+          "department": "Panchayat Raj / RWS",
+          "launched": "existing (pre-2023)",
+          "budget": null,
+          "source": {
+            "title": "Mission Bhagiratha Pipeline Leaks Again in Nagarkurnool",
+            "url": "https://www.deccanchronicle.com/southern-states/telangana/mission-bhagiratha-pipeline-leaks-again-in-nagarkurnool-1972398",
+            "publisher": "Deccan Chronicle",
+            "date": "2026-07-20"
+          }
+        },
+        {
+          "name": "HYDRAA lake restoration",
+          "department": "HYDRAA",
+          "launched": "2024–",
+          "budget": null,
+          "source": {
+            "title": "Revanth to inaugurate restored Sunnam Cheruvu today; 18 acres added after clearing encroachments",
+            "url": "https://www.thehindu.com/news/cities/Hyderabad/revanth-to-inaugurate-restored-sunnam-cheruvu-today-18-acres-added-after-clearing-encroachments-2-lakh-cubic-metres-silt/article71777497.ece",
+            "publisher": "The Hindu",
+            "date": "2026-12-04"
+          }
+        }
+      ],
+      "gaps": [
+        {
+          "text": "Medigadda Block-7 irreversibly damaged. NDSA calls for full geotechnical investigations and redesign of all three Kaleshwaram barrages.",
+          "source": {
+            "title": "NDSA recommends removal of Block-7 of Medigadda Barrage, strengthening of other Kaleshwaram barrages",
+            "url": "https://www.thehindu.com/news/national/telangana/ndsa-recommends-removal-of-block-7-of-medigadda-barrage-strengthening-of-other-kaleshwaram-barrages/article69490869.ece",
+            "publisher": "The Hindu",
+            "date": "2025-04-25"
+          }
+        },
+        {
+          "text": "Repeated Mission Bhagiratha pipeline leaks cut supply to villages for days.",
+          "source": {
+            "title": "Mission Bhagiratha Pipeline Leaks Again in Nagarkurnool",
+            "url": "https://www.deccanchronicle.com/southern-states/telangana/mission-bhagiratha-pipeline-leaks-again-in-nagarkurnool-1972398",
+            "publisher": "Deccan Chronicle",
+            "date": "2026-07-20"
+          }
+        },
+        {
+          "text": "Hyderabad's new Godavari supply is not due until Oct 2027.",
+          "source": {
+            "title": "Godavari Water Project Works Expedited; Completion Targeted By October 2027",
+            "url": "https://www.deccanchronicle.com/southern-states/telangana/godavari-water-project-works-expedited-completion-targeted-by-october-2027-1980536",
+            "publisher": "Deccan Chronicle",
+            "date": "2026-08-19"
+          }
+        },
+        {
+          "text": "Encroachment has shrunk city lakes. Saroornagar's FTL fell from 150.8 to 71.2 acres.",
+          "source": {
+            "title": "Hyderabad's Saroornagar lake restoration in 1 year; encroachments shrunk 150.8-acre FTL to 71.2 acres",
+            "url": "https://www.thehindu.com/news/cities/Hyderabad/hyderabads-saroornagar-lake-restoration-in-1-year-encroachments-shrunk-1508-acre-ftl-to-712-acres/article71768773.ece",
+            "publisher": "The Hindu",
+            "date": "2026-12-02"
+          }
+        }
+      ],
+      "proposed_solutions": [
+        {
+          "label": "Proposal (Hari's campaign position) — not a government commitment",
+          "text": "Publish a booth- and colony-level water-supply gap map for Hyderabad and Medchal seats and prioritise tanker-dependent colonies until Godavari Ph II/III is commissioned.",
+          "horizon": "100d",
+          "cost": "Cost: internal review needed"
+        },
+        {
+          "label": "Proposal (Hari's campaign position) — not a government commitment",
+          "text": "Set up a district leak-response and SCADA monitoring cell for Mission Bhagiratha with published repair-time standards.",
+          "horizon": "365d",
+          "cost": "Cost: internal review needed"
+        },
+        {
+          "label": "Proposal (Hari's campaign position) — not a government commitment",
+          "text": "Have an independent expert panel review the NDSA recommendations, with a public timeline and costing for the Kaleshwaram barrage rehabilitation.",
+          "horizon": "365d",
+          "cost": "Cost: internal review needed"
+        },
+        {
+          "label": "Proposal (Hari's campaign position) — not a government commitment",
+          "text": "Restore lakes through survey-first boundary fixing and in-place rehabilitation, consistent with 'renovation without destruction'.",
+          "horizon": "1000d",
+          "cost": "Cost: internal review needed"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Green Light for Rs 7,360-Cr Godavari Water Project To Fill Twin Reservoirs and Rejuvenate Musi",
+          "url": "https://www.deccanchronicle.com/southern-states/telangana/green-light-for-rs-7360-cr-godavari-water-project-to-fill-twin-reservoirs-and-rejuvenate-musi-1983832",
+          "publisher": "Deccan Chronicle",
+          "date": "2026-08-31"
+        },
+        {
+          "title": "Godavari Water Project Works Expedited; Completion Targeted By October 2027",
+          "url": "https://www.deccanchronicle.com/southern-states/telangana/godavari-water-project-works-expedited-completion-targeted-by-october-2027-1980536",
+          "publisher": "Deccan Chronicle",
+          "date": "2026-08-19"
+        },
+        {
+          "title": "Telangana's Kaleshwaram project flawed: NDSA report",
+          "url": "https://www.hindustantimes.com/india-news/telanganas-kaleshwaram-project-flawed-ndsa-report-101745779891379.html",
+          "publisher": "Hindustan Times",
+          "date": "2025-04-28"
+        },
+        {
+          "title": "NDSA recommends removal of Block-7 of Medigadda Barrage, strengthening of other Kaleshwaram barrages",
+          "url": "https://www.thehindu.com/news/national/telangana/ndsa-recommends-removal-of-block-7-of-medigadda-barrage-strengthening-of-other-kaleshwaram-barrages/article69490869.ece",
+          "publisher": "The Hindu",
+          "date": "2025-04-25"
+        },
+        {
+          "title": "Mission Bhagiratha Pipeline Leaks Again in Nagarkurnool",
+          "url": "https://www.deccanchronicle.com/southern-states/telangana/mission-bhagiratha-pipeline-leaks-again-in-nagarkurnool-1972398",
+          "publisher": "Deccan Chronicle",
+          "date": "2026-07-20"
+        },
+        {
+          "title": "Revanth to inaugurate restored Sunnam Cheruvu today; 18 acres added after clearing encroachments",
+          "url": "https://www.thehindu.com/news/cities/Hyderabad/revanth-to-inaugurate-restored-sunnam-cheruvu-today-18-acres-added-after-clearing-encroachments-2-lakh-cubic-metres-silt/article71777497.ece",
+          "publisher": "The Hindu",
+          "date": "2026-12-04"
+        },
+        {
+          "title": "Hyderabad's Saroornagar lake restoration in 1 year; encroachments shrunk 150.8-acre FTL to 71.2 acres",
+          "url": "https://www.thehindu.com/news/cities/Hyderabad/hyderabads-saroornagar-lake-restoration-in-1-year-encroachments-shrunk-1508-acre-ftl-to-712-acres/article71768773.ece",
+          "publisher": "The Hindu",
+          "date": "2026-12-02"
+        }
+      ],
+      "affected_districts": [
+        "Hyderabad",
+        "Medchal Malkajgiri",
+        "Ranga Reddy",
+        "Jayashankar",
+        "Nagarkurnool"
+      ],
+      "affected_seats": [
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        43,
+        44,
+        45,
+        46,
+        47
+      ],
+      "case_studies": [
+        "musi-river"
+      ],
+      "last_checked": "2026-12-06"
+    },
+    {
+      "id": "connectivity",
+      "title": "Connectivity",
+      "subtitle": "Roads, metro, rail, internet",
+      "icon": "🛣️",
+      "subtopics": [
+        "Roads",
+        "Metro",
+        "Rail",
+        "Internet"
+      ],
+      "current_situation": "The Centre approved **Hyderabad Metro Phase II-A**: 5 corridors, 76.4 km, ₹24,269 crore, target 2029. It includes the 7.5 km **Old City corridor** (₹2,886 crore). **Phase II-B**, including JBS–Medchal (₹6,946 crore) and JBS–Shamirpet (₹5,465 crore), has been awaiting central approval since Jun 2025. The northern **Regional Ring Road** (161.51 km, ₹23,935.6 crore, 2 packages) is being prepared for tender. In the city, the **Uppal–Narapally** elevated corridor (begun in 2018) is still unfinished. The **Paradise–Shamirpet / Dairy Farm** twin corridors (₹5,750 crore) are under construction.",
+      "existing_schemes": [
+        {
+          "name": "Hyderabad Metro Phase II-A",
+          "department": "HMRL / MAUD",
+          "launched": "approved 2026",
+          "budget": "₹24,269 crore",
+          "source": {
+            "title": "Govt of India approves ₹24,269 crore Hyderabad Metro Phase 2 Project with five new corridors",
+            "url": "https://metrorailtoday.com/news/govt-of-india-approves-24269-crore-hyderabad-metro-phase-2-project-with-five-new-corridors",
+            "publisher": "Rail & Metro Today",
+            "date": null,
+            "accessed": "2026-12-06"
+          }
+        },
+        {
+          "name": "Metro Phase II-B (proposed)",
+          "department": "HMRL",
+          "launched": "DPR to GoI Jun 2025",
+          "budget": "₹19,579 crore (3 corridors)",
+          "source": {
+            "title": "Metro Rail Phase 2 (B) proposal submitted to GoI (press note, 21.06.2025)",
+            "url": "https://hmrl.co.in/wp-content/uploads/2025/06/Metro-Rail-Phase-2-B-proposal-submitted-to-GoI.pdf",
+            "publisher": "Hyderabad Metro Rail Ltd (HMRL)",
+            "date": "2025-06-21"
+          }
+        },
+        {
+          "name": "Regional Ring Road (north)",
+          "department": "NHAI / State",
+          "launched": "packages 2026",
+          "budget": "₹23,935.6 crore",
+          "source": {
+            "title": "Development of RRR northern section to be taken up in two separate packages",
+            "url": "https://www.thehindu.com/news/national/telangana/development-of-rrr-northern-section-to-be-taken-up-in-two-separate-packages/article70938291.ece",
+            "publisher": "The Hindu",
+            "date": "2026-05-04"
+          }
+        },
+        {
+          "name": "Paradise–Shamirpet & Paradise–Dairy Farm elevated corridors",
+          "department": "HMDA",
+          "launched": "under construction",
+          "budget": "₹5,750 crore",
+          "source": {
+            "title": "Work gathers pace on Hyderabad's Rs 5,750-crore twin elevated corridors",
+            "url": "https://www.newindianexpress.com/cities/hyderabad/2026/Jul/05/work-gathers-pace-on-hyderabads-rs-5750-crore-twin-elevated-corridors",
+            "publisher": "The New Indian Express",
+            "date": "2026-07-05"
+          }
+        }
+      ],
+      "gaps": [
+        {
+          "text": "JBS–Medchal / Shamirpet Metro (II-B) is still waiting for central approval. Residents rallied in Aug 2026.",
+          "source": {
+            "title": "'Bring the Metro to Medchal': Residents take out rally seeking approval for Phase-II extension",
+            "url": "https://newsmeter.in/hyderabad/bring-the-metro-to-medchal-residents-take-out-rally-seeking-approval-for-phase-ii-extension-772862",
+            "publisher": "NewsMeter",
+            "date": "2026-08-02"
+          }
+        },
+        {
+          "text": "Uppal–Narapally elevated corridor: piers built, girders not started eight years on.",
+          "source": {
+            "title": "Eight years after launch, Uppal elevated corridor work drags on, commuters fume",
+            "url": "https://telanganatoday.com/eight-years-after-launch-uppal-elevated-corridor-work-drags-on-commuters-fume",
+            "publisher": "Telangana Today",
+            "date": "2026-10-25"
+          }
+        },
+        {
+          "text": "NH-44 corridor held up by defence-land permission and airport tunnel clearances.",
+          "source": {
+            "title": "HMDA's Elevated Corridor Construction From Paradise to Dairy Farm Gained Speed",
+            "url": "https://www.deccanchronicle.com/southern-states/telangana/hmdas-elevated-corridor-construction-from-paradise-to-dairy-farm-gained-speed-1968440",
+            "publisher": "Deccan Chronicle",
+            "date": "2026-07-04"
+          }
+        }
+      ],
+      "proposed_solutions": [
+        {
+          "label": "Proposal (Hari's campaign position) — not a government commitment",
+          "text": "Publish a project tracker for every pending flyover, RUB and corridor in our seats, with monthly progress.",
+          "horizon": "100d",
+          "cost": "Cost: internal review needed"
+        },
+        {
+          "label": "Proposal (Hari's campaign position) — not a government commitment",
+          "text": "Push for central approval of Metro II-B (JBS–Medchal), backed by booth-level commuter and youth data for the Medchal and Quthbullapur seats.",
+          "horizon": "365d",
+          "cost": "Cost: internal review needed"
+        },
+        {
+          "label": "Proposal (Hari's campaign position) — not a government commitment",
+          "text": "Last-mile feeder buses and walkability works around Old City Metro stations, with heritage-sensitive design.",
+          "horizon": "1000d",
+          "cost": "Cost: internal review needed"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Govt of India approves ₹24,269 crore Hyderabad Metro Phase 2 Project with five new corridors",
+          "url": "https://metrorailtoday.com/news/govt-of-india-approves-24269-crore-hyderabad-metro-phase-2-project-with-five-new-corridors",
+          "publisher": "Rail & Metro Today",
+          "date": null,
+          "accessed": "2026-12-06"
+        },
+        {
+          "title": "Old City Metro: Demolitions Accelerated at Chandrayangutta",
+          "url": "https://www.deccanchronicle.com/southern-states/telangana/old-city-metro-demolitions-accelerated-at-chandrayangutta-1995569",
+          "publisher": "Deccan Chronicle",
+          "date": "2026-10-13"
+        },
+        {
+          "title": "Metro Rail Phase 2 (B) proposal submitted to GoI (press note, 21.06.2025)",
+          "url": "https://hmrl.co.in/wp-content/uploads/2025/06/Metro-Rail-Phase-2-B-proposal-submitted-to-GoI.pdf",
+          "publisher": "Hyderabad Metro Rail Ltd (HMRL)",
+          "date": "2025-06-21"
+        },
+        {
+          "title": "'Bring the Metro to Medchal': Residents take out rally seeking approval for Phase-II extension",
+          "url": "https://newsmeter.in/hyderabad/bring-the-metro-to-medchal-residents-take-out-rally-seeking-approval-for-phase-ii-extension-772862",
+          "publisher": "NewsMeter",
+          "date": "2026-08-02"
+        },
+        {
+          "title": "Development of RRR northern section to be taken up in two separate packages",
+          "url": "https://www.thehindu.com/news/national/telangana/development-of-rrr-northern-section-to-be-taken-up-in-two-separate-packages/article70938291.ece",
+          "publisher": "The Hindu",
+          "date": "2026-05-04"
+        },
+        {
+          "title": "Eight years after launch, Uppal elevated corridor work drags on, commuters fume",
+          "url": "https://telanganatoday.com/eight-years-after-launch-uppal-elevated-corridor-work-drags-on-commuters-fume",
+          "publisher": "Telangana Today",
+          "date": "2026-10-25"
+        },
+        {
+          "title": "Uppal–Narapally flyover to open by June 2027: Telangana Minister Komatireddy",
+          "url": "https://www.thehindu.com/news/cities/Hyderabad/uppalnarapally-flyover-to-open-by-june-2027-telangana-minister-komatireddy/article71451390.ece",
+          "publisher": "The Hindu",
+          "date": "2026-09-10"
+        },
+        {
+          "title": "Work gathers pace on Hyderabad's Rs 5,750-crore twin elevated corridors",
+          "url": "https://www.newindianexpress.com/cities/hyderabad/2026/Jul/05/work-gathers-pace-on-hyderabads-rs-5750-crore-twin-elevated-corridors",
+          "publisher": "The New Indian Express",
+          "date": "2026-07-05"
+        },
+        {
+          "title": "HMDA's Elevated Corridor Construction From Paradise to Dairy Farm Gained Speed",
+          "url": "https://www.deccanchronicle.com/southern-states/telangana/hmdas-elevated-corridor-construction-from-paradise-to-dairy-farm-gained-speed-1968440",
+          "publisher": "Deccan Chronicle",
+          "date": "2026-07-04"
+        }
+      ],
+      "affected_districts": [
+        "Hyderabad",
+        "Medchal Malkajgiri",
+        "Ranga Reddy",
+        "Sangareddy",
+        "Medak",
+        "Siddipet"
+      ],
+      "affected_seats": [
+        43,
+        45,
+        46,
+        47,
+        66,
+        67,
+        71
+      ],
+      "last_checked": "2026-12-06"
+    },
+    {
+      "id": "insurance",
+      "title": "Insurance",
+      "subtitle": "Health, crop and life cover",
+      "icon": "🛡️",
+      "subtopics": [
+        "Health (Aarogyasri)",
+        "Crop insurance",
+        "Life cover"
+      ],
+      "current_situation": "**Health:** Rajiv Aarogyasri cover was raised from ₹5 lakh to ₹10 lakh per family per year in Dec 2023, and 163 procedures have been added. **Crops:** Telangana left PMFBY in 2019. Before that, 39.04 lakh farmers had enrolled and 12.2 lakh received ₹1,906.38 crore in claims. Rejoining was announced in 2024, but there was no crop insurance for Kharif 2026, and the government was still undecided in Nov 2026. **Life:** the BRS 2023 manifesto had proposed ₹5 lakh LIC cover for 93 lakh BPL families (not implemented, as BRS lost).",
+      "existing_schemes": [
+        {
+          "name": "Rajiv Aarogyasri (₹10 lakh/family/yr)",
+          "department": "Health / Aarogyasri Trust",
+          "launched": "enhanced 9 Dec 2023",
+          "budget": null,
+          "source": {
+            "title": "Telangana government doubles coverage under Aarogyasri scheme to ₹10 lakh",
+            "url": "https://www.thehindu.com/news/national/telangana/telangana-government-doubles-coverage-under-aarogyasri-scheme-to-10-lakh/article67624705.ece",
+            "publisher": "The Hindu",
+            "date": "2023-12-10"
+          }
+        }
+      ],
+      "gaps": [
+        {
+          "text": "No crop insurance in Kharif 2026 despite the 2024 announcement to rejoin PMFBY.",
+          "source": {
+            "title": "TG Farmers Walking Into El Nino Year Without Crop Insurance",
+            "url": "https://www.deccanchronicle.com/southern-states/telangana/tg-farmers-walking-into-el-nino-year-without-crop-insurance-1961991",
+            "publisher": "Deccan Chronicle",
+            "date": "2026-06-07"
+          }
+        },
+        {
+          "text": "Government had yet to decide on crop insurance as of Nov 2026, with an El Niño risk.",
+          "source": {
+            "title": "El Nino: Telangana govt yet to take call on crop insurance",
+            "url": "https://timesofindia.indiatimes.com/city/hyderabad/el-nino-telangana-govt-yet-to-take-call-on-crop-insurance/articleshow/136002869.cms",
+            "publisher": "The Times of India",
+            "date": "2026-11-20"
+          }
+        }
+      ],
+      "proposed_solutions": [
+        {
+          "label": "Proposal (Hari's campaign position) — not a government commitment",
+          "text": "Notify crop insurance (PMFBY or a state scheme) before the next sowing season, with the premium handled for small and marginal farmers.",
+          "horizon": "100d",
+          "cost": "Cost: internal review needed"
+        },
+        {
+          "label": "Proposal (Hari's campaign position) — not a government commitment",
+          "text": "Weather-index cover for rain-fed red-soil areas of the Southern Telangana Zone (610–850 mm rainfall).",
+          "horizon": "365d",
+          "cost": "Cost: internal review needed"
+        },
+        {
+          "label": "Proposal (Hari's campaign position) — not a government commitment",
+          "text": "Publish Aarogyasri hospital-wise claim and denial data by district.",
+          "horizon": "365d",
+          "cost": "Cost: internal review needed"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Telangana government doubles coverage under Aarogyasri scheme to ₹10 lakh",
+          "url": "https://www.thehindu.com/news/national/telangana/telangana-government-doubles-coverage-under-aarogyasri-scheme-to-10-lakh/article67624705.ece",
+          "publisher": "The Hindu",
+          "date": "2023-12-10"
+        },
+        {
+          "title": "Telangana Socio-Economic Outlook 2026",
+          "url": "https://www.telangana.gov.in/wp-content/uploads/2026/08/Socio-Economic-Outlook-2026.pdf",
+          "publisher": "Government of Telangana (Planning Dept.)",
+          "date": "2026-08"
+        },
+        {
+          "title": "TG Farmers Walking Into El Nino Year Without Crop Insurance",
+          "url": "https://www.deccanchronicle.com/southern-states/telangana/tg-farmers-walking-into-el-nino-year-without-crop-insurance-1961991",
+          "publisher": "Deccan Chronicle",
+          "date": "2026-06-07"
+        },
+        {
+          "title": "El Nino: Telangana govt yet to take call on crop insurance",
+          "url": "https://timesofindia.indiatimes.com/city/hyderabad/el-nino-telangana-govt-yet-to-take-call-on-crop-insurance/articleshow/136002869.cms",
+          "publisher": "The Times of India",
+          "date": "2026-11-20"
+        },
+        {
+          "title": "BRS Election Manifesto – 2023",
+          "url": "https://www.thehansindia.com/telangana/kcr-releases-brs-manifesto-830021",
+          "publisher": "The Hans India",
+          "date": "2023-10-15"
+        }
+      ],
+      "affected_districts": [],
+      "affected_seats": [],
+      "last_checked": "2026-12-06"
+    },
+    {
+      "id": "farmers",
+      "title": "Farmers",
+      "subtitle": "Plans by region / soil type",
+      "icon": "🌾",
+      "subtopics": [
+        "Region-wise plans",
+        "Soil-type plans",
+        "Inputs & prices",
+        "Credit"
+      ],
+      "current_situation": "Telangana has **three agro-climatic zones plus a High Altitude & Tribal zone** (TGDPS, Govt of Telangana):\n- **Northern Telangana Zone** (Adilabad, Kumuram Bheem, Mancherial, Peddapalli, Jagtial, Nirmal, Rajanna Sircilla, Kamareddy, Karimnagar, Nizamabad): 900–1150 mm rain. Mainly red soils (chalkas, red sands, deep red loams) with very deep black cotton soils. Crops: rice, maize, soybean, cotton, red gram, turmeric.\n- **Central Telangana Zone** (Siddipet, Jangaon, Medak, Sangareddy, Warangal, Hanumakonda, Mahabubabad, Khammam, Jayashankar, Mulugu, Bhadradri Kothagudem): 800–1350 mm. Red soils with black cotton soils. Crops: cotton, rice, maize, green gram, mango, chillies.\n- **Southern Telangana Zone** (Medchal-Malkajgiri, Wanaparthy, Yadadri Bhuvanagiri, Jogulamba Gadwal, Mahabubnagar, Nagarkurnool, Nalgonda, Suryapet, Narayanpet, Rangareddy, Vikarabad): 610–850 mm, mainly red soil. Crops: cotton, rice, red gram, maize, groundnut, green gram.\n- **High Altitude & Tribal Zone** (northern and eastern borders of Adilabad, Jayashankar, Mulugu, Bhadradri Kothagudem): 1100–1350 mm. Red sandy loams and red loams. Crops: chillies, rice, cotton, horticulture.\n\nSupport now: **Rythu Bharosa** at ₹12,000 per acre per year (₹8,744.13 crore to 69.40 lakh pattadars in Vanakalam 2025), a **₹2 lakh crop-loan waiver** (₹17,934 crore to 22.38 lakh farmers by Aug 2024), and a **₹500/quintal bonus** on fine paddy only, with dues delayed in 2025.",
+      "existing_schemes": [
+        {
+          "name": "Rythu Bharosa (₹12,000/acre/yr)",
+          "department": "Agriculture",
+          "launched": "26 Jan 2025",
+          "budget": "₹8,744.13 crore released Vanakalam 2025",
+          "source": {
+            "title": "Telangana Socio-Economic Outlook 2026",
+            "url": "https://www.telangana.gov.in/wp-content/uploads/2026/08/Socio-Economic-Outlook-2026.pdf",
+            "publisher": "Government of Telangana (Planning Dept.)",
+            "date": "2026-08"
+          }
+        },
+        {
+          "name": "Crop loan waiver up to ₹2 lakh",
+          "department": "Agriculture / Finance",
+          "launched": "Jul–Aug 2024",
+          "budget": "₹17,934 crore (3 instalments)",
+          "source": {
+            "title": "Revanth says crop loan waiver a 'watershed' moment in Telangana history; dares Harish Rao to resign",
+            "url": "https://www.thehindu.com/news/national/telangana/revanth-says-crop-loan-waiver-a-watershed-moment-in-telangana-history-dares-harish-rao-to-resign/article68529673.ece",
+            "publisher": "The Hindu",
+            "date": "2024-08-16"
+          }
+        },
+        {
+          "name": "Indiramma Atmiya Bharosa (landless labourers, ₹12,000/yr)",
+          "department": "Rural Development",
+          "launched": "26 Jan 2025",
+          "budget": "₹50.65 crore by Feb 2025",
+          "source": {
+            "title": "Telangana Releases Rs.39 Crore Atmiya Bharosa Funds",
+            "url": "https://www.deccanchronicle.com/southern-states/telangana/telangana-releases-rs39-crore-atmiya-bharosa-funds-1863687",
+            "publisher": "Deccan Chronicle",
+            "date": "2025-02-26"
+          }
+        },
+        {
+          "name": "₹500/quintal bonus on fine paddy",
+          "department": "Civil Supplies",
+          "launched": null,
+          "budget": null,
+          "source": {
+            "title": "Telangana farmers in despair: Rs 1,160 crore bonus delay clouds record kharif paddy harvest",
+            "url": "https://telanganatoday.com/telangana-farmers-in-despair-rs-1160-crore-bonus-delay-clouds-record-kharif-paddy-harvest",
+            "publisher": "Telangana Today",
+            "date": "2025-10-24"
+          }
+        }
+      ],
+      "gaps": [
+        {
+          "text": "Rythu Bharosa pays ₹12,000, not the promised ₹15,000, and tenant farmers have no payment channel.",
+          "source": {
+            "title": "Revanth Reddy government: A hundred has become a thousand—adding a zero!",
+            "url": "https://thesouthfirst.com/telangana/revanth-reddy-government-a-hundred-has-become-a-thousand-adding-a-zero/",
+            "publisher": "The South First (opinion/analysis)",
+            "date": "2026-09-05"
+          }
+        },
+        {
+          "text": "About ₹1,160 crore in fine-paddy bonus dues pending for about 3 months (Oct 2025).",
+          "source": {
+            "title": "Telangana farmers in despair: Rs 1,160 crore bonus delay clouds record kharif paddy harvest",
+            "url": "https://telanganatoday.com/telangana-farmers-in-despair-rs-1160-crore-bonus-delay-clouds-record-kharif-paddy-harvest",
+            "publisher": "Telangana Today",
+            "date": "2025-10-24"
+          }
+        },
+        {
+          "text": "No crop insurance in Kharif 2026.",
+          "source": {
+            "title": "TG Farmers Walking Into El Nino Year Without Crop Insurance",
+            "url": "https://www.deccanchronicle.com/southern-states/telangana/tg-farmers-walking-into-el-nino-year-without-crop-insurance-1961991",
+            "publisher": "Deccan Chronicle",
+            "date": "2026-06-07"
+          }
+        },
+        {
+          "text": "Landless-labourer support reached 83,240 of 5.79 lakh identified families by Feb 2025.",
+          "source": {
+            "title": "Telangana Releases Rs.39 Crore Atmiya Bharosa Funds",
+            "url": "https://www.deccanchronicle.com/southern-states/telangana/telangana-releases-rs39-crore-atmiya-bharosa-funds-1863687",
+            "publisher": "Deccan Chronicle",
+            "date": "2025-02-26"
+          }
+        }
+      ],
+      "proposed_solutions": [
+        {
+          "label": "Proposal (Hari's campaign position) — not a government commitment",
+          "text": "Zone-wise crop plans. Southern red-soil, low-rainfall zone (610–850 mm): millets, pulses and groundnut with drip irrigation and weather-index insurance. Northern zone: turmeric and soybean value chains (processing near Nizamabad and Jagtial). Central zone: cotton and chilli with soil-health-card-based nutrient advice. High Altitude & Tribal zone: horticulture and chillies through tribal FPOs.",
+          "horizon": "365d",
+          "cost": "Cost: internal review needed",
+          "source": {
+            "title": "Weather and Climatology of Telangana — Annual Weather Report 2024 (Section 2: Climate and Rainfall, agro-climatic zones)",
+            "url": "https://tgdps.telangana.gov.in/Annual_Weather_Report_2024.pdf",
+            "publisher": "Telangana Development Planning Society (Govt of Telangana)",
+            "date": "2024-04"
+          }
+        },
+        {
+          "label": "Proposal (Hari's campaign position) — not a government commitment",
+          "text": "A tenant-farmer registry so Rythu Bharosa reaches actual cultivators.",
+          "horizon": "365d",
+          "cost": "Cost: internal review needed"
+        },
+        {
+          "label": "Proposal (Hari's campaign position) — not a government commitment",
+          "text": "Bonus and procurement dues paid within 30 days, with a public dashboard.",
+          "horizon": "100d",
+          "cost": "Cost: internal review needed"
+        },
+        {
+          "label": "Proposal (Hari's campaign position) — not a government commitment",
+          "text": "Soil testing at mandal level with an open soil map, linked to crop advice by soil type (red chalka, red loam, black cotton).",
+          "horizon": "1000d",
+          "cost": "Cost: internal review needed"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Weather and Climatology of Telangana — Annual Weather Report 2024 (Section 2: Climate and Rainfall, agro-climatic zones)",
+          "url": "https://tgdps.telangana.gov.in/Annual_Weather_Report_2024.pdf",
+          "publisher": "Telangana Development Planning Society (Govt of Telangana)",
+          "date": "2024-04"
+        },
+        {
+          "title": "Telangana Socio-Economic Outlook 2026",
+          "url": "https://www.telangana.gov.in/wp-content/uploads/2026/08/Socio-Economic-Outlook-2026.pdf",
+          "publisher": "Government of Telangana (Planning Dept.)",
+          "date": "2026-08"
+        },
+        {
+          "title": "Revanth says crop loan waiver a 'watershed' moment in Telangana history; dares Harish Rao to resign",
+          "url": "https://www.thehindu.com/news/national/telangana/revanth-says-crop-loan-waiver-a-watershed-moment-in-telangana-history-dares-harish-rao-to-resign/article68529673.ece",
+          "publisher": "The Hindu",
+          "date": "2024-08-16"
+        },
+        {
+          "title": "Telangana Releases Rs.39 Crore Atmiya Bharosa Funds",
+          "url": "https://www.deccanchronicle.com/southern-states/telangana/telangana-releases-rs39-crore-atmiya-bharosa-funds-1863687",
+          "publisher": "Deccan Chronicle",
+          "date": "2025-02-26"
+        },
+        {
+          "title": "Telangana farmers in despair: Rs 1,160 crore bonus delay clouds record kharif paddy harvest",
+          "url": "https://telanganatoday.com/telangana-farmers-in-despair-rs-1160-crore-bonus-delay-clouds-record-kharif-paddy-harvest",
+          "publisher": "Telangana Today",
+          "date": "2025-10-24"
+        },
+        {
+          "title": "Revanth Reddy government: A hundred has become a thousand—adding a zero!",
+          "url": "https://thesouthfirst.com/telangana/revanth-reddy-government-a-hundred-has-become-a-thousand-adding-a-zero/",
+          "publisher": "The South First (opinion/analysis)",
+          "date": "2026-09-05"
+        },
+        {
+          "title": "TG Farmers Walking Into El Nino Year Without Crop Insurance",
+          "url": "https://www.deccanchronicle.com/southern-states/telangana/tg-farmers-walking-into-el-nino-year-without-crop-insurance-1961991",
+          "publisher": "Deccan Chronicle",
+          "date": "2026-06-07"
+        }
+      ],
+      "affected_districts": [
+        "Adilabad",
+        "Kumuram Bheem Asifabad",
+        "Mancherial",
+        "Peddapalli",
+        "Jagitial",
+        "Nirmal",
+        "Rajanna Sircilla",
+        "Kamareddy",
+        "Karimnagar",
+        "Nizamabad",
+        "Siddipet",
+        "Jangoan",
+        "Medak",
+        "Sangareddy",
+        "Warangal Rural",
+        "Warangal Urban",
+        "Mahabubabad",
+        "Khammam",
+        "Jayashankar",
+        "Mulugu",
+        "Bhadradri Kothagudem",
+        "Medchal Malkajgiri",
+        "Wanaparthy",
+        "Yadadri Bhuvanagiri",
+        "Jogulamba Gadwal",
+        "Mahabubnagar",
+        "Nagarkurnool",
+        "Nalgonda",
+        "Suryapet",
+        "Narayanpet",
+        "Ranga Reddy",
+        "Vikarabad"
+      ],
+      "affected_seats": [
+        2,
+        3,
+        4,
+        43
+      ],
+      "last_checked": "2026-12-06"
+    },
+    {
+      "id": "electricity",
+      "title": "Electricity",
+      "subtitle": "Supply, tariffs, renewables",
+      "icon": "⚡",
+      "subtopics": [
+        "Free power (Gruha Jyothi)",
+        "Renewables",
+        "Thermal (Yadadri)"
+      ],
+      "current_situation": "Peak demand reached **16,918 MW** in 2025. The **Clean & Green Energy Policy 2025** targets 20,000 MW of renewables by 2030 and 40,000 MW by 2035, with a 250 MW battery energy storage system planned at Shankarpally. The 4,000 MW **Yadadri** supercritical thermal plant (5 × 800 MW, Damaracherla) synchronised Unit-5 on 20 Oct 2026. **Gruha Jyothi** (200 free units) covers 53.09 lakh families. The 2025-26 power budget was ₹21,221 crore, including ₹11,500 crore in subsidies.",
+      "existing_schemes": [
+        {
+          "name": "Gruha Jyothi (200 units free)",
+          "department": "Energy",
+          "launched": "1 Mar 2024",
+          "budget": "₹3,000 crore earmarked 2025-26",
+          "source": {
+            "title": "T unveils energy policy 2025 to boost renewable power generation",
+            "url": "https://timesofindia.indiatimes.com/city/hyderabad/t-unveils-energy-policy-2025-to-boost-renewable-power-generation/articleshow/119258594.cms",
+            "publisher": "The Times of India",
+            "date": "2025-03-20"
+          }
+        },
+        {
+          "name": "Telangana Clean & Green Energy Policy 2025",
+          "department": "Energy / TGREDCO",
+          "launched": "Mar 2025",
+          "budget": null,
+          "source": {
+            "title": "T unveils energy policy 2025 to boost renewable power generation",
+            "url": "https://timesofindia.indiatimes.com/city/hyderabad/t-unveils-energy-policy-2025-to-boost-renewable-power-generation/articleshow/119258594.cms",
+            "publisher": "The Times of India",
+            "date": "2025-03-20"
+          }
+        },
+        {
+          "name": "Yadadri Thermal Power Station (4,000 MW)",
+          "department": "TGGENCO",
+          "launched": "work began 2017",
+          "budget": "BHEL main-plant order about ₹20,400 crore",
+          "source": {
+            "title": "Yadadri's fifth unit marks milestone in Telangana's power security",
+            "url": "https://telanganatoday.com/yadadris-fifth-unit-marks-milestone-in-telanganas-power-security",
+            "publisher": "Telangana Today",
+            "date": "2026-10-21"
+          }
+        }
+      ],
+      "gaps": [
+        {
+          "text": "Gruha Jyothi users report heavy bills once use goes above the 200-unit limit, and complaint resolution is weak.",
+          "source": {
+            "title": "Revanth Reddy government: A hundred has become a thousand—adding a zero!",
+            "url": "https://thesouthfirst.com/telangana/revanth-reddy-government-a-hundred-has-become-a-thousand-adding-a-zero/",
+            "publisher": "The South First (opinion/analysis)",
+            "date": "2026-09-05"
+          }
+        },
+        {
+          "text": "Rising demand: consumption rose among some households once 200 units became free.",
+          "source": {
+            "title": "50.37 lakh BPL households in Telangana save ₹1,775 cr on energy bills in one year through Gruha Jyothi scheme",
+            "url": "https://www.thehindu.com/news/national/telangana/5037-lakh-bpl-households-in-telangana-save-1775-cr-on-energy-bills-in-one-year-through-gruha-jyothi-scheme/article69313135.ece",
+            "publisher": "The Hindu",
+            "date": "2025-03-10"
+          }
+        }
+      ],
+      "proposed_solutions": [
+        {
+          "label": "Proposal (Hari's campaign position) — not a government commitment",
+          "text": "Rooftop solar for Gruha Jyothi households, starting with high-consumption urban booths, to cut the subsidy bill.",
+          "horizon": "1000d",
+          "cost": "Cost: internal review needed"
+        },
+        {
+          "label": "Proposal (Hari's campaign position) — not a government commitment",
+          "text": "A transparent slab rule for Gruha Jyothi (charge only the units above 200) and a 7-day complaint resolution standard.",
+          "horizon": "100d",
+          "cost": "Cost: internal review needed"
+        }
+      ],
+      "sources": [
+        {
+          "title": "T unveils energy policy 2025 to boost renewable power generation",
+          "url": "https://timesofindia.indiatimes.com/city/hyderabad/t-unveils-energy-policy-2025-to-boost-renewable-power-generation/articleshow/119258594.cms",
+          "publisher": "The Times of India",
+          "date": "2025-03-20"
+        },
+        {
+          "title": "Yadadri's fifth unit marks milestone in Telangana's power security",
+          "url": "https://telanganatoday.com/yadadris-fifth-unit-marks-milestone-in-telanganas-power-security",
+          "publisher": "Telangana Today",
+          "date": "2026-10-21"
+        },
+        {
+          "title": "Telangana Socio-Economic Outlook 2026",
+          "url": "https://www.telangana.gov.in/wp-content/uploads/2026/08/Socio-Economic-Outlook-2026.pdf",
+          "publisher": "Government of Telangana (Planning Dept.)",
+          "date": "2026-08"
+        },
+        {
+          "title": "50.37 lakh BPL households in Telangana save ₹1,775 cr on energy bills in one year through Gruha Jyothi scheme",
+          "url": "https://www.thehindu.com/news/national/telangana/5037-lakh-bpl-households-in-telangana-save-1775-cr-on-energy-bills-in-one-year-through-gruha-jyothi-scheme/article69313135.ece",
+          "publisher": "The Hindu",
+          "date": "2025-03-10"
+        },
+        {
+          "title": "Revanth Reddy government: A hundred has become a thousand—adding a zero!",
+          "url": "https://thesouthfirst.com/telangana/revanth-reddy-government-a-hundred-has-become-a-thousand-adding-a-zero/",
+          "publisher": "The South First (opinion/analysis)",
+          "date": "2026-09-05"
+        }
+      ],
+      "affected_districts": [
+        "Nalgonda"
+      ],
+      "affected_seats": [],
+      "last_checked": "2026-12-06"
+    },
+    {
+      "id": "coal",
+      "title": "Coal",
+      "subtitle": "Singareni / Mancherial belt",
+      "icon": "⛏️",
+      "subtopics": [
+        "Singareni Collieries",
+        "Mancherial belt",
+        "Mine-affected communities"
+      ],
+      "current_situation": "**Singareni Collieries (SCCL)** produced 70.02 MT (2023-24), 69.01 MT (2024-25) and **58 MT (2025-26)** against a 72 MT target each year. The reasons given are low demand for lower grades, delays in new mines and rains. Four mines will close by **2027-28**, cutting output by 12.51 MT a year. SCCL has submitted 9 new-mine proposals, 3 of them approved, and secured the Naini, Tadicherla-II and Manuguru PKOC-II blocks (projected about 6,500 jobs). The Mancherial district seats (Chennur, Bellampalli, Mancherial) are in the coal belt.",
+      "existing_schemes": [
+        {
+          "name": "SCCL new-mine programme (9 projects)",
+          "department": "SCCL / Energy",
+          "launched": "2026",
+          "budget": null,
+          "source": {
+            "title": "Singareni plans to focus on 9 new mine projects for sustainable production",
+            "url": "https://www.thehindu.com/news/national/telangana/singareni-plans-to-focus-on-9-new-mine-projects-for-sustainable-production/article70959767.ece",
+            "publisher": "The Hindu",
+            "date": "2026-05-09"
+          }
+        },
+        {
+          "name": "New coal blocks: Naini, Tadicherla-II, Manuguru PKOC-II",
+          "department": "SCCL / Ministry of Coal",
+          "launched": "2026",
+          "budget": null,
+          "source": {
+            "title": "Singareni Gets Fresh Lease of Life With Three New Coal Blocks",
+            "url": "https://www.deccanchronicle.com/southern-states/telangana/singareni-gets-fresh-lease-of-life-with-three-new-coal-blocks-1976679",
+            "publisher": "Deccan Chronicle",
+            "date": "2026-08-05"
+          }
+        }
+      ],
+      "gaps": [
+        {
+          "text": "Production fell to 58 MT in 2025-26, the lowest since 2020-21.",
+          "source": {
+            "title": "Staying away from coal mines' auction costs Singareni heavily",
+            "url": "https://www.thehindu.com/news/national/telangana/staying-away-from-coal-mines-auction-costs-singareni-heavily/article70935185.ece",
+            "publisher": "The Hindu",
+            "date": "2026-05-03"
+          }
+        },
+        {
+          "text": "Thermal plants are rejecting low-grade (G-14/15) coal and new mines are delayed.",
+          "source": {
+            "title": "Singareni misses coal production target amid market slump",
+            "url": "https://telanganatoday.com/singareni-misses-coal-production-target-amid-market-slump",
+            "publisher": "Telangana Today",
+            "date": "2026-03-31"
+          }
+        },
+        {
+          "text": "Four mine closures by 2027-28 put jobs in the coal belt at risk.",
+          "source": {
+            "title": "Singareni plans to focus on 9 new mine projects for sustainable production",
+            "url": "https://www.thehindu.com/news/national/telangana/singareni-plans-to-focus-on-9-new-mine-projects-for-sustainable-production/article70959767.ece",
+            "publisher": "The Hindu",
+            "date": "2026-05-09"
+          }
+        },
+        {
+          "text": "INC's 2023 promises to Singareni workers (compassionate appointments, educational institutions) have no verified delivery evidence.",
+          "source": {
+            "title": "Congress Unveils 'Abhaya Hastham' Manifesto for Telangana",
+            "url": "https://www.deccanchronicle.com/nation/politics/171123/congress-unveils-6-guarantees-in-telangana-assembly-poll-manifesto.html",
+            "publisher": "Deccan Chronicle",
+            "date": "2023-11-17"
+          }
+        }
+      ],
+      "proposed_solutions": [
+        {
+          "label": "Proposal (Hari's campaign position) — not a government commitment",
+          "text": "A coal-belt transition plan for Mancherial: skilling for mine-family youth (using our booth youth counts), and repurposing closed mine land for solar and industry.",
+          "horizon": "1000d",
+          "cost": "Cost: internal review needed"
+        },
+        {
+          "label": "Proposal (Hari's campaign position) — not a government commitment",
+          "text": "Coal washing and quality upgrades so lower-grade coal can still be sold.",
+          "horizon": "1000d",
+          "cost": "Cost: internal review needed"
+        },
+        {
+          "label": "Proposal (Hari's campaign position) — not a government commitment",
+          "text": "Fast-track statutory clearances for the 6 pending new-mine proposals.",
+          "horizon": "365d",
+          "cost": "Cost: internal review needed"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Staying away from coal mines' auction costs Singareni heavily",
+          "url": "https://www.thehindu.com/news/national/telangana/staying-away-from-coal-mines-auction-costs-singareni-heavily/article70935185.ece",
+          "publisher": "The Hindu",
+          "date": "2026-05-03"
+        },
+        {
+          "title": "Singareni misses coal production target amid market slump",
+          "url": "https://telanganatoday.com/singareni-misses-coal-production-target-amid-market-slump",
+          "publisher": "Telangana Today",
+          "date": "2026-03-31"
+        },
+        {
+          "title": "Singareni plans to focus on 9 new mine projects for sustainable production",
+          "url": "https://www.thehindu.com/news/national/telangana/singareni-plans-to-focus-on-9-new-mine-projects-for-sustainable-production/article70959767.ece",
+          "publisher": "The Hindu",
+          "date": "2026-05-09"
+        },
+        {
+          "title": "Singareni Gets Fresh Lease of Life With Three New Coal Blocks",
+          "url": "https://www.deccanchronicle.com/southern-states/telangana/singareni-gets-fresh-lease-of-life-with-three-new-coal-blocks-1976679",
+          "publisher": "Deccan Chronicle",
+          "date": "2026-08-05"
+        },
+        {
+          "title": "Congress Unveils 'Abhaya Hastham' Manifesto for Telangana",
+          "url": "https://www.deccanchronicle.com/nation/politics/171123/congress-unveils-6-guarantees-in-telangana-assembly-poll-manifesto.html",
+          "publisher": "Deccan Chronicle",
+          "date": "2023-11-17"
+        }
+      ],
+      "affected_districts": [
+        "Mancherial",
+        "Peddapalli",
+        "Bhadradri Kothagudem",
+        "Jayashankar"
+      ],
+      "affected_seats": [
+        2,
+        3,
+        4
+      ],
+      "last_checked": "2026-12-06"
+    },
+    {
+      "id": "education",
+      "title": "Education",
+      "subtitle": "Schools, colleges, skills",
+      "icon": "🎓",
+      "subtopics": [
+        "Residential schools",
+        "Skills university",
+        "Student finance"
+      ],
+      "current_situation": "The government sanctioned **105 Young India Integrated Residential Schools** (about ₹200 crore each, one per Assembly constituency), and several are to open next academic year (Nov 2026). It also announced semi-residential **Telangana Public Schools** (one per constituency) and a breakfast scheme covering about 27 lakh students. The **Young India Skills University** reports industry-linked courses; for example, 11 of 14 Data Centre students placed with Microsoft (May 2026). The ₹5 lakh **Vidya Bharosa** card and the mandal-level international schools promised in 2023 have not started.",
+      "existing_schemes": [
+        {
+          "name": "Young India Integrated Residential Schools",
+          "department": "School Education",
+          "launched": "sanctioned",
+          "budget": "about ₹200 crore per school (105 schools)",
+          "source": {
+            "title": "Young India Residential Schools to be ready from next academic year: Telangana Deputy CM",
+            "url": "https://www.thehindu.com/news/national/telangana/young-india-residential-schools-to-be-ready-from-next-academic-year-telangana-deputy-cm/article71689442.ece",
+            "publisher": "The Hindu",
+            "date": "2026-11-11"
+          }
+        },
+        {
+          "name": "Young India Skills University",
+          "department": "Skills / Higher Education",
+          "launched": "2024–",
+          "budget": null,
+          "source": {
+            "title": "Major Win for Young India Skills University: 11 of 14 Data Centre Students Land Microsoft Jobs",
+            "url": "https://www.deccanchronicle.com/southern-states/telangana/major-win-for-young-india-skills-university-11-of-14-data-centre-students-land-microsoft-jobs-1959953",
+            "publisher": "Deccan Chronicle",
+            "date": "2026-05-29"
+          }
+        }
+      ],
+      "gaps": [
+        {
+          "text": "Vidya Bharosa ₹5 lakh card not launched.",
+          "source": {
+            "title": "Promises kept, promises broken: How the Congress government in Telangana has fared",
+            "url": "https://thesouthfirst.com/opinion/promises-kept-promises-broken-how-the-congress-government-in-telangana-has-fared/",
+            "publisher": "The South First (opinion)",
+            "date": "2026-08-14"
+          }
+        },
+        {
+          "text": "International schools promised per mandal; being built per constituency, none open yet.",
+          "source": {
+            "title": "Young India Residential Schools to be ready from next academic year: Telangana Deputy CM",
+            "url": "https://www.thehindu.com/news/national/telangana/young-india-residential-schools-to-be-ready-from-next-academic-year-telangana-deputy-cm/article71689442.ece",
+            "publisher": "The Hindu",
+            "date": "2026-11-11"
+          }
+        }
+      ],
+      "proposed_solutions": [
+        {
+          "label": "Proposal (Hari's campaign position) — not a government commitment",
+          "text": "Skill hubs near booth clusters with the highest share of voters aged 18–35 (from our roll data), linked to YISU courses.",
+          "horizon": "365d",
+          "cost": "Cost: internal review needed"
+        },
+        {
+          "label": "Proposal (Hari's campaign position) — not a government commitment",
+          "text": "Launch Vidya Bharosa as a bank-backed education credit guarantee.",
+          "horizon": "365d",
+          "cost": "Cost: internal review needed"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Young India Residential Schools to be ready from next academic year: Telangana Deputy CM",
+          "url": "https://www.thehindu.com/news/national/telangana/young-india-residential-schools-to-be-ready-from-next-academic-year-telangana-deputy-cm/article71689442.ece",
+          "publisher": "The Hindu",
+          "date": "2026-11-11"
+        },
+        {
+          "title": "Major Win for Young India Skills University: 11 of 14 Data Centre Students Land Microsoft Jobs",
+          "url": "https://www.deccanchronicle.com/southern-states/telangana/major-win-for-young-india-skills-university-11-of-14-data-centre-students-land-microsoft-jobs-1959953",
+          "publisher": "Deccan Chronicle",
+          "date": "2026-05-29"
+        },
+        {
+          "title": "Promises kept, promises broken: How the Congress government in Telangana has fared",
+          "url": "https://thesouthfirst.com/opinion/promises-kept-promises-broken-how-the-congress-government-in-telangana-has-fared/",
+          "publisher": "The South First (opinion)",
+          "date": "2026-08-14"
+        }
+      ],
+      "affected_districts": [],
+      "affected_seats": [],
+      "last_checked": "2026-12-06"
+    },
+    {
+      "id": "health",
+      "title": "Health",
+      "subtitle": "Hospitals, primary care",
+      "icon": "🏥",
+      "subtopics": [
+        "Aarogyasri",
+        "Hospitals"
+      ],
+      "current_situation": "**Aarogyasri** covers ₹10 lakh per family. Telangana has 4,140 MBBS seats across 35 government medical colleges (2025). In Hyderabad, the **new Osmania General Hospital** at Goshamahal (2,000 beds, 500 ICU beds, ₹2,700 crore) was about 25% built by Oct 2026, targeted for 31 Dec 2027.",
+      "existing_schemes": [
+        {
+          "name": "Rajiv Aarogyasri",
+          "department": "Health",
+          "launched": "enhanced Dec 2023",
+          "budget": null,
+          "source": {
+            "title": "Telangana government doubles coverage under Aarogyasri scheme to ₹10 lakh",
+            "url": "https://www.thehindu.com/news/national/telangana/telangana-government-doubles-coverage-under-aarogyasri-scheme-to-10-lakh/article67624705.ece",
+            "publisher": "The Hindu",
+            "date": "2023-12-10"
+          }
+        },
+        {
+          "name": "New Osmania General Hospital, Goshamahal",
+          "department": "Health / MEIL (contractor)",
+          "launched": "foundation 31 Jan 2025",
+          "budget": "₹2,700 crore",
+          "source": {
+            "title": "₹2700 crore new Osmania General Hospital in Hyderabad to be ready in two years",
+            "url": "https://www.thehindu.com/news/cities/Hyderabad/telangana-cm-lays-foundation-stone-for-new-osmania-general-hospital-in-hyderabads-goshamahal/article69162829.ece",
+            "publisher": "The Hindu",
+            "date": "2025-01-31"
+          }
+        }
+      ],
+      "gaps": [
+        {
+          "text": "The new OGH is only about 25% complete, with about a year to go before its Dec 2027 target.",
+          "source": {
+            "title": "New OGH Construction Reaches 25 Per Cent",
+            "url": "https://www.deccanchronicle.com/southern-states/telangana/new-ogh-construction-reaches-25-per-cent-1993921",
+            "publisher": "Deccan Chronicle",
+            "date": "2026-10-07"
+          }
+        }
+      ],
+      "proposed_solutions": [
+        {
+          "label": "Proposal (Hari's campaign position) — not a government commitment",
+          "text": "Senior-citizen health camps and Aarogyasri enrolment drives in booths where over 15% of voters are 60+ (from our roll data).",
+          "horizon": "100d",
+          "cost": "Cost: internal review needed"
+        },
+        {
+          "label": "Proposal (Hari's campaign position) — not a government commitment",
+          "text": "Plan staffing and an equipment timeline for the new OGH now, so it opens fully staffed.",
+          "horizon": "365d",
+          "cost": "Cost: internal review needed"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Telangana Socio-Economic Outlook 2026",
+          "url": "https://www.telangana.gov.in/wp-content/uploads/2026/08/Socio-Economic-Outlook-2026.pdf",
+          "publisher": "Government of Telangana (Planning Dept.)",
+          "date": "2026-08"
+        },
+        {
+          "title": "Telangana government doubles coverage under Aarogyasri scheme to ₹10 lakh",
+          "url": "https://www.thehindu.com/news/national/telangana/telangana-government-doubles-coverage-under-aarogyasri-scheme-to-10-lakh/article67624705.ece",
+          "publisher": "The Hindu",
+          "date": "2023-12-10"
+        },
+        {
+          "title": "₹2700 crore new Osmania General Hospital in Hyderabad to be ready in two years",
+          "url": "https://www.thehindu.com/news/cities/Hyderabad/telangana-cm-lays-foundation-stone-for-new-osmania-general-hospital-in-hyderabads-goshamahal/article69162829.ece",
+          "publisher": "The Hindu",
+          "date": "2025-01-31"
+        },
+        {
+          "title": "New OGH Construction Reaches 25 Per Cent",
+          "url": "https://www.deccanchronicle.com/southern-states/telangana/new-ogh-construction-reaches-25-per-cent-1993921",
+          "publisher": "Deccan Chronicle",
+          "date": "2026-10-07"
+        }
+      ],
+      "affected_districts": [
+        "Hyderabad"
+      ],
+      "affected_seats": [
+        65
+      ],
+      "last_checked": "2026-12-06"
+    },
+    {
+      "id": "housing",
+      "title": "Housing",
+      "subtitle": "Affordable and public housing",
+      "icon": "🏠",
+      "subtopics": [
+        "Indiramma Indlu",
+        "2BHK",
+        "Resettlement"
+      ],
+      "current_situation": "**Indiramma Indlu:** 8 lakh houses taken up (4.5 lakh in phase 1, 2.5 lakh in phase 2, 1 lakh in the Hyderabad Core Urban Region) at an estimated ₹40,000 crore. 2.21 lakh were complete and ₹8,500 crore paid to 2.60 lakh beneficiaries by 4 Dec 2026. 'Indiramma Towers' are planned in municipal corporations, and ₹844.66 crore was spent completing 2BHK houses left unfinished by the previous government. About 15,000 2BHK units were set aside in 2024 for families displaced by the Musi project.",
+      "existing_schemes": [
+        {
+          "name": "Indiramma Indlu",
+          "department": "Housing",
+          "launched": "2024–",
+          "budget": "₹40,000 crore (8 lakh houses, estimate)",
+          "source": {
+            "title": "State earmarks ₹40,000 crore eight lakh Indiramma houses",
+            "url": "https://www.thehindu.com/news/national/telangana/state-earmarks-40000-crore-eight-lakh-indiramma-houses/article71776732.ece",
+            "publisher": "The Hindu",
+            "date": "2026-12-04"
+          }
+        }
+      ],
+      "gaps": [
+        {
+          "text": "House sites for families without land, and 250 sq. yd plots for movement activists, not delivered.",
+          "source": {
+            "title": "Revanth Reddy government: A hundred has become a thousand—adding a zero!",
+            "url": "https://thesouthfirst.com/telangana/revanth-reddy-government-a-hundred-has-become-a-thousand-adding-a-zero/",
+            "publisher": "The South First (opinion/analysis)",
+            "date": "2026-09-05"
+          }
+        },
+        {
+          "text": "Musi evictees resettled in 2BHK blocks 10–15 km away, too small for large families.",
+          "source": {
+            "title": "When did Musi beautification become about erasing the poor?",
+            "url": "https://frontline.thehindu.com/environment/musi-riverfront-beautification-demolition-hyderabad-telangana-160-homes-displaced-thames-evictions-congress-government/article68799027.ece",
+            "publisher": "Frontline",
+            "date": "2024-10-29"
+          }
+        }
+      ],
+      "proposed_solutions": [
+        {
+          "label": "Proposal (Hari's campaign position) — not a government commitment",
+          "text": "In-situ redevelopment (rebuild where people live) instead of distant relocation, for river-bed and slum families.",
+          "horizon": "1000d",
+          "cost": "Cost: internal review needed"
+        },
+        {
+          "label": "Proposal (Hari's campaign position) — not a government commitment",
+          "text": "Publish the beneficiary list and construction stage of every Indiramma house, booth by booth.",
+          "horizon": "100d",
+          "cost": "Cost: internal review needed"
+        }
+      ],
+      "sources": [
+        {
+          "title": "State earmarks ₹40,000 crore eight lakh Indiramma houses",
+          "url": "https://www.thehindu.com/news/national/telangana/state-earmarks-40000-crore-eight-lakh-indiramma-houses/article71776732.ece",
+          "publisher": "The Hindu",
+          "date": "2026-12-04"
+        },
+        {
+          "title": "Revanth Reddy government: A hundred has become a thousand—adding a zero!",
+          "url": "https://thesouthfirst.com/telangana/revanth-reddy-government-a-hundred-has-become-a-thousand-adding-a-zero/",
+          "publisher": "The South First (opinion/analysis)",
+          "date": "2026-09-05"
+        },
+        {
+          "title": "When did Musi beautification become about erasing the poor?",
+          "url": "https://frontline.thehindu.com/environment/musi-riverfront-beautification-demolition-hyderabad-telangana-160-homes-displaced-thames-evictions-congress-government/article68799027.ece",
+          "publisher": "Frontline",
+          "date": "2024-10-29"
+        },
+        {
+          "title": "T'gana govt begins demolition drive along banks of Musi river",
+          "url": "https://www.hindustantimes.com/india-news/tgana-govt-begins-demolition-drive-along-banks-of-musi-river-101727808177325.html",
+          "publisher": "Hindustan Times",
+          "date": "2024-10-02"
+        }
+      ],
+      "affected_districts": [],
+      "affected_seats": [],
+      "last_checked": "2026-12-06"
+    },
+    {
+      "id": "urban",
+      "title": "Urban infrastructure",
+      "subtitle": "Drainage, waste, transport, civic services",
+      "icon": "🏙️",
+      "subtopics": [
+        "Stormwater / nalas",
+        "Sewage (STPs)",
+        "Lakes (HYDRAA)"
+      ],
+      "current_situation": "The **Strategic Nala Development Plan** (SNDP, after the Oct 2020 floods) had 52 Phase-I works worth ₹858 crore. Some had still not started by Apr 2025 because of right-of-way and utility issues. Desilting of nalas lagged before the 2026 monsoon. **HYDRAA** is removing encroachments and restoring lakes. **Sewage:** Telangana reports 61 STPs with 2,023.26 MLD capacity, a 729.26 MLD treatment gap, and 39 more STPs (₹3,849.10 crore) sanctioned under AMRUT 2.0 for areas outside GHMC up to the ORR. See the Musi case study.",
+      "existing_schemes": [
+        {
+          "name": "SNDP (Strategic Nala Development Plan)",
+          "department": "GHMC / municipalities",
+          "launched": "2021",
+          "budget": "₹858 crore (Phase I)",
+          "source": {
+            "title": "SNDP: 13 components from Phase-I remain non-starters within and outside Hyderabad",
+            "url": "https://www.thehindu.com/news/cities/Hyderabad/sndp-13-components-from-phase-i-remain-non-starters-within-and-outside-hyderabad/article69475289.ece",
+            "publisher": "The Hindu",
+            "date": "2025-04-22"
+          }
+        },
+        {
+          "name": "39 STPs under AMRUT 2.0 (GHMC–ORR belt)",
+          "department": "HMWSSB",
+          "launched": "sanctioned Aug 2024",
+          "budget": "₹3,849.10 crore",
+          "source": {
+            "title": "₹3,849.10 crore sanctioned for 39 Sewage Treatment Plants",
+            "url": "https://www.thehindu.com/news/national/telangana/384910-crore-sanctioned-for-39-sewage-treatment-plants/article68482199.ece",
+            "publisher": "The Hindu",
+            "date": "2024-08-03"
+          }
+        },
+        {
+          "name": "HYDRAA (lake and asset protection)",
+          "department": "HYDRAA",
+          "launched": "2024",
+          "budget": null,
+          "source": {
+            "title": "Hyderabad's Saroornagar lake restoration in 1 year; encroachments shrunk 150.8-acre FTL to 71.2 acres",
+            "url": "https://www.thehindu.com/news/cities/Hyderabad/hyderabads-saroornagar-lake-restoration-in-1-year-encroachments-shrunk-1508-acre-ftl-to-712-acres/article71768773.ece",
+            "publisher": "The Hindu",
+            "date": "2026-12-02"
+          }
+        }
+      ],
+      "gaps": [
+        {
+          "text": "Several SNDP Phase-I works not started because of right-of-way and utility shifting problems.",
+          "source": {
+            "title": "SNDP: 13 components from Phase-I remain non-starters within and outside Hyderabad",
+            "url": "https://www.thehindu.com/news/cities/Hyderabad/sndp-13-components-from-phase-i-remain-non-starters-within-and-outside-hyderabad/article69475289.ece",
+            "publisher": "The Hindu",
+            "date": "2025-04-22"
+          }
+        },
+        {
+          "text": "Pre-monsoon desilting delayed in 2026.",
+          "source": {
+            "title": "Civic bodies scramble as desilting lags in Hyderabad",
+            "url": "https://www.newindianexpress.com/cities/hyderabad/2026/Feb/28/civic-bodies-scramble-as-desilting-lags-in-hyderabad",
+            "publisher": "The New Indian Express",
+            "date": "2026-02-28"
+          }
+        },
+        {
+          "text": "A 729.26 MLD sewage treatment gap against installed capacity (Feb 2026).",
+          "source": {
+            "title": "Telangana — Monthly Progress Report to NGT (February 2026)",
+            "url": "https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/47_Telangana%20-%20MPR%20Februay%202026.pdf",
+            "publisher": "National Mission for Clean Ganga / Govt of Telangana",
+            "date": "2026-02"
+          }
+        }
+      ],
+      "proposed_solutions": [
+        {
+          "label": "Proposal (Hari's campaign position) — not a government commitment",
+          "text": "Colony-level flood hotspot list with a pre-monsoon desilting deadline (for example, 'this nala desilted before June'), published booth-wise.",
+          "horizon": "100d",
+          "cost": "Cost: internal review needed"
+        },
+        {
+          "label": "Proposal (Hari's campaign position) — not a government commitment",
+          "text": "Finish the remaining SNDP links and set up a single drainage authority for GHMC plus the ORR municipalities.",
+          "horizon": "1000d",
+          "cost": "Cost: internal review needed"
+        }
+      ],
+      "sources": [
+        {
+          "title": "SNDP: 13 components from Phase-I remain non-starters within and outside Hyderabad",
+          "url": "https://www.thehindu.com/news/cities/Hyderabad/sndp-13-components-from-phase-i-remain-non-starters-within-and-outside-hyderabad/article69475289.ece",
+          "publisher": "The Hindu",
+          "date": "2025-04-22"
+        },
+        {
+          "title": "Civic bodies scramble as desilting lags in Hyderabad",
+          "url": "https://www.newindianexpress.com/cities/hyderabad/2026/Feb/28/civic-bodies-scramble-as-desilting-lags-in-hyderabad",
+          "publisher": "The New Indian Express",
+          "date": "2026-02-28"
+        },
+        {
+          "title": "Telangana — Monthly Progress Report to NGT (February 2026)",
+          "url": "https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/47_Telangana%20-%20MPR%20Februay%202026.pdf",
+          "publisher": "National Mission for Clean Ganga / Govt of Telangana",
+          "date": "2026-02"
+        },
+        {
+          "title": "₹3,849.10 crore sanctioned for 39 Sewage Treatment Plants",
+          "url": "https://www.thehindu.com/news/national/telangana/384910-crore-sanctioned-for-39-sewage-treatment-plants/article68482199.ece",
+          "publisher": "The Hindu",
+          "date": "2024-08-03"
+        },
+        {
+          "title": "Hyderabad's Saroornagar lake restoration in 1 year; encroachments shrunk 150.8-acre FTL to 71.2 acres",
+          "url": "https://www.thehindu.com/news/cities/Hyderabad/hyderabads-saroornagar-lake-restoration-in-1-year-encroachments-shrunk-1508-acre-ftl-to-712-acres/article71768773.ece",
+          "publisher": "The Hindu",
+          "date": "2026-12-02"
+        }
+      ],
+      "affected_districts": [
+        "Hyderabad",
+        "Medchal Malkajgiri",
+        "Ranga Reddy"
+      ],
+      "affected_seats": [
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        43,
+        44,
+        45,
+        46,
+        47
+      ],
+      "case_studies": [
+        "musi-river"
+      ],
+      "last_checked": "2026-12-06"
+    },
+    {
+      "id": "others",
+      "title": "Others",
+      "subtitle": "Jobs, employees, self-employment",
+      "icon": "➕",
+      "subtopics": [
+        "Government jobs",
+        "Old Pension Scheme",
+        "Self-employment"
+      ],
+      "current_situation": "**Government jobs:** recruitment for 67,763 posts has been completed since Dec 2023, against a promise of 2 lakh in the first year. **Employees:** the Old Pension Scheme has not been restored, and a study committee was agreed in Sep 2026. **Self-employment:** Rajiv Yuva Vikasam first-phase support (up to ₹1 lakh) was announced for 19 Nov 2026.",
+      "existing_schemes": [
+        {
+          "name": "Rajiv Yuva Vikasam (self-employment)",
+          "department": "SC/ST/BC welfare corporations",
+          "launched": "first phase from 19 Nov 2026 (announced)",
+          "budget": null,
+          "source": {
+            "title": "'Rajiv Yuva Vikasam' assistance from November 19: Bhatti",
+            "url": "https://www.thehindu.com/news/national/telangana/rajiv-yuva-vikasam-assistance-from-november-19-bhatti/article71469191.ece",
+            "publisher": "The Hindu",
+            "date": "2026-09-15"
+          }
+        }
+      ],
+      "gaps": [
+        {
+          "text": "2 lakh jobs in year one not met.",
+          "source": {
+            "title": "Telangana issued 16 notifications to fill 31,798 posts; recruitment for 67,763 direct posts completed since Congress formed Govt: Bhatti",
+            "url": "https://www.thehindu.com/news/national/telangana/telangana-issued-16-notifications-to-fill-31798-posts-recruitment-for-67763-direct-posts-completed-since-congress-formed-govt-bhatti/article70783449.ece",
+            "publisher": "The Hindu",
+            "date": "2026-03-25"
+          }
+        },
+        {
+          "text": "OPS not restored.",
+          "source": {
+            "title": "Telangana govt employees to take mass leave on November 17, demand restoration of Old Pension Scheme",
+            "url": "https://telanganatoday.com/telangana-govt-employees-to-take-mass-leave-on-november-17-demand-restoration-of-old-pension-scheme",
+            "publisher": "Telangana Today",
+            "date": "2026-11-16"
+          }
+        }
+      ],
+      "proposed_solutions": [
+        {
+          "label": "Proposal (Hari's campaign position) — not a government commitment",
+          "text": "A booth-to-state jobs model (see the Jobs tab): estimate working-age job seekers per booth and match them to skilling and nearby industry.",
+          "horizon": "365d",
+          "cost": "Cost: internal review needed"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Telangana issued 16 notifications to fill 31,798 posts; recruitment for 67,763 direct posts completed since Congress formed Govt: Bhatti",
+          "url": "https://www.thehindu.com/news/national/telangana/telangana-issued-16-notifications-to-fill-31798-posts-recruitment-for-67763-direct-posts-completed-since-congress-formed-govt-bhatti/article70783449.ece",
+          "publisher": "The Hindu",
+          "date": "2026-03-25"
+        },
+        {
+          "title": "Telangana govt employees to take mass leave on November 17, demand restoration of Old Pension Scheme",
+          "url": "https://telanganatoday.com/telangana-govt-employees-to-take-mass-leave-on-november-17-demand-restoration-of-old-pension-scheme",
+          "publisher": "Telangana Today",
+          "date": "2026-11-16"
+        },
+        {
+          "title": "Govt. requests Payment Revision Commission to expedite its report and recommendations",
+          "url": "https://www.thehindu.com/news/national/telangana/govt-requests-payment-revision-commission-to-expedite-its-report-and-recommendations/article71447195.ece",
+          "publisher": "The Hindu",
+          "date": "2026-09-09"
+        },
+        {
+          "title": "'Rajiv Yuva Vikasam' assistance from November 19: Bhatti",
+          "url": "https://www.thehindu.com/news/national/telangana/rajiv-yuva-vikasam-assistance-from-november-19-bhatti/article71469191.ece",
+          "publisher": "The Hindu",
+          "date": "2026-09-15"
+        }
+      ],
+      "affected_districts": [],
+      "affected_seats": [],
+      "last_checked": "2026-12-06"
+    }
+  ],
+  "case_studies": [
+    {
+      "id": "musi-river",
+      "pinned": true,
+      "title": "Musi River — Renovation without Demolition",
+      "related_sectors": [
+        "water",
+        "urban"
+      ],
+      "problem": "**Pollution and sewage:** Hyderabad generates about 2,752 MLD of sewage, and Telangana reports a 729.26 MLD treatment gap against installed capacity (Feb 2026). A 2019 CPCB report found 51% of the city's sewage reached the river untreated. **Flood risk:** the 28 Sep 1908 flood devastated the city along both banks. **Encroachment:** a 2018 revenue mapping counted about 8,000 structures on the former stream, about 400 on the riverbed itself. In 2024 the government counted 2,116 houses on the riverbed and 7,850 in the buffer zone.",
+      "current_government_approach": "The **Musi Riverfront Development Project** (MRDP) was pitched with a reported overall cost of about ₹1.5 lakh crore, and the opposition questioned that figure. Revenue teams surveyed the river in Sep 2024 and marked houses 'RB-X' (riverbed extreme), which led to protests in Chaitanyapuri and Kothapet. **Demolitions began on 1 Oct 2024** at Musanagar, Shankar Nagar and Rasoolpura (Chaderghat). About 140 houses whose owners had agreed to move were demolished first, and 1,600 riverbed houses were served notices. The government set aside about **15,000 2BHK units** for resettlement, many 10–15 km away. Around 100 residents obtained High Court stays. On **2 Jul 2026** the Cabinet approved **Phase-1** (21 km from Himayatsagar/Osmansagar to Bapughat) at **₹7,345.12 crore**, excluding land acquisition, funded by a ₹4,500 crore ADB loan plus ₹2,845.12 crore from HMDA/TGIIC. Tenders drew bidders from 48 countries. Separately, 39 STPs (₹3,849.10 crore) were sanctioned under AMRUT 2.0, and Godavari water (2.5 TMC) is planned to restore flow.",
+      "our_position": "Renovation does not need destruction — clean the river, rehabilitate in place, develop tourism, a modern Golden Telangana.",
+      "our_position_source": "Stance provided by Hari (campaign position, not a factual claim)",
+      "proposed_solutions": [
+        {
+          "label": "Proposal (Hari's campaign position) — not a government commitment",
+          "text": "Sewage first: intercept every nala outfall into the Musi and close the 729 MLD treatment gap before any riverfront construction. Publish STP-wise discharge quality monthly.",
+          "horizon": "365d",
+          "cost": "Cost: internal review needed",
+          "source": {
+            "title": "Telangana — Monthly Progress Report to NGT (February 2026)",
+            "url": "https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/47_Telangana%20-%20MPR%20Februay%202026.pdf",
+            "publisher": "National Mission for Clean Ganga / Govt of Telangana",
+            "date": "2026-02"
+          }
+        },
+        {
+          "label": "Proposal (Hari's campaign position) — not a government commitment",
+          "text": "Clean the river without demolition: desilting, removing solid waste and debris, and restoring wetlands at the edges within the existing channel.",
+          "horizon": "100d",
+          "cost": "Cost: internal review needed",
+          "source": {
+            "title": "Sea of sewage: Musi reduced to a stinking slurry",
+            "url": "https://www.thehindu.com/news/cities/Hyderabad/sea-of-sewage-musi-reduced-to-a-stinking-slurry/article30497395.ece",
+            "publisher": "The Hindu",
+            "date": "2020-01-07"
+          }
+        },
+        {
+          "label": "Proposal (Hari's campaign position) — not a government commitment",
+          "text": "Rehabilitate people where they live: in-situ redevelopment or plots within 2–3 km for riverbed families (the demand residents told Frontline), applying the RFCTLARR Act 2013. No demolition before alternative housing is ready and accepted.",
+          "horizon": "1000d",
+          "cost": "Cost: internal review needed",
+          "source": {
+            "title": "When did Musi beautification become about erasing the poor?",
+            "url": "https://frontline.thehindu.com/environment/musi-riverfront-beautification-demolition-hyderabad-telangana-160-homes-displaced-thames-evictions-congress-government/article68799027.ece",
+            "publisher": "Frontline",
+            "date": "2024-10-29"
+          }
+        },
+        {
+          "label": "Proposal (Hari's campaign position) — not a government commitment",
+          "text": "Make flood safety evidence-based: publish the surveyed FTL and buffer boundary and flood model before any marking, with an independent review of 'RB-X' markings that residents contest.",
+          "horizon": "100d",
+          "cost": "Cost: internal review needed",
+          "source": {
+            "title": "When did Musi beautification become about erasing the poor?",
+            "url": "https://frontline.thehindu.com/environment/musi-riverfront-beautification-demolition-hyderabad-telangana-160-homes-displaced-thames-evictions-congress-government/article68799027.ece",
+            "publisher": "Frontline",
+            "date": "2024-10-29"
+          }
+        },
+        {
+          "label": "Proposal (Hari's campaign position) — not a government commitment",
+          "text": "Heritage and tourism: restore the Old City bridges (Puranapul and others) and riverside heritage as a walkable circuit linked to Charminar, as a showcase of a modern Golden Telangana.",
+          "horizon": "1000d",
+          "cost": "Cost: internal review needed",
+          "source": {
+            "title": "Historic Sites Mapped Along Musi River Plan",
+            "url": "https://www.deccanchronicle.com/southern-states/telangana/historic-sites-mapped-along-musi-river-plan-1943667",
+            "publisher": "Deccan Chronicle",
+            "date": "2026-03-13"
+          }
+        },
+        {
+          "label": "Proposal (Hari's campaign position) — not a government commitment",
+          "text": "Restore flow with Godavari water (2.5 TMC through the twin reservoirs) so the river runs with clean water, not just sewage.",
+          "horizon": "1000d",
+          "cost": "Cost: internal review needed",
+          "source": {
+            "title": "Green Light for Rs 7,360-Cr Godavari Water Project To Fill Twin Reservoirs and Rejuvenate Musi",
+            "url": "https://www.deccanchronicle.com/southern-states/telangana/green-light-for-rs-7360-cr-godavari-water-project-to-fill-twin-reservoirs-and-rejuvenate-musi-1983832",
+            "publisher": "Deccan Chronicle",
+            "date": "2026-08-31"
+          }
+        }
+      ],
+      "affected_constituencies": [
+        43,
+        47,
+        58,
+        59,
+        60,
+        64,
+        65,
+        66,
+        69
+      ],
+      "sources": [
+        {
+          "title": "Telangana — Monthly Progress Report to NGT (February 2026)",
+          "url": "https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/47_Telangana%20-%20MPR%20Februay%202026.pdf",
+          "publisher": "National Mission for Clean Ganga / Govt of Telangana",
+          "date": "2026-02"
+        },
+        {
+          "title": "Sea of sewage: Musi reduced to a stinking slurry",
+          "url": "https://www.thehindu.com/news/cities/Hyderabad/sea-of-sewage-musi-reduced-to-a-stinking-slurry/article30497395.ece",
+          "publisher": "The Hindu",
+          "date": "2020-01-07"
+        },
+        {
+          "title": "Two mega projects, separated by a century but united by an urgency to transform Hyderabad",
+          "url": "https://www.thehindu.com/news/national/telangana/how-two-mega-projects-separated-by-a-century-are-joined-by-an-urgency-to-transform-hyderabad/article68690965.ece",
+          "publisher": "The Hindu",
+          "date": "2024-09-27"
+        },
+        {
+          "title": "Musi highly encroached, shows Google Maps survey",
+          "url": "https://www.thehindu.com/news/cities/Hyderabad/musi-highly-encroached-shows-google-maps-survey/article24617985.ece",
+          "publisher": "The Hindu",
+          "date": "2018-08-06"
+        },
+        {
+          "title": "Their homes marked for demolition, residents along Musi river protest against Telangana government",
+          "url": "https://thesouthfirst.com/telangana/their-homes-marked-for-demolition-residents-along-musi-river-protest-against-telangana-government/",
+          "publisher": "The South First",
+          "date": "2024-09-27"
+        },
+        {
+          "title": "Passions run high as Musi facelift survey continues",
+          "url": "https://www.newindianexpress.com/states/telangana/2024/Sep/28/passions-run-high-as-musi-facelift-survey-continues",
+          "publisher": "The New Indian Express",
+          "date": "2024-09-28"
+        },
+        {
+          "title": "T'gana govt begins demolition drive along banks of Musi river",
+          "url": "https://www.hindustantimes.com/india-news/tgana-govt-begins-demolition-drive-along-banks-of-musi-river-101727808177325.html",
+          "publisher": "Hindustan Times",
+          "date": "2024-10-02"
+        },
+        {
+          "title": "When did Musi beautification become about erasing the poor?",
+          "url": "https://frontline.thehindu.com/environment/musi-riverfront-beautification-demolition-hyderabad-telangana-160-homes-displaced-thames-evictions-congress-government/article68799027.ece",
+          "publisher": "Frontline",
+          "date": "2024-10-29"
+        },
+        {
+          "title": "How did Musi beautification cost Rs 1.5 lakh crore? MP Eatala to CM",
+          "url": "https://www.thehansindia.com/news/cities/hyderabad/how-did-musi-beautification-cost-15-lakh-crore-mp-eatala-to-cm-912574",
+          "publisher": "The Hans India",
+          "date": "2024-10-07"
+        },
+        {
+          "title": "₹3,849.10 crore sanctioned for 39 Sewage Treatment Plants",
+          "url": "https://www.thehindu.com/news/national/telangana/384910-crore-sanctioned-for-39-sewage-treatment-plants/article68482199.ece",
+          "publisher": "The Hindu",
+          "date": "2024-08-03"
+        },
+        {
+          "title": "Amberpet STP inaugurated; foundation laid for 39 STPs to treat sewage in ORR",
+          "url": "https://www.thehindu.com/news/cities/Hyderabad/amberpet-stp-inaugurated-foundation-laid-for-39-stps-to-treat-sewage-in-orr-laid/article70106040.ece",
+          "publisher": "The Hindu",
+          "date": "2025-09-28"
+        },
+        {
+          "title": "Telangana Cabinet Approves Musi Phase-1 Works at a Cost of Rs 7,345 Cr",
+          "url": "https://www.deccanchronicle.com/southern-states/telangana/telangana-cabinet-approves-musi-phase-1-works-at-a-cost-of-rs-7345-cr-1967967",
+          "publisher": "Deccan Chronicle",
+          "date": "2026-07-03"
+        },
+        {
+          "title": "Sliding rupee value comes as a blessing for Telangana's Musi project",
+          "url": "https://www.thehindu.com/news/national/telangana/sliding-rupee-value-comes-as-a-blessing-for-telanganas-musi-project/article71203497.ece",
+          "publisher": "The Hindu",
+          "date": "2026-07-10"
+        },
+        {
+          "title": "Musi Riverfront Development Corporation Officials Begin Field Review Of Old City Heritage Bridges",
+          "url": "https://www.deccanchronicle.com/southern-states/telangana/musi-riverfront-development-corporation-officials-begin-field-review-of-old-city-heritage-bridges-1969737",
+          "publisher": "Deccan Chronicle",
+          "date": "2026-07-10"
+        },
+        {
+          "title": "Historic Sites Mapped Along Musi River Plan",
+          "url": "https://www.deccanchronicle.com/southern-states/telangana/historic-sites-mapped-along-musi-river-plan-1943667",
+          "publisher": "Deccan Chronicle",
+          "date": "2026-03-13"
+        },
+        {
+          "title": "Green Light for Rs 7,360-Cr Godavari Water Project To Fill Twin Reservoirs and Rejuvenate Musi",
+          "url": "https://www.deccanchronicle.com/southern-states/telangana/green-light-for-rs-7360-cr-godavari-water-project-to-fill-twin-reservoirs-and-rejuvenate-musi-1983832",
+          "publisher": "Deccan Chronicle",
+          "date": "2026-08-31"
+        },
+        {
+          "title": "Musi project draws interest from firms in 48 countries",
+          "url": "https://hyderabadmail.com/musi-riverfront-project-global-tenders-48-countries-hyderabad/",
+          "publisher": "Hyderabad Mail",
+          "date": "2026-11-07"
+        },
+        {
+          "title": "Musi river geometry — OpenStreetMap relation 11083180 (ODbL), intersected with DataMeet AC boundaries (CC BY 2.5 IN)",
+          "url": "https://www.openstreetmap.org/relation/11083180",
+          "publisher": "OpenStreetMap contributors / DataMeet",
+          "date": "2026-12-06"
+        }
+      ],
+      "problem_details": [
+        {
+          "text": "Hyderabad generates about 2,752.52 MLD of sewage, against 61 STPs with 2,023.26 MLD capacity. The treatment gap against installed capacity is 729.26 MLD (Feb 2026).",
+          "source": {
+            "title": "Telangana — Monthly Progress Report to NGT (February 2026)",
+            "url": "https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/47_Telangana%20-%20MPR%20Februay%202026.pdf",
+            "publisher": "National Mission for Clean Ganga / Govt of Telangana",
+            "date": "2026-02"
+          }
+        },
+        {
+          "text": "A CPCB report (28 Jun 2019) found only 49% of city sewage treated, with 51% discharged untreated into the Musi through drains and nalas.",
+          "source": {
+            "title": "Sea of sewage: Musi reduced to a stinking slurry",
+            "url": "https://www.thehindu.com/news/cities/Hyderabad/sea-of-sewage-musi-reduced-to-a-stinking-slurry/article30497395.ece",
+            "publisher": "The Hindu",
+            "date": "2020-01-07"
+          }
+        },
+        {
+          "text": "The great flood of 28 Sep 1908 devastated the city along both banks and led to the City Improvement Board.",
+          "source": {
+            "title": "Two mega projects, separated by a century but united by an urgency to transform Hyderabad",
+            "url": "https://www.thehindu.com/news/national/telangana/how-two-mega-projects-separated-by-a-century-are-joined-by-an-urgency-to-transform-hyderabad/article68690965.ece",
+            "publisher": "The Hindu",
+            "date": "2024-09-27"
+          }
+        },
+        {
+          "text": "A 2018 revenue-department mapping (from Google Maps imagery) estimated about 8,000 settlements on the former stream, about 400 of them on the riverbed.",
+          "source": {
+            "title": "Musi highly encroached, shows Google Maps survey",
+            "url": "https://www.thehindu.com/news/cities/Hyderabad/musi-highly-encroached-shows-google-maps-survey/article24617985.ece",
+            "publisher": "The Hindu",
+            "date": "2018-08-06"
+          }
+        },
+        {
+          "text": "Official figures in 2024: 2,116 houses on the riverbed and 7,850 in the buffer zone.",
+          "source": {
+            "title": "T'gana govt begins demolition drive along banks of Musi river",
+            "url": "https://www.hindustantimes.com/india-news/tgana-govt-begins-demolition-drive-along-banks-of-musi-river-101727808177325.html",
+            "publisher": "Hindustan Times",
+            "date": "2024-10-02"
+          }
+        }
+      ],
+      "current_government_approach_details": [
+        {
+          "text": "Survey teams marked houses 'RB-X' in Sep 2024. Residents of Chaitanyapuri and Kothapet blocked the survey and protested.",
+          "date": "2024-09-27",
+          "source": {
+            "title": "Their homes marked for demolition, residents along Musi river protest against Telangana government",
+            "url": "https://thesouthfirst.com/telangana/their-homes-marked-for-demolition-residents-along-musi-river-protest-against-telangana-government/",
+            "publisher": "The South First",
+            "date": "2024-09-27"
+          }
+        },
+        {
+          "text": "Tensions as the Musi survey continued.",
+          "date": "2024-09-28",
+          "source": {
+            "title": "Passions run high as Musi facelift survey continues",
+            "url": "https://www.newindianexpress.com/states/telangana/2024/Sep/28/passions-run-high-as-musi-facelift-survey-continues",
+            "publisher": "The New Indian Express",
+            "date": "2024-09-28"
+          }
+        },
+        {
+          "text": "Demolitions began on 1 Oct 2024 at Musanagar, Shankar Nagar and Rasoolpura (Chaderghat). About 140 of the 1,600 noticed riverbed houses were razed first. Officials said only owners who had agreed to move to 2BHK houses were affected, and some residents said the 2BHK units were not ready. A government order on 25 Sep 2024 set aside about 15,000 2BHK units.",
+          "date": "2024-10-02",
+          "source": {
+            "title": "T'gana govt begins demolition drive along banks of Musi river",
+            "url": "https://www.hindustantimes.com/india-news/tgana-govt-begins-demolition-drive-along-banks-of-musi-river-101727808177325.html",
+            "publisher": "Hindustan Times",
+            "date": "2024-10-02"
+          }
+        },
+        {
+          "text": "More than 160 structures in Shankar Nagar (Malakpet) were demolished with about a day's oral notice, according to residents. Resettlement sites were often 10–15 km away. About 100 residents obtained High Court stays. The project was reported at ₹1.5 lakh crore with no public DPR at the time.",
+          "date": "2024-10-29",
+          "source": {
+            "title": "When did Musi beautification become about erasing the poor?",
+            "url": "https://frontline.thehindu.com/environment/musi-riverfront-beautification-demolition-hyderabad-telangana-160-homes-displaced-thames-evictions-congress-government/article68799027.ece",
+            "publisher": "Frontline",
+            "date": "2024-10-29"
+          }
+        },
+        {
+          "text": "Opposition MP Eatala Rajender questioned the ₹1.5 lakh crore cost, comparing it with Sabarmati (about ₹2,000 crore) and Namami Gange (₹22,000 crore over 12 years).",
+          "date": "2024-10-07",
+          "source": {
+            "title": "How did Musi beautification cost Rs 1.5 lakh crore? MP Eatala to CM",
+            "url": "https://www.thehansindia.com/news/cities/hyderabad/how-did-musi-beautification-cost-15-lakh-crore-mp-eatala-to-cm-912574",
+            "publisher": "The Hans India",
+            "date": "2024-10-07"
+          }
+        },
+        {
+          "text": "₹3,849.10 crore sanctioned for 39 STPs under AMRUT 2.0.",
+          "date": "2024-08-03",
+          "source": {
+            "title": "₹3,849.10 crore sanctioned for 39 Sewage Treatment Plants",
+            "url": "https://www.thehindu.com/news/national/telangana/384910-crore-sanctioned-for-39-sewage-treatment-plants/article68482199.ece",
+            "publisher": "The Hindu",
+            "date": "2024-08-03"
+          }
+        },
+        {
+          "text": "Cabinet approved Phase-1 (21 km) at ₹7,345.12 crore. The draft DPR was by a Meinhardt-led consortium. The CM directed 2BHK allotment for riverbed families, and TDR or compensation for landowners.",
+          "date": "2026-07-03",
+          "source": {
+            "title": "Telangana Cabinet Approves Musi Phase-1 Works at a Cost of Rs 7,345 Cr",
+            "url": "https://www.deccanchronicle.com/southern-states/telangana/telangana-cabinet-approves-musi-phase-1-works-at-a-cost-of-rs-7345-cr-1967967",
+            "publisher": "Deccan Chronicle",
+            "date": "2026-07-03"
+          }
+        },
+        {
+          "text": "Phase-1 funding: ₹4,500 crore ADB loan (USD 500 million) and ₹2,845.12 crore from HMDA/TGIIC. Zone-1A ₹3,232.01 crore, Zone-1B ₹4,113.11 crore.",
+          "date": "2026-07-10",
+          "source": {
+            "title": "Sliding rupee value comes as a blessing for Telangana's Musi project",
+            "url": "https://www.thehindu.com/news/national/telangana/sliding-rupee-value-comes-as-a-blessing-for-telanganas-musi-project/article71203497.ece",
+            "publisher": "The Hindu",
+            "date": "2026-07-10"
+          }
+        },
+        {
+          "text": "Musi Riverfront Development Corporation began a field review of Old City heritage bridges.",
+          "date": "2026-07-10",
+          "source": {
+            "title": "Musi Riverfront Development Corporation Officials Begin Field Review Of Old City Heritage Bridges",
+            "url": "https://www.deccanchronicle.com/southern-states/telangana/musi-riverfront-development-corporation-officials-begin-field-review-of-old-city-heritage-bridges-1969737",
+            "publisher": "Deccan Chronicle",
+            "date": "2026-07-10"
+          }
+        },
+        {
+          "text": "Godavari Ph II/III includes 2.5 TMC to refill Osmansagar and Himayatsagar and rejuvenate the Musi.",
+          "date": "2026-08-31",
+          "source": {
+            "title": "Green Light for Rs 7,360-Cr Godavari Water Project To Fill Twin Reservoirs and Rejuvenate Musi",
+            "url": "https://www.deccanchronicle.com/southern-states/telangana/green-light-for-rs-7360-cr-godavari-water-project-to-fill-twin-reservoirs-and-rejuvenate-musi-1983832",
+            "publisher": "Deccan Chronicle",
+            "date": "2026-08-31"
+          }
+        },
+        {
+          "text": "Phase-1 tenders drew interest from firms in 48 countries.",
+          "date": "2026-11-07",
+          "source": {
+            "title": "Musi project draws interest from firms in 48 countries",
+            "url": "https://hyderabadmail.com/musi-riverfront-project-global-tenders-48-countries-hyderabad/",
+            "publisher": "Hyderabad Mail",
+            "date": "2026-11-07"
+          }
+        }
+      ],
+      "costs_reported": [
+        {
+          "label": "Overall MRDP figure cited in 2024 (disputed; no public DPR at the time)",
+          "inr_crore": 150000,
+          "source": {
+            "title": "When did Musi beautification become about erasing the poor?",
+            "url": "https://frontline.thehindu.com/environment/musi-riverfront-beautification-demolition-hyderabad-telangana-160-homes-displaced-thames-evictions-congress-government/article68799027.ece",
+            "publisher": "Frontline",
+            "date": "2024-10-29"
+          }
+        },
+        {
+          "label": "Phase-1 administrative sanction, excluding land acquisition (2 Jul 2026)",
+          "inr_crore": 7345.12,
+          "source": {
+            "title": "Sliding rupee value comes as a blessing for Telangana's Musi project",
+            "url": "https://www.thehindu.com/news/national/telangana/sliding-rupee-value-comes-as-a-blessing-for-telanganas-musi-project/article71203497.ece",
+            "publisher": "The Hindu",
+            "date": "2026-07-10"
+          }
+        },
+        {
+          "label": "39 STPs under AMRUT 2.0",
+          "inr_crore": 3849.1,
+          "source": {
+            "title": "₹3,849.10 crore sanctioned for 39 Sewage Treatment Plants",
+            "url": "https://www.thehindu.com/news/national/telangana/384910-crore-sanctioned-for-39-sewage-treatment-plants/article68482199.ece",
+            "publisher": "The Hindu",
+            "date": "2024-08-03"
+          }
+        }
+      ],
+      "affected_constituencies_basis": {
+        "method": "Geometry: OpenStreetMap Musi river line (relation 11083180) intersected with the DataMeet assembly-constituency polygons used by the app. The DataMeet layer has a known shift, so seats within about 150 m are included and flagged.",
+        "source": {
+          "title": "Musi river geometry — OpenStreetMap relation 11083180 (ODbL), intersected with DataMeet AC boundaries (CC BY 2.5 IN)",
+          "url": "https://www.openstreetmap.org/relation/11083180",
+          "publisher": "OpenStreetMap contributors / DataMeet",
+          "date": "2026-12-06"
+        },
+        "seats": [
+          {
+            "ac_no": 43,
+            "name": "Medchal",
+            "river_km_in_ac": 13.45,
+            "confidence": "geometry",
+            "note": "River runs through the eastern part of the seat (Ghatkesar side) outside the GHMC core."
+          },
+          {
+            "ac_no": 47,
+            "name": "Uppal",
+            "river_km_in_ac": 12.47,
+            "confidence": "geometry"
+          },
+          {
+            "ac_no": 64,
+            "name": "Karwan",
+            "river_km_in_ac": 4.08,
+            "confidence": "geometry",
+            "note": "Langar Houz / Bapughat end of Phase-1."
+          },
+          {
+            "ac_no": 60,
+            "name": "Khairatabad",
+            "river_km_in_ac": 3.93,
+            "confidence": "geometry-check",
+            "note": "The intersection may be partly caused by the layer shift. Verify on the ground."
+          },
+          {
+            "ac_no": 69,
+            "name": "Bahadurpura",
+            "river_km_in_ac": 3.18,
+            "confidence": "geometry+news",
+            "note": "Kishanbagh / Hasham Nagar residents went to court over the riverbed survey (Frontline, 29 Oct 2024)."
+          },
+          {
+            "ac_no": 65,
+            "name": "Goshamahal",
+            "river_km_in_ac": 2.02,
+            "confidence": "geometry",
+            "note": "Puranapul and Afzalgunj stretch, next to the OGH site."
+          },
+          {
+            "ac_no": 58,
+            "name": "Malakpet",
+            "river_km_in_ac": 1.88,
+            "confidence": "geometry+news",
+            "note": "Shankar Nagar (Old Malakpet) and Chaderghat demolitions on 1 Oct 2024 (HT, Frontline)."
+          },
+          {
+            "ac_no": 59,
+            "name": "Amberpet",
+            "river_km_in_ac": 1.16,
+            "confidence": "geometry",
+            "note": "Moosarambagh / Golnaka stretch."
+          },
+          {
+            "ac_no": 66,
+            "name": "Charminar",
+            "river_km_in_ac": 0.0,
+            "confidence": "adjacent",
+            "note": "Polygon is 0.11 km from the river line (within the layer shift). The south bank near the High Court drains Charminar-area sewage into the river (The Hindu, 2020)."
+          }
+        ],
+        "near_but_excluded": [
+          {
+            "ac_no": 57,
+            "name": "Musheerabad",
+            "distance_km": 0.83
+          },
+          {
+            "ac_no": 63,
+            "name": "Nampally",
+            "distance_km": 1.06
+          },
+          {
+            "ac_no": 68,
+            "name": "Yakutpura",
+            "distance_km": 1.19
+          }
+        ]
+      },
+      "last_checked": "2026-12-06"
+    }
+  ],
+  "generated_at": "2026-12-06"
+}
