@@ -48,10 +48,10 @@ CATEGORIES = [
                       "hiring", "layoff*", "skill*", "it park*", "it corridor", "msme*", "industr*", "investment*", "startup*", "vacanc*"],
      ["ఉద్యోగ", "నిరుద్యోగ", "ఉపాధి", "నోటిఫికేషన్", "నియామక", "గ్రూప్-1", "గ్రూప్1", "పరిశ్రమ", "పెట్టుబడ"]),
     ("health", "Health", ["hospital*", "health", "doctor*", "dengue", "fever*", "aarogyasri", "nims", "malaria", "vaccin*",
-                          "medical", "patient*", "basti dawakhana", "covid*", "typhoid", "cholera"],
+                          "basti dawakhana", "food safety", "fssai", "adulterat*", "covid*", "typhoid", "cholera"],
      ["ఆసుపత్రి", "ఆస్పత్రి", "దవాఖాన", "వైద్య", "ఆరోగ్య", "డెంగ్యూ", "డెంగీ", "జ్వర", "రోగుల"]),
     ("education", "Education", ["school*", "college*", "universit*", "student*", "exam*", "teacher*", "fee reimbursement",
-                                "osmania university", "ssc", "intermediate", "inter exam*", "eamcet", "education", "hostel*"],
+                                "osmania university", "ssc", "intermediate", "inter exam*", "eamcet", "education", "hostel*", "school holiday*"],
      ["పాఠశాల", "విద్యార్థ", "కళాశాల", "యూనివర్సిటీ", "విశ్వవిద్యాలయ", "పదోతరగతి", "ఎస్ఎస్సీ", "ఇంటర్మీడియట్", "ఎంసెట్", "ఉపాధ్యాయ", "ఫీజురీయింబర్స", "విద్యాశాఖ", "విద్యారంగ", "విద్యాసంస్థ", "హాస్టల్"]),
     ("power", "Power", ["power cut*", "power supply", "power outage*", "electricity", "tgspdcl", "tsspdcl", "tgnpdcl",
                         "discom*", "transformer*", "outage*", "solar", "power tariff*", "power bill*", "substation*", "genco"],
@@ -62,7 +62,7 @@ CATEGORIES = [
     ("garbage", "Garbage & sanitation", ["garbage", "waste", "sanitation", "dump*", "jawaharnagar", "trash", "swachh",
                                          "litter*", "landfill*", "debris"],
      ["చెత్త", "పారిశుద్ధ్య", "పారిశుధ్య", "డంపింగ్", "వ్యర్థ"]),
-    ("law_order", "Law & order", ["police", "murder*", "crime*", "theft*", "robbery", "arrest*", "assault*", "stabbed",
+    ("law_order", "Law & order", ["police", "murder*", "crime*", "theft*", "thie*", "stolen", "steal*", "robbery", "arrest*", "assault*", "stabbed",
                                   "stabbing", "chain snatch*", "ganja", "drug*", "cyber fraud*", "cybercrime", "fraud*",
                                   "killed", "rape*", "kidnap*", "molest*", "scam*", "acb", "bribe*", "corrupt*"],
      ["పోలీస", "హత్య", "దొంగ", "అరెస్ట", "చోరీ", "నేరం", "నేరాల", "నేరస్థ", "గంజాయి", "సైబర్", "మోసం", "కిడ్నాప్", "అవినీతి", "లంచం"]),
@@ -76,6 +76,66 @@ CATEGORIES = [
       "గ్యారంటీ", "లబ్ధిదారు", "ఇందిరమ్మ"]),
     ("musi", "Musi river", ["musi", "moosi", "musi riverfront", "riverfront"], ["మూసీ", "మూసి"]),
 ]
+# ---------------------------------------------------------------- tagging refinements (v2, Dec 2026)
+# Tagging uses the HEADLINE ONLY (publisher summaries are never stored, so a re-tag of stored weeks gives the
+# same result as a fresh run).
+# 1. Noise filter: sports, cinema/entertainment, celebrity, astrology and lifestyle/promotional headlines are
+#    flagged `noise` and excluded from every count, seat and headline list (e.g. "IPL match at Uppal stadium").
+#    Exception: headlines that also report a stampede/crowd-safety incident are kept.
+# 2. Weak terms: generic words (police, student, rain, lake, HYDRAA, railway, IT employees ...) only tag a
+#    category when no strong term of ANY category matched. "Traffic police launch e-challans" -> Roads only.
+# 3. Phrase rules: ambiguous single words replaced by phrases (exam -> exam/exams/examination, dump* ->
+#    dumping yard, waste -> solid waste ...); Telugu substrings that hit unrelated words are masked first
+#    (జనవరి/ఫిబ్రవరి contain వరి 'paddy', కొనసాగు contains సాగు, కరెంట్ అఫైర్స్, గుంతకల్, పరుగుల వరద 'flood of runs').
+NOISE_EN = ["cricket*", "ipl", "t20*", "twenty20", "fixtures, schedule", "odi", "test match*", "wicket*", "innings", "bcci", "hca", "ranji", "kabaddi",
+            "badminton", "tennis", "hockey", "football*", "volleyball", "olympi*", "archery", "chess", "pickleball",
+            "tournament*", "championship*", "air rifle", "sports meet", "inter-college meet",
+            "movie*", "film", "films", "cinema*", "box office", "box-office", "trailer*", "teaser*", "tollywood", "bollywood",
+            "ott", "web series", "bigg boss", "biography", "birthday", "horoscope*", "zodiac", "astrolog*", "rashifal*",
+            "panchang*", "movie review", "film director", "music director", "concert*", "dating app", "foodies"]
+# soft noise: lifestyle words that only mark noise when no strong issue term matched
+NOISE_SOFT_EN = ["khelo india", "stadium*", "sports", "athlet*", "medal*", "match", "matches", "century", "ton", "actor*", "actress*",
+                 "celebrit*", "song*", "album*", "recipe*", "cafe*", "cafes", "restaurant*", "cuisine", "fashion", "saree*",
+                 "silks", "jewel*", "showroom*", "christmas", "carnival", "carols", "photos, videos", "director", "bungalow"]
+NOISE_TE = ["క్రికెట్", "ఐపీఎల్", "టీ20", "వన్డే", "వికెట్", "కబడ్డీ", "బ్యాడ్మింటన్", "టోర్నమెంట్", "టోర్నీ",
+            "సినిమా", "సినీ", "మూవీ", "హీరోయిన్", "ట్రైలర్", "టీజర్", "బాక్సాఫీస్", "టాలీవుడ్", "బాలీవుడ్", "ఓటీటీ", "బిగ్బాస్",
+            "రాశిఫలాలు", "రాశిఫలం", "జాతకం", "పంచాంగం", "కలెక్షన్స్"]
+NOISE_SOFT_TE = ["మ్యాచ్", "సెంచరీ", "దర్శకుడు", "నటుడు", "నటిగా", "నటి!", "రెసిపీ"]
+NOISE_KEEP_EN = ["eve-teas*", "dies", "died", "death*", "killed", "injured", "catches fire", "stampede", "crowd crush", "crowd management", "traffic advisory", "traffic restrictions", "traffic diversion*"]
+NOISE_KEEP_TE = ["తొక్కిసలాట"]
+# generic words that only count when no strong term of any category matched
+WEAK = {
+    "law_order": (["police", "arrest*", "acb"], ["పోలీస", "అరెస్ట"]),
+    "education": (["student*", "school*", "college*", "hostel*"], ["విద్యార్థ", "పాఠశాల", "కళాశాల", "హాస్టల్"]),
+    "drainage": (["rain*", "lake*", "monsoon"], ["వర్ష", "చెరువు"]),
+    "housing": (["hydraa", "hydra", "houses", "layout*", "real estate"], ["హైడ్రా", "ఇళ్లు"]),
+    "roads": (["railway", "rail", "bus", "buses"], ["రైల్వే", "బస్సు"]),
+    "jobs": (["it corridor", "it park*", "investment*", "industr*"], ["ఉద్యోగులకు", "ఉద్యోగుల", "పెట్టుబడ", "పరిశ్రమ"]),
+    "health": (["medical", "patient*"], ["రోగుల"]),
+    "welfare": (["beneficiar*"], ["లబ్ధిదారు"]),
+    "water": (["pipeline", "water"], []),
+}
+# replacements for ambiguous strong terms (removed from the strong lists below, phrases added instead)
+DROP_STRONG = {"roads": {"rob", "rub", "signal*", "accident*"}, "education": {"exam*", "ssc"},
+               "garbage": {"dump*", "waste"}, "water": {"pipeline", "water"}, "farmers": {"crop*"},
+               "law_order": {"killed"}, "jobs": {"skill*"}}
+ADD_STRONG = {"roads": (["traffic signal*", "road accident*", "rail over bridge", "road under bridge", "accident spot",
+                         "hit-and-run", "pedestrian*", "footpath*", "heavy vehicle*", "bus service*", "bus route*", "bus stop*"], ["రోడ్డుప్రమాద", "ఢీకొ"]),
+              "education": (["exam", "exams", "examination*", "tenth class", "ssc exam*", "ssc result*", "skill university",
+                             "anganwadi*"], []),
+              "garbage": (["dumping yard*", "dump yard*", "dumpyard*", "solid waste", "waste management", "e-waste",
+                           "waste-to-energy", "construction waste", "illegal dumping", "dumping"], []),
+              "water": (["water pipeline", "pipeline burst*", "pipeline leak*", "water pollution", "drinking-water",
+                         "water woes", "water tanker*", "manjeera", "water connection*", "irrigation water", "water scarcity", "water problem*", "water release"], []),
+              "farmers": (["crop", "crops", "crop loss*", "crop loan*"], []),
+              "jobs": (["skill development", "skilling", "job mela", "job fair*"], [])}
+STRONG_TE_DROP = {"farmers": {"సాగు", "వరి"}, "roads": {"ప్రమాద", "గుంత"}, "power": {"కరెంట్"}}
+STRONG_TE_ADD = {"farmers": ["వరిధాన్య", "వరికోత", "వరిపంట", "వరిసాగు", "సాగుభూమ", "సాగుదారు"], "roads": ["రోడ్లపైగుంత", "గుంతలరోడ్"],
+                 "power": ["కరెంట్కోత", "కరెంటుకోత", "కరెంట్సరఫరా", "కరెంట్బిల్"]}
+TE_MASK = ["ఐటీఉద్యోగుల", "జనవరి", "ఫిబ్రవరి", "కొనసాగ", "సాగుతో", "సాగుతున్న", "సాగింది", "సాగనుంది", "కరెంట్అఫైర్స్", "గుంతకల్", "పరుగులవరద",
+           "వరదపారించ", "పరుగులవరద", "వరిస్త", "వరించ", "అవరి", "ఎవరి"]
+
+TAGGING_VERSION = "tagging v2 (headline-only, noise filter, weak terms, phrase rules)"
 CAT_LABEL = {c[0]: c[1] for c in CATEGORIES}
 CAT_IDS = [c[0] for c in CATEGORIES] + ["other"]
 CAT_LABEL["other"] = "Other"
@@ -164,15 +224,60 @@ def en_regex(words):
     return re.compile("|".join(parts), re.I)
 
 
-CAT_RULES = [(cid, en_regex(en), [te_norm(t) for t in te]) for cid, _, en, te in CATEGORIES]
+def _strong(cid, en, te):
+    weak_en, weak_te = WEAK.get(cid, ([], []))
+    en2 = [w for w in en if w not in DROP_STRONG.get(cid, set()) and w not in weak_en] + ADD_STRONG.get(cid, ([], []))[0]
+    te2 = [t for t in te if t not in STRONG_TE_DROP.get(cid, set()) and t not in weak_te] + ADD_STRONG.get(cid, ([], []))[1] \
+        + STRONG_TE_ADD.get(cid, [])
+    return en2, te2
+
+
+CAT_RULES = []
+WEAK_RULES = []
+for _cid, _, _en, _te in CATEGORIES:
+    _e, _t = _strong(_cid, _en, _te)
+    CAT_RULES.append((_cid, en_regex(_e), [te_norm(t) for t in _t]))
+    if _cid in WEAK:
+        WEAK_RULES.append((_cid, en_regex(WEAK[_cid][0]), [te_norm(t) for t in WEAK[_cid][1]]))
+NOISE_RX = en_regex(NOISE_EN)
+NOISE_TE_N = [te_norm(t) for t in NOISE_TE]
+NOISE_SOFT_RX = en_regex(NOISE_SOFT_EN)
+NOISE_SOFT_TE_N = [te_norm(t) for t in NOISE_SOFT_TE]
+NOISE_KEEP_RX = en_regex(NOISE_KEEP_EN)
+TE_MASK_N = [te_norm(t) for t in TE_MASK]
+
+
+def _te_masked(text):
+    tn = te_norm(text)
+    for m in TE_MASK_N:
+        tn = tn.replace(m, "|")
+    return tn
+
+
+def is_noise(title):
+    """sports / entertainment / astrology / lifestyle headline (not a civic issue)"""
+    tn = te_norm(title)
+    hit = NOISE_RX.search(title) or any(t in tn for t in NOISE_TE_N)
+    if not hit:
+        soft = NOISE_SOFT_RX.search(title) or any(t in tn for t in NOISE_SOFT_TE_N)
+        if not soft:
+            return False
+        tm = _te_masked(title)
+        if any(rx.search(title) or any(t in tm for t in te) for _, rx, te in CAT_RULES + WEAK_RULES):
+            return False  # a real issue term is present (e.g. theft at a jewellery shop, food-safety raid at a cafe)
+    return not (NOISE_KEEP_RX.search(title) or any(te_norm(t) in tn for t in NOISE_KEEP_TE))
 SEAT_RULES = {ac: (en_regex(en), [te_norm(t) for t in te]) for ac, (en, te) in SEATS.items()}
 STRIP_EN = re.compile("|".join(SEAT_STRIP_EN), re.I)
 
 
 def categorize(text):
-    tn = te_norm(text)
+    """issue tags for a headline (strong terms first; weak terms only when nothing strong matched)"""
+    tn = _te_masked(text)
     cats = [cid for cid, rx, te in CAT_RULES if rx.search(text) or any(t in tn for t in te)]
-    return cats or ["other"]
+    if not cats:
+        cats = [cid for cid, rx, te in WEAK_RULES if rx.search(text) or any(t in tn for t in te)]
+    order = {c: i for i, c in enumerate(CAT_IDS)}
+    return sorted(set(cats), key=order.get) or ["other"]
 
 
 def seats_in(text):
@@ -300,14 +405,15 @@ def collect_week(key, now, sleep, include_feeds, feed_cache):
         k = norm_key(title)
         if not k:
             return
-        text = f"{title} {raw.get('desc', '')}"
-        cats = categorize(text)
-        seats = seats_in(text)
+        text = title  # headline only (v2 tagging), see the tagging-refinement notes at the top
+        noise = is_noise(title)
+        cats = ["other"] if noise else categorize(text)
+        seats = [] if noise else seats_in(text)
         it = items.get(k)
         if it is None:
             it = items[k] = {"id": hashlib.sha1(k.encode()).hexdigest()[:12], "title": title, "url": raw["url"],
                              "source": src, "date": raw["date"].isoformat(timespec="minutes"), "lang": lang,
-                             "via": [], "seats": [], "seat_match": {}, "cats": []}
+                             "via": [], "seats": [], "seat_match": {}, "cats": [], "noise": noise}
         if via not in it["via"]:
             it["via"].append(via)
         if via != "google_news" and "news.google.com" in it["url"]:
@@ -319,7 +425,7 @@ def collect_week(key, now, sleep, include_feeds, feed_cache):
             it["cats"].remove("other")
         for ac in seats:
             it["seat_match"][str(ac)] = "headline"
-        if query_seat is not None and str(query_seat) not in it["seat_match"]:
+        if query_seat is not None and not noise and str(query_seat) not in it["seat_match"]:
             it["seat_match"][str(query_seat)] = "search"  # Google matched the seat name in the article
         it["seats"] = sorted(int(a) for a in it["seat_match"])
 
@@ -364,6 +470,8 @@ def summarize(key, items, stats, feeds_used, window, now, backfill):
     state = blank()
     seats = {str(ac): blank() for ac in SEATS}
     for it in items:
+        if it.get("noise"):
+            continue
         gn = "google_news" in it["via"]
         targets = [state] + [seats[str(a)] for a in it["seats"]]
         for t in targets:
@@ -380,7 +488,8 @@ def summarize(key, items, stats, feeds_used, window, now, backfill):
         "complete": now.date() > end, "backfilled": backfill,
         "generated_at": now.isoformat(timespec="minutes"),
         "method": "Google News RSS search (en-IN, te-IN) + publisher RSS; keyword tagging (English + Telugu). Headlines only.",
-        "fetch_stats": stats, "feeds": feeds_used,
+        "fetch_stats": stats, "feeds": feeds_used, "tagging": TAGGING_VERSION,
+        "n_noise": sum(1 for it in items if it.get("noise")),
         "state": state, "seats": seats, "items": items,
     }
 
@@ -414,7 +523,7 @@ def build_latest(now):
                          "change": (c["cats_gn"][cid] - p["cats_gn"][cid]) if p else None,
                          "change_pct": pct_change(c["cats_gn"][cid], p["cats_gn"][cid]) if p else None})
         cats.sort(key=lambda x: (-x["n"], x["id"]))
-        sel = [it for it in cur["items"] if (seat is None or seat in it["seats"])]
+        sel = [it for it in cur["items"] if not it.get("noise") and (seat is None or seat in it["seats"])]
         heads = [{k: it[k] for k in ("title", "url", "source", "date", "lang", "cats", "seats")} | (
             {"match": it["seat_match"].get(str(seat))} if seat else {}) for it in sel[: (40 if seat else 80)]]
         return {"n": c["n"], "n_gn": c["n_gn"], "prev_n_gn": p["n_gn"] if p else None,
@@ -424,7 +533,7 @@ def build_latest(now):
                 "trend": [{"week": s["week"], "n": get_scope(s)["n"], "n_gn": get_scope(s)["n_gn"],
                            **{cid: get_scope(s)["cats_gn"][cid] for cid in CAT_IDS}} for s in snaps],
                 "headlines": heads}
-    musi = [it for it in cur["items"] if "musi" in it["cats"]]
+    musi = [it for it in cur["items"] if "musi" in it["cats"] and not it.get("noise")]
     latest = {
         "generated_at": now.isoformat(timespec="minutes"), "timezone": "Asia/Kolkata (IST)",
         "current_week": {k: cur[k] for k in ("week", "start", "end", "window", "complete", "backfilled")},
@@ -433,7 +542,9 @@ def build_latest(now):
         "method": {
             "sources": ["Google News RSS search (English, hl=en-IN; Telugu, hl=te-IN)"] + [f["name"] + " RSS" for f in cur["feeds"]],
             "feeds": cur["feeds"],
-            "tagging": "Keyword rules in English and Telugu on the headline (and RSS summary, not stored). An item can carry several issue tags. "
+            "tagging": f"{TAGGING_VERSION}: keyword rules in English and Telugu on the headline only. Sports, cinema/entertainment, astrology and lifestyle "
+                       "headlines are filtered out as noise. Generic words (police, student, rain, lake, HYDRAA, railway ...) only tag a category when no "
+                       "specific term matched; ambiguous words use phrase rules. An item can carry several issue tags. "
                        "Seat tags: seat or locality name in the headline ('headline'), or returned by a Google News search for that seat ('search').",
             "counting": "n = all de-duplicated headlines in the week; n_gn = those found via Google News search. Trends and week-over-week change use n_gn "
                         "because publisher RSS feeds only cover the last few days and are not available for back-filled weeks.",
@@ -450,13 +561,45 @@ def build_latest(now):
     return latest
 
 
+def retag_all():
+    """Re-apply the current tagging rules to every stored weekly snapshot (headline only). Seat matches that came
+    from a Google News seat search are kept unless the headline is noise; headline seat matches are recomputed."""
+    now = dt.datetime.now(IST)
+    for p in sorted(glob.glob(os.path.join(OUT, "*-W*.json"))):
+        with open(p, encoding="utf-8") as f:
+            snap = json.load(f)
+        items = snap["items"]
+        for it in items:
+            noise = is_noise(it["title"])
+            it["noise"] = noise
+            it["cats"] = ["other"] if noise else categorize(it["title"])
+            sm = {} if noise else {k: v for k, v in it.get("seat_match", {}).items() if v == "search"}
+            if not noise:
+                for ac in seats_in(it["title"]):
+                    sm[str(ac)] = "headline"
+            it["seat_match"] = sm
+            it["seats"] = sorted(int(a) for a in sm)
+        start, end = week_bounds(snap["week"])
+        t0, t1 = (dt.datetime.fromisoformat(x) for x in snap["window"])
+        gen = dt.datetime.fromisoformat(snap["generated_at"])
+        new = summarize(snap["week"], items, snap["fetch_stats"], snap.get("feeds", []), (t0, t1), gen, snap["backfilled"])
+        new["retagged_at"] = now.isoformat(timespec="minutes")
+        dump(new, p)
+        print(f"retagged {snap['week']}: {len(items)} items, noise {new['n_noise']}")
+    latest = build_latest(now)
+    print(f"latest.json: {latest['current_week']['week']} · weeks {len(latest['weeks'])}")
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--backfill", type=int, default=0, help="also (re)build N weeks before the previous week")
     ap.add_argument("--sleep", type=float, default=0.8)
     ap.add_argument("--no-previous", action="store_true", help="only rebuild the current week")
     ap.add_argument("--weeks", default="", help="comma-separated ISO weeks to (re)build instead, e.g. 2026-W46,2026-W47")
+    ap.add_argument("--retag", action="store_true", help="only re-apply tagging rules to stored weeks (no fetching)")
     a = ap.parse_args()
+    if a.retag:
+        return retag_all()
     now = dt.datetime.now(IST)
     cur = iso_week(now)
     keys = [cur]
