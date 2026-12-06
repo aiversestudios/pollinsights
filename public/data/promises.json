@@ -2494,6 +2494,913 @@
      "source": null
     }
    }
+  },
+  {
+   "id": "loc-musheerabad-sndp",
+   "type": "pending_project",
+   "title": "Musheerabad: unfinished SNDP storm-water drain, Nagamayya Kunta to Padmarao Nagar",
+   "category": "urban",
+   "scope": "constituency",
+   "districts": [
+    "Hyderabad"
+   ],
+   "ac_nos": [
+    57
+   ],
+   "ac_basis": "Musheerabad circle and Padmarao Nagar are named in the source.",
+   "owner": "GHMC (Strategic Nala Development Programme)",
+   "delivery": {
+    "status": "unverified",
+    "evidence_summary": "In Jul 2025 the GHMC commissioner inspected the drain and told engineers to send fund proposals, finish the remaining works and cover the open drain with slabs and boundary walls. Completion has not been verified.",
+    "evidence_sources": [
+     {
+      "title": "GHMC commissioner inspects SNDP drain in Musheerabad",
+      "url": "https://www.siasat.com/ghmc-commissioner-inspects-sndp-drain-in-musheerabad-3243967/",
+      "publisher": "Siasat",
+      "date": "2025-07-09"
+     },
+     {
+      "title": "SNDP: 13 components from Phase-I remain non-starters within and outside Hyderabad",
+      "url": "https://www.thehindu.com/news/cities/Hyderabad/sndp-13-components-from-phase-i-remain-non-starters-within-and-outside-hyderabad/article69475289.ece",
+      "publisher": "The Hindu",
+      "date": "2025-04-22"
+     }
+    ],
+    "last_checked": "2026-12-06"
+   },
+   "sources": [
+    {
+     "title": "GHMC commissioner inspects SNDP drain in Musheerabad",
+     "url": "https://www.siasat.com/ghmc-commissioner-inspects-sndp-drain-in-musheerabad-3243967/",
+     "publisher": "Siasat",
+     "date": "2025-07-09"
+    },
+    {
+     "title": "SNDP: 13 components from Phase-I remain non-starters within and outside Hyderabad",
+     "url": "https://www.thehindu.com/news/cities/Hyderabad/sndp-13-components-from-phase-i-remain-non-starters-within-and-outside-hyderabad/article69475289.ece",
+     "publisher": "The Hindu",
+     "date": "2025-04-22"
+    }
+   ],
+   "roadmap": {
+    "label": "Proposal (Aspirant's campaign roadmap) — not a government commitment",
+    "horizon_days": 180,
+    "rationale": "Finish and cover the open stretch before the next monsoon, with warning boards until then.",
+    "cost": {
+     "inr_crore": null,
+     "text": "Cost: internal review needed",
+     "basis": null,
+     "source": null
+    }
+   }
+  },
+  {
+   "id": "loc-musheerabad-basti-drains",
+   "type": "pending_project",
+   "title": "Musheerabad bastis: drainage pipelines before CC roads (Pathan Basti, Mohan Nagar, Jambhavi Nagar)",
+   "category": "urban",
+   "scope": "constituency",
+   "districts": [
+    "Hyderabad"
+   ],
+   "ac_nos": [
+    57
+   ],
+   "ac_basis": "Musheerabad division is named in both sources.",
+   "owner": "HMWSSB / GHMC",
+   "delivery": {
+    "status": "in_progress",
+    "evidence_summary": "A ₹22.75 lakh drainage-pipeline work in Pathan Basti was started on 19 Jan 2026. In Apr 2026 local leaders asked GHMC and the Water Board to lay drainage lines in Mohan Nagar and Jambhavi Nagar bastis before new CC roads are laid.",
+    "evidence_sources": [
+     {
+      "title": "రూ.22.75 లక్షల డ్రైనేజ్ పనులకు ముషీరాబాద్‌లో శంకుస్థాపన",
+      "url": "https://www.dishadaily.com/telangana/hyderabad/groundbreaking-ceremony-held-in-musheerabad-for-drainage-works-worth-rs-2275-lakhs-515579",
+      "publisher": "Disha Daily",
+      "date": "2026-01-19"
+     },
+     {
+      "title": "డ్రైనేజీ పైప్‌లైన్లు వేసిన త‌ర్వాతే రోడ్డు వేయాలి (Musheerabad division)",
+      "url": "https://addamnews.com/road-should-be-laid-only-after-laying-drainage-pipelines-brs-party-musheerabad-division-president-konda-sridhar-reddy/",
+      "publisher": "Addam News",
+      "date": "2026-04-25"
+     }
+    ],
+    "last_checked": "2026-12-06",
+    "note": "The Apr 2026 report quotes an opposition (BRS) division leader."
+   },
+   "sources": [
+    {
+     "title": "రూ.22.75 లక్షల డ్రైనేజ్ పనులకు ముషీరాబాద్‌లో శంకుస్థాపన",
+     "url": "https://www.dishadaily.com/telangana/hyderabad/groundbreaking-ceremony-held-in-musheerabad-for-drainage-works-worth-rs-2275-lakhs-515579",
+     "publisher": "Disha Daily",
+     "date": "2026-01-19"
+    },
+    {
+     "title": "డ్రైనేజీ పైప్‌లైన్లు వేసిన త‌ర్వాతే రోడ్డు వేయాలి (Musheerabad division)",
+     "url": "https://addamnews.com/road-should-be-laid-only-after-laying-drainage-pipelines-brs-party-musheerabad-division-president-konda-sridhar-reddy/",
+     "publisher": "Addam News",
+     "date": "2026-04-25"
+    }
+   ],
+   "roadmap": {
+    "label": "Proposal (Aspirant's campaign roadmap) — not a government commitment",
+    "horizon_days": 100,
+    "rationale": "Sequence works street by street: sewer line first, then the road, so new roads are not dug up again.",
+    "cost": {
+     "inr_crore": null,
+     "text": "Cost: internal review needed",
+     "basis": null,
+     "source": null
+    }
+   }
+  },
+  {
+   "id": "loc-malakpet-rub-drain",
+   "type": "pending_project",
+   "title": "Malakpet RUB and Nalgonda X Roads: waterlogging and sewage overflow",
+   "category": "urban",
+   "scope": "constituency",
+   "districts": [
+    "Hyderabad"
+   ],
+   "ac_nos": [
+    58
+   ],
+   "ac_basis": "Malakpet RUB / Old Malakpet named in sources.",
+   "owner": "GHMC / HMWSSB",
+   "delivery": {
+    "status": "in_progress",
+    "evidence_summary": "In Jun 2025 the Water Board MD ordered a new sewer line from Nalgonda Chowrasta to Malakpet RUB after days of sewage overflow. In Aug 2025 the GHMC commissioner asked for alternative drainage routes at the RUB. A Jul 2026 GHMC tender covers a 450 mm pipeline at the RUB and the Malakpet T-junction (₹8 lakh).",
+    "evidence_sources": [
+     {
+      "title": "HMWS&SB MD directs urgent repairs on Malakpet drains",
+      "url": "https://www.thehindu.com/news/national/telangana/hmwssb-md-directs-urgent-repairs-on-malakpet-drains-hotel-owner-fined-for-illegally-dumping-waste-into-sewerage-line/article69653513.ece",
+      "publisher": "The Hindu",
+      "date": "2025-06-03"
+     },
+     {
+      "title": "Naglonda X Road-Owaisi Jn flyover: GHMC commissioner asks to expedite work (also Malakpet RUB waterlogging)",
+      "url": "https://www.siasat.com/naglonda-x-road-owaisi-jn-flyover-ghmc-comissioner-asks-to-expedite-work-3258073/",
+      "publisher": "Siasat",
+      "date": "2025-08-12"
+     },
+     {
+      "title": "GHMC tender: RCC 450 mm pipeline at Malakpet RUB and Malakpet T-junction, MCH Colony, Ward-92 (₹8 lakh)",
+      "url": "https://classictenders.net/india-tenders/agency/Greater-Hyderabad-Municipal-Corporation-Tenders/3036/All-Tenders",
+      "publisher": "ClassicTenders (GHMC e-procurement listing)",
+      "date": "2026-07-03"
+     }
+    ],
+    "last_checked": "2026-12-06"
+   },
+   "sources": [
+    {
+     "title": "HMWS&SB MD directs urgent repairs on Malakpet drains",
+     "url": "https://www.thehindu.com/news/national/telangana/hmwssb-md-directs-urgent-repairs-on-malakpet-drains-hotel-owner-fined-for-illegally-dumping-waste-into-sewerage-line/article69653513.ece",
+     "publisher": "The Hindu",
+     "date": "2025-06-03"
+    },
+    {
+     "title": "Naglonda X Road-Owaisi Jn flyover: GHMC commissioner asks to expedite work (also Malakpet RUB waterlogging)",
+     "url": "https://www.siasat.com/naglonda-x-road-owaisi-jn-flyover-ghmc-comissioner-asks-to-expedite-work-3258073/",
+     "publisher": "Siasat",
+     "date": "2025-08-12"
+    },
+    {
+     "title": "GHMC tender: RCC 450 mm pipeline at Malakpet RUB and Malakpet T-junction, MCH Colony, Ward-92 (₹8 lakh)",
+     "url": "https://classictenders.net/india-tenders/agency/Greater-Hyderabad-Municipal-Corporation-Tenders/3036/All-Tenders",
+     "publisher": "ClassicTenders (GHMC e-procurement listing)",
+     "date": "2026-07-03"
+    }
+   ],
+   "roadmap": {
+    "label": "Proposal (Aspirant's campaign roadmap) — not a government commitment",
+    "horizon_days": 180,
+    "rationale": "Separate the sewer and storm-water lines at the RUB and publish a monsoon test result.",
+    "cost": {
+     "inr_crore": null,
+     "text": "Cost: internal review needed",
+     "basis": null,
+     "source": null
+    }
+   }
+  },
+  {
+   "id": "loc-saidabad-flyover",
+   "type": "pending_project",
+   "title": "Nalgonda X Roads–Saidabad–IS Sadan–Owaisi Junction flyover (3.23 km)",
+   "category": "roads/connectivity",
+   "scope": "constituency",
+   "districts": [
+    "Hyderabad"
+   ],
+   "ac_nos": [
+    58,
+    68
+   ],
+   "ac_basis": "Nalgonda X Roads, Akberbagh and Saidabad are in Malakpet; the corridor continues towards Santoshnagar (Yakutpura area). AC split not verified.",
+   "owner": "GHMC (SRDP)",
+   "delivery": {
+    "status": "delivered",
+    "evidence_summary": "The ₹620 crore corridor was inaugurated on 3 Sep 2026 after land-acquisition and legal delays; officials said it would cut Akberbagh–IS Sadan travel from about 45 to 8 minutes.",
+    "evidence_sources": [
+     {
+      "title": "Long-standing traffic woes to end as CM Revanth Reddy to open Malakpet flyover today",
+      "url": "https://www.thehansindia.com/news/cities/hyderabad/long-standing-traffic-woes-to-end-as-cm-revanth-reddy-to-open-malakpet-flyover-today-1117125",
+      "publisher": "The Hans India",
+      "date": "2026-09-03"
+     },
+     {
+      "title": "Motorists to Get Relief as Saidabad-Santoshnagar Flyover to Open in Aug",
+      "url": "https://www.deccanchronicle.com/southern-states/telangana/motorists-to-get-relief-as-saidabad-santoshnagar-flyover-to-open-in-aug-1969304",
+      "publisher": "Deccan Chronicle",
+      "date": "2026-07-08"
+     }
+    ],
+    "last_checked": "2026-12-06"
+   },
+   "sources": [
+    {
+     "title": "Long-standing traffic woes to end as CM Revanth Reddy to open Malakpet flyover today",
+     "url": "https://www.thehansindia.com/news/cities/hyderabad/long-standing-traffic-woes-to-end-as-cm-revanth-reddy-to-open-malakpet-flyover-today-1117125",
+     "publisher": "The Hans India",
+     "date": "2026-09-03"
+    },
+    {
+     "title": "Motorists to Get Relief as Saidabad-Santoshnagar Flyover to Open in Aug",
+     "url": "https://www.deccanchronicle.com/southern-states/telangana/motorists-to-get-relief-as-saidabad-santoshnagar-flyover-to-open-in-aug-1969304",
+     "publisher": "Deccan Chronicle",
+     "date": "2026-07-08"
+    }
+   ]
+  },
+  {
+   "id": "loc-moosarambagh-bridge",
+   "type": "pending_project",
+   "title": "Moosarambagh–Amberpet high-level bridge across the Musi (400 m)",
+   "category": "roads/connectivity",
+   "scope": "constituency",
+   "districts": [
+    "Hyderabad"
+   ],
+   "ac_nos": [
+    58,
+    59
+   ],
+   "ac_basis": "Links Moosarambagh (Malakpet) and Amberpet.",
+   "owner": "GHMC / Govt of Telangana",
+   "delivery": {
+    "status": "delivered",
+    "evidence_summary": "Inaugurated by the Chief Minister on 31 Aug 2026, replacing the low-level causeway that went under water in floods.",
+    "evidence_sources": [
+     {
+      "title": "Telangana CM launches Amberpet-Moosarambagh high-level bridge",
+      "url": "https://www.thehindu.com/news/national/telangana/telangana-cm-launches-amberpet-moosarambagh-high-level-bridge/article71410801.ece",
+      "publisher": "The Hindu",
+      "date": "2026-08-31"
+     },
+     {
+      "title": "GHMC sets timelines for major Hyderabad infrastructure projects (Zoo Park ramps, Moosarambagh bridge)",
+      "url": "https://hyderabadmail.com/ghmc-chief-engineer-inspects-moosarambagh-nalgonda-flyover-february-2026/",
+      "publisher": "Hyderabad Mail",
+      "date": "2026-02-23"
+     }
+    ],
+    "last_checked": "2026-12-06"
+   },
+   "sources": [
+    {
+     "title": "Telangana CM launches Amberpet-Moosarambagh high-level bridge",
+     "url": "https://www.thehindu.com/news/national/telangana/telangana-cm-launches-amberpet-moosarambagh-high-level-bridge/article71410801.ece",
+     "publisher": "The Hindu",
+     "date": "2026-08-31"
+    },
+    {
+     "title": "GHMC sets timelines for major Hyderabad infrastructure projects (Zoo Park ramps, Moosarambagh bridge)",
+     "url": "https://hyderabadmail.com/ghmc-chief-engineer-inspects-moosarambagh-nalgonda-flyover-february-2026/",
+     "publisher": "Hyderabad Mail",
+     "date": "2026-02-23"
+    }
+   ]
+  },
+  {
+   "id": "loc-khairatabad-hciti",
+   "type": "pending_project",
+   "title": "H-CITI Package-I: NFCL and Banjara Hills Road No. 3 flyovers and underpass",
+   "category": "roads/connectivity",
+   "scope": "constituency",
+   "districts": [
+    "Hyderabad"
+   ],
+   "ac_nos": [
+    60
+   ],
+   "ac_basis": "NFCL junction / Banjara Hills Road No. 3 are in Khairatabad AC.",
+   "owner": "GHMC (H-CITI)",
+   "delivery": {
+    "status": "not_started",
+    "evidence_summary": "Redesigned in Jul 2026: two one-way flyovers (₹147 crore and ₹221 crore) and an underpass towards Srinagar Colony; package cost raised from ₹210 crore to ₹368 crore. GHMC was authorised to invite EPC tenders; construction start not reported.",
+    "evidence_sources": [
+     {
+      "title": "H-CITI project redesigned, Package-1 revised to ₹368-crore, Wipro junction project dropped",
+      "url": "https://www.thehindu.com/news/national/telangana/h-citi-project-redesigned-package-1-revised-to-368-crore-wipro-junction-project-dropped/article71282315.ece",
+      "publisher": "The Hindu",
+      "date": "2026-07-29"
+     }
+    ],
+    "last_checked": "2026-12-06"
+   },
+   "sources": [
+    {
+     "title": "H-CITI project redesigned, Package-1 revised to ₹368-crore, Wipro junction project dropped",
+     "url": "https://www.thehindu.com/news/national/telangana/h-citi-project-redesigned-package-1-revised-to-368-crore-wipro-junction-project-dropped/article71282315.ece",
+     "publisher": "The Hindu",
+     "date": "2026-07-29"
+    }
+   ],
+   "roadmap": {
+    "label": "Proposal (Aspirant's campaign roadmap) — not a government commitment",
+    "horizon_days": 365,
+    "rationale": "Award the EPC tender and publish a junction-by-junction traffic plan before work starts.",
+    "cost": {
+     "inr_crore": 368,
+     "text": "₹368 crore",
+     "basis": "Revised Package-I sanction",
+     "source": {
+      "title": "H-CITI project redesigned, Package-1 revised to ₹368-crore, Wipro junction project dropped",
+      "url": "https://www.thehindu.com/news/national/telangana/h-citi-project-redesigned-package-1-revised-to-368-crore-wipro-junction-project-dropped/article71282315.ece",
+      "publisher": "The Hindu",
+      "date": "2026-07-29"
+     }
+    }
+   }
+  },
+  {
+   "id": "loc-khairatabad-slum-water",
+   "type": "pending_project",
+   "title": "Khairatabad slums: drinking-water shortage, sewage in water lines and stalled nala works",
+   "category": "water",
+   "scope": "constituency",
+   "districts": [
+    "Hyderabad"
+   ],
+   "ac_nos": [
+    60
+   ],
+   "ac_basis": "Khairatabad AC / circle named in sources.",
+   "owner": "HMWSSB / GHMC",
+   "delivery": {
+    "status": "unverified",
+    "evidence_summary": "Residents of Sriram Nagar and Ambedkar Nagar reported water once in 2-3 days for about 15 minutes and stalled drain works (May 2026, during an opposition MLC's visit). Indira Nagar Colony reported sewage mixing with drinking water after new drain lines damaged pipes (Jun 2026). The Water Board MD ordered weekly de-silting of every manhole after a collapse in Khairatabad circle (Jun 2026).",
+    "evidence_sources": [
+     {
+      "title": "Sravan Dasoju accuses Congress of ignoring civic crisis (Khairatabad slums)",
+      "url": "https://hyderabadnewshunt.com/sravan-dasoju-civic-crisis-khairatabad/",
+      "publisher": "Hyderabad News Hunt",
+      "date": "2026-05-20"
+     },
+     {
+      "title": "తాగునీటిలో మురుగు నీరు (Indira Nagar Colony, Khairatabad)",
+      "url": "https://www.ntnews.com/hyderabad/sewage-in-drinking-water-2427308",
+      "publisher": "Namasthe Telangana",
+      "date": "2026-06-22"
+     },
+     {
+      "title": "Manhole Collapses, Sewage Spills in Khairatabad",
+      "url": "https://www.deccanchronicle.com/southern-states/telangana/manhole-collapses-sewage-spills-in-khairatabad-1964006",
+      "publisher": "Deccan Chronicle",
+      "date": "2026-06-16"
+     }
+    ],
+    "last_checked": "2026-12-06",
+    "note": "Two of the three reports come from opposition-aligned sources or visits."
+   },
+   "sources": [
+    {
+     "title": "Sravan Dasoju accuses Congress of ignoring civic crisis (Khairatabad slums)",
+     "url": "https://hyderabadnewshunt.com/sravan-dasoju-civic-crisis-khairatabad/",
+     "publisher": "Hyderabad News Hunt",
+     "date": "2026-05-20"
+    },
+    {
+     "title": "తాగునీటిలో మురుగు నీరు (Indira Nagar Colony, Khairatabad)",
+     "url": "https://www.ntnews.com/hyderabad/sewage-in-drinking-water-2427308",
+     "publisher": "Namasthe Telangana",
+     "date": "2026-06-22"
+    },
+    {
+     "title": "Manhole Collapses, Sewage Spills in Khairatabad",
+     "url": "https://www.deccanchronicle.com/southern-states/telangana/manhole-collapses-sewage-spills-in-khairatabad-1964006",
+     "publisher": "Deccan Chronicle",
+     "date": "2026-06-16"
+    }
+   ],
+   "roadmap": {
+    "label": "Proposal (Aspirant's campaign roadmap) — not a government commitment",
+    "horizon_days": 100,
+    "rationale": "Booth-wise water-timing and contamination audit, then replace damaged lines in the worst colonies first.",
+    "cost": {
+     "inr_crore": null,
+     "text": "Cost: internal review needed",
+     "basis": null,
+     "source": null
+    }
+   }
+  },
+  {
+   "id": "loc-nampally-yflyover",
+   "type": "pending_project",
+   "title": "Y-shaped flyover: Nampally (Telugu University) – Lakdikapool – Masab Tank / Khairatabad (1.5 km)",
+   "category": "roads/connectivity",
+   "scope": "constituency",
+   "districts": [
+    "Hyderabad"
+   ],
+   "ac_nos": [
+    63,
+    60
+   ],
+   "ac_basis": "Starts in Nampally and ends towards Khairatabad.",
+   "owner": "Govt of Telangana / GHMC",
+   "delivery": {
+    "status": "not_started",
+    "evidence_summary": "Announced in Jun 2026, using existing road space and government land with no private land acquisition. No sanction amount or start date reported.",
+    "evidence_sources": [
+     {
+      "title": "Telangana Government Plans 1.5 km Y-Shaped Flyover from Nampally to Masab Tank, Khairatabad",
+      "url": "https://www.telanganatribune.com/telangana-government-plans-1-5-km-y-shaped-flyover-from-nampally-to-masab-tank-khairatabad/",
+      "publisher": "Telangana Tribune",
+      "date": "2026-06-12"
+     }
+    ],
+    "last_checked": "2026-12-06"
+   },
+   "sources": [
+    {
+     "title": "Telangana Government Plans 1.5 km Y-Shaped Flyover from Nampally to Masab Tank, Khairatabad",
+     "url": "https://www.telanganatribune.com/telangana-government-plans-1-5-km-y-shaped-flyover-from-nampally-to-masab-tank-khairatabad/",
+     "publisher": "Telangana Tribune",
+     "date": "2026-06-12"
+    }
+   ],
+   "roadmap": {
+    "label": "Proposal (Aspirant's campaign roadmap) — not a government commitment",
+    "horizon_days": 365,
+    "rationale": "Publish the alignment and cost, then tender; no land acquisition is needed.",
+    "cost": {
+     "inr_crore": null,
+     "text": "Cost: internal review needed",
+     "basis": null,
+     "source": null
+    }
+   }
+  },
+  {
+   "id": "loc-tims-sanathnagar",
+   "type": "pending_project",
+   "title": "TIMS (Dr MCR Telangana Institute of Medical Sciences) hospital, Sanathnagar",
+   "category": "health",
+   "scope": "constituency",
+   "districts": [
+    "Hyderabad"
+   ],
+   "ac_nos": [
+    62
+   ],
+   "ac_basis": "Sanathnagar AC.",
+   "owner": "Govt of Telangana (Health)",
+   "delivery": {
+    "status": "delivered",
+    "evidence_summary": "Inaugurated on 17 Aug 2026 after four postponements. In Jun 2026 staffing (about 450 staff on temporary deployment), equipment and building rearrangements were still pending.",
+    "evidence_sources": [
+     {
+      "title": "CM Revanth opens MCR TIMS Sanathnagar with focus on affordable, quality healthcare",
+      "url": "https://www.thehindu.com/news/cities/Hyderabad/cm-revanth-opens-mcr-tims-sanathnagar-with-focus-on-affordable-quality-healthcare/article71357486.ece",
+      "publisher": "The Hindu",
+      "date": "2026-08-17"
+     },
+     {
+      "title": "TIMS Sanathnagar Inauguration Faces Fourth Delay",
+      "url": "https://www.deccanchronicle.com/southern-states/telangana/tims-sanathnagar-inauguration-faces-fourth-delay-1962740",
+      "publisher": "Deccan Chronicle",
+      "date": "2026-06-10"
+     }
+    ],
+    "last_checked": "2026-12-06"
+   },
+   "sources": [
+    {
+     "title": "CM Revanth opens MCR TIMS Sanathnagar with focus on affordable, quality healthcare",
+     "url": "https://www.thehindu.com/news/cities/Hyderabad/cm-revanth-opens-mcr-tims-sanathnagar-with-focus-on-affordable-quality-healthcare/article71357486.ece",
+     "publisher": "The Hindu",
+     "date": "2026-08-17"
+    },
+    {
+     "title": "TIMS Sanathnagar Inauguration Faces Fourth Delay",
+     "url": "https://www.deccanchronicle.com/southern-states/telangana/tims-sanathnagar-inauguration-faces-fourth-delay-1962740",
+     "publisher": "Deccan Chronicle",
+     "date": "2026-06-10"
+    }
+   ],
+   "roadmap": {
+    "label": "Proposal (Aspirant's campaign roadmap) — not a government commitment",
+    "horizon_days": 180,
+    "rationale": "Track permanent doctor and nurse appointments and full department opening, not only the inauguration.",
+    "cost": {
+     "inr_crore": null,
+     "text": "Cost: internal review needed",
+     "basis": null,
+     "source": null
+    }
+   }
+  },
+  {
+   "id": "loc-begumpet-minister-road",
+   "type": "pending_project",
+   "title": "Begumpet: Sanjeevaiah Park–Minister Road flyover (replacing the dropped Patigadda ROB) and revised Rasoolpura flyover",
+   "category": "roads/connectivity",
+   "scope": "constituency",
+   "districts": [
+    "Hyderabad"
+   ],
+   "ac_nos": [
+    62
+   ],
+   "ac_basis": "Patigadda/Begumpet are in Sanathnagar AC; Rasoolpura junction is on the Sanathnagar–Cantonment edge. AC split not verified.",
+   "owner": "GHMC",
+   "delivery": {
+    "status": "not_started",
+    "evidence_summary": "GHMC dropped the Patigadda–Necklace Road ROB (Aug 2026) after objections to partial demolition of the heritage Paigah Palace, and sought approval for a flyover from Sanjeevaiah Park to Minister Road without land acquisition. The Rasoolpura junction flyover was redesigned to run both ways over the Metro line.",
+    "evidence_sources": [
+     {
+      "title": "GHMC drops Patigadda ROB plan over Paigah Palace",
+      "url": "https://hyderabadmail.com/hyderabad-ghmc-patigadda-rob-paigah-palace-flyover/",
+      "publisher": "Hyderabad Mail",
+      "date": "2026-08-08"
+     },
+     {
+      "title": "హైదరాబాద్‌లో కొత్తగా మరో ఫ్లైఓవర్, ROB (Necklace Road–Begumpet ROB, Rasoolpura flyover)",
+      "url": "https://telugu.samayam.com/telangana/hyderabad/necklace-road-to-begumpet-rob-and-rasoolpura-flyover-works-to-begin-soon-in-hyderabad/articleshow/132705051.cms",
+      "publisher": "Samayam Telugu",
+      "date": "2026-07-29"
+     }
+    ],
+    "last_checked": "2026-12-06"
+   },
+   "sources": [
+    {
+     "title": "GHMC drops Patigadda ROB plan over Paigah Palace",
+     "url": "https://hyderabadmail.com/hyderabad-ghmc-patigadda-rob-paigah-palace-flyover/",
+     "publisher": "Hyderabad Mail",
+     "date": "2026-08-08"
+    },
+    {
+     "title": "హైదరాబాద్‌లో కొత్తగా మరో ఫ్లైఓవర్, ROB (Necklace Road–Begumpet ROB, Rasoolpura flyover)",
+     "url": "https://telugu.samayam.com/telangana/hyderabad/necklace-road-to-begumpet-rob-and-rasoolpura-flyover-works-to-begin-soon-in-hyderabad/articleshow/132705051.cms",
+     "publisher": "Samayam Telugu",
+     "date": "2026-07-29"
+    }
+   ],
+   "roadmap": {
+    "label": "Proposal (Aspirant's campaign roadmap) — not a government commitment",
+    "horizon_days": 365,
+    "rationale": "Get the new alignment approved and tendered; it avoids demolition, in line with 'renovation without destruction'.",
+    "cost": {
+     "inr_crore": null,
+     "text": "Cost: internal review needed",
+     "basis": null,
+     "source": null
+    }
+   }
+  },
+  {
+   "id": "loc-nampally-station",
+   "type": "pending_project",
+   "title": "Hyderabad Deccan (Nampally) railway station redevelopment, Amrit Bharat Station Scheme",
+   "category": "roads/connectivity",
+   "scope": "constituency",
+   "districts": [
+    "Hyderabad"
+   ],
+   "ac_nos": [
+    63
+   ],
+   "ac_basis": "Nampally AC.",
+   "owner": "South Central Railway",
+   "delivery": {
+    "status": "in_progress",
+    "evidence_summary": "₹327.27 crore project; about 20% complete in Sep 2026 and about 25% in Nov 2026, targeted for Dec 2027. 14 of 54 air-concourse foundations were done. Heritage groups raised concern over the demolition of the 1907 facade (Nov 2026).",
+    "evidence_sources": [
+     {
+      "title": "Hyderabad: Nampally Railway Station modernisation picks pace, reaches 20 per cent completion",
+      "url": "https://telanganatoday.com/hyderabad-nampally-railway-station-modernisation-picks-pace-reaches-20-per-cent-completion",
+      "publisher": "Telangana Today",
+      "date": "2026-09-19"
+     },
+     {
+      "title": "Demolition Of Nampally Station's Heritage Facade Draws Concern",
+      "url": "https://www.deccanchronicle.com/southern-states/telangana/demolition-of-nampally-stations-heritage-facade-draws-concern-2004528",
+      "publisher": "Deccan Chronicle",
+      "date": "2026-11-15"
+     }
+    ],
+    "last_checked": "2026-12-06"
+   },
+   "sources": [
+    {
+     "title": "Hyderabad: Nampally Railway Station modernisation picks pace, reaches 20 per cent completion",
+     "url": "https://telanganatoday.com/hyderabad-nampally-railway-station-modernisation-picks-pace-reaches-20-per-cent-completion",
+     "publisher": "Telangana Today",
+     "date": "2026-09-19"
+    },
+    {
+     "title": "Demolition Of Nampally Station's Heritage Facade Draws Concern",
+     "url": "https://www.deccanchronicle.com/southern-states/telangana/demolition-of-nampally-stations-heritage-facade-draws-concern-2004528",
+     "publisher": "Deccan Chronicle",
+     "date": "2026-11-15"
+    }
+   ],
+   "roadmap": {
+    "label": "Proposal (Aspirant's campaign roadmap) — not a government commitment",
+    "horizon_days": 365,
+    "rationale": "Track against the Dec 2027 target and press for heritage elements in the new building.",
+    "cost": {
+     "inr_crore": 327.27,
+     "text": "₹327.27 crore",
+     "basis": "Railway estimate",
+     "source": {
+      "title": "Hyderabad: Nampally Railway Station modernisation picks pace, reaches 20 per cent completion",
+      "url": "https://telanganatoday.com/hyderabad-nampally-railway-station-modernisation-picks-pace-reaches-20-per-cent-completion",
+      "publisher": "Telangana Today",
+      "date": "2026-09-19"
+     }
+    }
+   }
+  },
+  {
+   "id": "loc-yakutpura-nala",
+   "type": "pending_project",
+   "title": "Yakutpura: Dabeerpura Darwaza–Hyder Hotel nala widening and Talabkatta drains",
+   "category": "urban",
+   "scope": "constituency",
+   "districts": [
+    "Hyderabad"
+   ],
+   "ac_nos": [
+    68
+   ],
+   "ac_basis": "Yakutpura AC named in sources.",
+   "owner": "GHMC / HMWSSB",
+   "delivery": {
+    "status": "stalled",
+    "evidence_summary": "Reported in Aug 2025 as in progress for about ten years, with an open pit and exposed rods at Ganga Nagar. In Nov 2026 Talabkatta and Bhawani Nagar residents reported sewage and storm drains overflowing for 15-20 days. GHMC re-tendered a box diversion drain at the Moula Ka Chilla water-logging point on 2 Dec 2026 (₹6.60 lakh).",
+    "evidence_sources": [
+     {
+      "title": "Yakutpura's civic woes: unfinished drains, dark streets & decade-long delays",
+      "url": "https://hyderabadmail.com/yakutpuras-civic-woes-unfinished-drains-dark-streets-decade-long-delays-slams-mbt/",
+      "publisher": "Hyderabad Mail",
+      "date": "2025-08-10"
+     },
+     {
+      "title": "Talabkatta, Bhawani Nagar residents face sewage and garbage issues",
+      "url": "https://hyderabadmail.com/talabkatta-bhawani-nagar-sewage-garbage-issues-mbt/",
+      "publisher": "Hyderabad Mail",
+      "date": "2026-11-28"
+     },
+     {
+      "title": "GHMC tender: box-type diversion drain at Moula Ka Chilla water-logging point, Yakutpura Div-80 (₹6.60 lakh, recall)",
+      "url": "https://www2.dgmarket.com/Notice/118875328",
+      "publisher": "dgMarket (GHMC tender notice 24/EE-26/CRZ/GHMC/2026-27)",
+      "date": "2026-12-02"
+     }
+    ],
+    "last_checked": "2026-12-06",
+    "note": "The 2025 and Nov 2026 reports describe visits by an opposition party leader."
+   },
+   "sources": [
+    {
+     "title": "Yakutpura's civic woes: unfinished drains, dark streets & decade-long delays",
+     "url": "https://hyderabadmail.com/yakutpuras-civic-woes-unfinished-drains-dark-streets-decade-long-delays-slams-mbt/",
+     "publisher": "Hyderabad Mail",
+     "date": "2025-08-10"
+    },
+    {
+     "title": "Talabkatta, Bhawani Nagar residents face sewage and garbage issues",
+     "url": "https://hyderabadmail.com/talabkatta-bhawani-nagar-sewage-garbage-issues-mbt/",
+     "publisher": "Hyderabad Mail",
+     "date": "2026-11-28"
+    },
+    {
+     "title": "GHMC tender: box-type diversion drain at Moula Ka Chilla water-logging point, Yakutpura Div-80 (₹6.60 lakh, recall)",
+     "url": "https://www2.dgmarket.com/Notice/118875328",
+     "publisher": "dgMarket (GHMC tender notice 24/EE-26/CRZ/GHMC/2026-27)",
+     "date": "2026-12-02"
+    }
+   ],
+   "roadmap": {
+    "label": "Proposal (Aspirant's campaign roadmap) — not a government commitment",
+    "horizon_days": 180,
+    "rationale": "Finish the open nala stretch and publish a desilting calendar with photos per lane.",
+    "cost": {
+     "inr_crore": null,
+     "text": "Cost: internal review needed",
+     "basis": null,
+     "source": null
+    }
+   }
+  },
+  {
+   "id": "loc-zoopark-ramps",
+   "type": "pending_project",
+   "title": "Bahadurpura: additional ramps and service road at the Zoo Park end of the Aramghar–Zoo Park flyover",
+   "category": "roads/connectivity",
+   "scope": "constituency",
+   "districts": [
+    "Hyderabad"
+   ],
+   "ac_nos": [
+    69
+   ],
+   "ac_basis": "Zoo Park / Bahadurpura area; ramps near Hasan Nagar may fall partly outside the AC.",
+   "owner": "GHMC",
+   "delivery": {
+    "status": "in_progress",
+    "evidence_summary": "The main flyover is open; in Feb 2026 the GHMC chief engineer inspected the additional ramp and service-road works near Zoo Park and asked the agency to keep to timelines. Completion not reported.",
+    "evidence_sources": [
+     {
+      "title": "GHMC sets timelines for major Hyderabad infrastructure projects (Zoo Park ramps, Moosarambagh bridge)",
+      "url": "https://hyderabadmail.com/ghmc-chief-engineer-inspects-moosarambagh-nalgonda-flyover-february-2026/",
+      "publisher": "Hyderabad Mail",
+      "date": "2026-02-23"
+     }
+    ],
+    "last_checked": "2026-12-06"
+   },
+   "sources": [
+    {
+     "title": "GHMC sets timelines for major Hyderabad infrastructure projects (Zoo Park ramps, Moosarambagh bridge)",
+     "url": "https://hyderabadmail.com/ghmc-chief-engineer-inspects-moosarambagh-nalgonda-flyover-february-2026/",
+     "publisher": "Hyderabad Mail",
+     "date": "2026-02-23"
+    }
+   ],
+   "roadmap": {
+    "label": "Proposal (Aspirant's campaign roadmap) — not a government commitment",
+    "horizon_days": 180,
+    "rationale": "Finish the ramps and add a safe pedestrian crossing at the zoo end.",
+    "cost": {
+     "inr_crore": null,
+     "text": "Cost: internal review needed",
+     "basis": null,
+     "source": null
+    }
+   }
+  },
+  {
+   "id": "loc-kishanbagh-roads",
+   "type": "pending_project",
+   "title": "Kishanbagh and Bahadurpura lanes: dug-up roads, sewage overflow and irregular garbage lifting",
+   "category": "urban",
+   "scope": "constituency",
+   "districts": [
+    "Hyderabad"
+   ],
+   "ac_nos": [
+    69
+   ],
+   "ac_basis": "Kishanbagh and Bahadurpura named in source.",
+   "owner": "GHMC / HMWSSB",
+   "delivery": {
+    "status": "unverified",
+    "evidence_summary": "In Feb 2026 residents of Asad Baba Nagar and other Kishanbagh lanes said internal roads were dug up and not relaid, decades-old sewer pipes overflow daily and garbage is not lifted regularly.",
+    "evidence_sources": [
+     {
+      "title": "Pot-holed roads, garbage torment Kishanbagh, Bahadurpura dwellers",
+      "url": "https://www.thehansindia.com/news/cities/hyderabad/pot-holed-roads-garbage-torment-kishanbaghbahadurpura-dwellers-1050989",
+      "publisher": "The Hans India",
+      "date": "2026-02-23"
+     }
+    ],
+    "last_checked": "2026-12-06"
+   },
+   "sources": [
+    {
+     "title": "Pot-holed roads, garbage torment Kishanbagh, Bahadurpura dwellers",
+     "url": "https://www.thehansindia.com/news/cities/hyderabad/pot-holed-roads-garbage-torment-kishanbaghbahadurpura-dwellers-1050989",
+     "publisher": "The Hans India",
+     "date": "2026-02-23"
+    }
+   ],
+   "roadmap": {
+    "label": "Proposal (Aspirant's campaign roadmap) — not a government commitment",
+    "horizon_days": 100,
+    "rationale": "Lane-by-lane restoration after every utility dig, with a public garbage-lifting schedule.",
+    "cost": {
+     "inr_crore": null,
+     "text": "Cost: internal review needed",
+     "basis": null,
+     "source": null
+    }
+   }
+  },
+  {
+   "id": "loc-secunderabad-station",
+   "type": "pending_project",
+   "title": "Secunderabad railway station redevelopment",
+   "category": "roads/connectivity",
+   "scope": "constituency",
+   "districts": [
+    "Hyderabad"
+   ],
+   "ac_nos": [
+    70
+   ],
+   "ac_basis": "Secunderabad station lies in Secunderabad AC (boundary with Cantonment not verified).",
+   "owner": "South Central Railway",
+   "delivery": {
+    "status": "in_progress",
+    "evidence_summary": "₹714.73 crore project, 71% complete in Nov 2026; the end-2026 target slipped to Mar 2027. Pending: north and south station buildings, air concourse, multi-level parking and the Metro skywalk.",
+    "evidence_sources": [
+     {
+      "title": "Secunderabad railway station redevelopment reaches 71% completion",
+      "url": "https://hyderabadnewshunt.com/secunderabad-railway-station-redevelopment-progress/",
+      "publisher": "Hyderabad News Hunt",
+      "date": "2026-11-05"
+     }
+    ],
+    "last_checked": "2026-12-06"
+   },
+   "sources": [
+    {
+     "title": "Secunderabad railway station redevelopment reaches 71% completion",
+     "url": "https://hyderabadnewshunt.com/secunderabad-railway-station-redevelopment-progress/",
+     "publisher": "Hyderabad News Hunt",
+     "date": "2026-11-05"
+    }
+   ],
+   "roadmap": {
+    "label": "Proposal (Aspirant's campaign roadmap) — not a government commitment",
+    "horizon_days": 180,
+    "rationale": "Track the Mar 2027 target and the Metro skywalk link for daily commuters.",
+    "cost": {
+     "inr_crore": 714.73,
+     "text": "₹714.73 crore",
+     "basis": "Railway project estimate",
+     "source": {
+      "title": "Secunderabad railway station redevelopment reaches 71% completion",
+      "url": "https://hyderabadnewshunt.com/secunderabad-railway-station-redevelopment-progress/",
+      "publisher": "Hyderabad News Hunt",
+      "date": "2026-11-05"
+     }
+    }
+   }
+  },
+  {
+   "id": "loc-boudhanagar-drain",
+   "type": "pending_project",
+   "title": "Secunderabad: drain-water leakage on Boudhanagar–Indiranagar main road and Sitaphalmandi lanes",
+   "category": "urban",
+   "scope": "constituency",
+   "districts": [
+    "Hyderabad"
+   ],
+   "ac_nos": [
+    70
+   ],
+   "ac_basis": "Boudhanagar is in Secunderabad AC.",
+   "owner": "HMWSSB / GHMC",
+   "delivery": {
+    "status": "unverified",
+    "evidence_summary": "A resident reported in Sep 2026 that drain water leaks continuously on the Boudhanagar–Indiranagar main road and flows about a kilometre towards Warasiguda.",
+    "evidence_sources": [
+     {
+      "title": "Boudhanagar dwellers raise a stink over drain water",
+      "url": "https://www.thehansindia.com/news/cities/hyderabad/boudhanagar-dwellers-raise-a-stink-over-drain-water-1124702",
+      "publisher": "The Hans India",
+      "date": "2026-09-23"
+     }
+    ],
+    "last_checked": "2026-12-06"
+   },
+   "sources": [
+    {
+     "title": "Boudhanagar dwellers raise a stink over drain water",
+     "url": "https://www.thehansindia.com/news/cities/hyderabad/boudhanagar-dwellers-raise-a-stink-over-drain-water-1124702",
+     "publisher": "The Hans India",
+     "date": "2026-09-23"
+    }
+   ],
+   "roadmap": {
+    "label": "Proposal (Aspirant's campaign roadmap) — not a government commitment",
+    "horizon_days": 100,
+    "rationale": "Fix the leaking line and publish a ward-wise list of chronic overflow points.",
+    "cost": {
+     "inr_crore": null,
+     "text": "Cost: internal review needed",
+     "basis": null,
+     "source": null
+    }
+   }
   }
  ]
 }
