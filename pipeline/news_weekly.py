@@ -303,7 +303,7 @@ def fetch(url, tries=5):
                 print(f"  ! fetch failed {url[:120]}: {e}", file=sys.stderr, flush=True)
                 return None
             # back off harder when Google rate-limits (HTTP 429/503)
-            time.sleep(1.5 * (i + 1))  # Google News intermittently answers 503; a short retry usually succeeds
+            time.sleep(float(os.environ.get("NEWS_BACKOFF", "1.5")) * (i + 1))  # Google News intermittently answers 503/429; back off and retry
 
 
 def parse_date(s):
