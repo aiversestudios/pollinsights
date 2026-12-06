@@ -24,6 +24,7 @@ export default function PromisesPanel({ ac, seatName }: { ac?: number; seatName?
   const list = base.filter(p => (party === 'all' || p.party === party) && (cat === 'all' || p.category === cat) && (status === 'all' || p.status === status)
     && (scope === 'all' || (scope === 'local' ? p.seats.length > 0 || p.scope === 'constituency' : p.scope === 'state' || p.scope === 'statewide'))
     && (!text || (p.text + ' ' + (p.detail ?? '')).toLowerCase().includes(text.toLowerCase())))
+    .sort((a, b) => Number(!!ac && b.seats.includes(ac)) - Number(!!ac && a.seats.includes(ac)))
   const parties = [...new Set(base.map(p => p.party))].sort()
   const score = parties.filter(pt => base.some(p => p.party === pt && p.status !== 'not_tracked')).map(pt => {
     const row: Record<string, any> = { party: pt }

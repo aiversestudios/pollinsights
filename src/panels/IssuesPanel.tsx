@@ -19,6 +19,7 @@ export default function IssuesPanel({ ac, seatName }: { ac?: number; seatName?: 
 function IssuesView({ d, scope, title, isSeat }: { d: IssuesLatest; scope: IssueScope; title: string; isSeat: boolean }) {
   const [cat, setCat] = useState<string>('all')
   const [trendCat, setTrendCat] = useState<string>('n_gn')
+  const [more, setMore] = useState(false)
   const cw = d.current_week
   const top = scope.categories.filter(c => c.id !== 'other' && c.n > 0).slice(0, 8)
   const heads = useMemo(() => scope.headlines.filter(h => cat === 'all' || h.cats.includes(cat)), [scope, cat])
@@ -84,10 +85,10 @@ function IssuesView({ d, scope, title, isSeat }: { d: IssuesLatest; scope: Issue
               {trendCat === 'n_gn'
                 ? top.slice(0, 4).map(c => <Line key={c.id} type="monotone" dataKey={c.id} name={c.label} stroke={CAT_COLORS[c.id]} strokeWidth={1.5} dot={false} />)
                 : null}
-              <Line type="monotone" dataKey={trendCat} name={trendCat === 'n_gn' ? 'All headlines' : labelOf(trendCat)} stroke={trendCat === 'n_gn' ? '#e6edf3' : CAT_COLORS[trendCat]} strokeWidth={2.5} dot={{ r: 3 }} />
+              <Line isAnimationActive={false} type="monotone" dataKey={trendCat} name={trendCat === 'n_gn' ? 'All headlines' : labelOf(trendCat)} stroke={trendCat === 'n_gn' ? '#e6edf3' : CAT_COLORS[trendCat]} strokeWidth={2.5} dot={{ r: 3 }} />
             </LineChart>
           </ResponsiveContainer>
-          <p className="muted small">Weekly counts of headlines found by Google News search (comparable across weeks). Earlier weeks were back-filled with dated searches; the latest week is week-to-date.</p>
+          <p className="muted small">Weekly counts of headlines found by Google News search (comparable across weeks). {d.weeks.some(w => w.backfilled) ? 'Some earlier weeks were back-filled with dated searches. ' : ''}{d.weeks.length < 3 ? `Only ${d.weeks.length} week(s) collected so far — the trend grows by one point every Sunday. ` : ''}{!cw.complete ? 'The latest week is week-to-date.' : ''}</p>
         </section>
       </div>
       <section className="card">
@@ -99,7 +100,7 @@ function IssuesView({ d, scope, title, isSeat }: { d: IssuesLatest; scope: Issue
           </div>
         </div>
         <ul className="heads">
-          {heads.map((h, i) => (
+          {heads.slice(0, more ? heads.length : 15).map((h, i) => (
             <li key={i}>
               <a href={h.url} target="_blank" rel="noreferrer" lang={h.lang}>{h.title}</a>
               <div className="meta">
@@ -111,6 +112,7 @@ function IssuesView({ d, scope, title, isSeat }: { d: IssuesLatest; scope: Issue
           ))}
           {heads.length === 0 && <li className="muted">No headlines for this filter.</li>}
         </ul>
+        {heads.length > 15 && <button className="chip btn" onClick={() => setMore(!more)}>{more ? 'Show fewer' : `Show all ${heads.length}`}</button>}
         <p className="muted small">Showing the most recent {scope.headlines.length} headlines {isSeat ? 'tagged to this seat' : 'state-wide'}; full weekly lists are in <code>data/issues/{cw.week}.json</code>.</p>
       </section>
       <section className="card method">

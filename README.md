@@ -1,4 +1,4 @@
-# Telangana Poll Insights — phase 1
+# Telangana Poll Insights — phase 2
 
 Dark-theme React + Vite (TypeScript) app with a drill-down map of Telangana:
 
@@ -21,6 +21,51 @@ are ever written. The only per-booth text is the public polling-station detail p
 (station name/address/type, town, post office, police station, pincode). `pipeline/build_aggregates.py`
 refuses to write a file containing a forbidden key or an EPIC-like value (`AAA1234567`).
 The private knowledge graphs (`/workspace/voter-lists/kg`) must never be committed.
+
+## Phase 2 (engineering)
+Tabs now live (state level: top tab bar; seat level: `#/ac/<n>/t/<tab>`):
+
+| Tab | Route(s) | Data |
+|---|---|---|
+| Issues & Trends | `#/issues`, `#/ac/<n>/t/issues` | `public/data/issues/latest.json` + weekly snapshots `issues/<yyyy>-W<ww>.json` |
+| Promises vs Delivery | `#/promises`, `#/ac/<n>/t/promises` | `public/data/promises.json` (research track; schema `docs/research-schema.md`) |
+| Roadmap (If Given Power) | `#/roadmap`, `#/ac/<n>/t/roadmap` | `roadmap` blocks in promises.json + `proposed_solutions` in ventures.json |
+| Jobs (Booth to State) | `#/jobs`, `#/d/<slug>/jobs`, `#/ac/<n>/t/jobs` | `public/data/jobs.json`, `public/data/jobs/<ac>.json` |
+| Big Government Ventures | `#/ventures`, `#/d/<slug>/ventures` | `public/data/ventures.json` |
+
+Talking Points stays a phase-3 placeholder. Every panel handles a missing or partial file (shows an explicit
+"not available yet" message, never invented numbers).
+
+### Weekly news pipeline — `pipeline/news_weekly.py` (stdlib only)
+- Google News RSS search, English (`hl=en-IN`) and Telugu (`hl=te-IN`): 2 queries per seat (23 seats), 27 state-level
+  issue queries, 2 Musi queries; plus publisher RSS: The Hindu (Telangana, Hyderabad), Telangana Today, Deccan Chronicle
+  (Telangana-relevant items only), Times of India Hyderabad. Siasat and New Indian Express feeds refused/404.
+- Keyword tagging (English + Telugu) into 14 categories: water, roads & traffic, housing, jobs, health, education, power,
+  drainage & floods, garbage & sanitation, law & order, farmers, welfare, Musi, other. Seat tags from seat/locality names
+  in the headline, or from the seat's own Google News search (`match: "search"`).
+- Stores only headline, link, source, date, language and tags. De-duplicated by normalised headline.
+- ISO weeks (Mon–Sun, IST). Each run rewrites the current week (week to date) and the previous week; `--backfill N`
+  rebuilds older weeks using dated `after:/before:` searches. Week-over-week change uses `n_gn` (Google News items),
+  which is comparable across weeks.
+- Run: `python3 pipeline/news_weekly.py [--backfill N]` (~5–10 min per week; Google rate-limits with HTTP 503, the script backs off).
+
+### Jobs model — `pipeline/build_jobs.py` (+ `pipeline/udyam_aggregate.py`)
+- Demand (ESTIMATE): roll counts × PLFS Annual Report 2025 (Jan–Dec 2025, MoSPI) Telangana rates, usual status
+  (ps+ss): LFPR and UR for 15–29 and 15–59 by sex and rural/urban (Appendix-A Tables 16.0 and 18.0). PLFS has no
+  district rates, so every booth uses state rates; Hyderabad & Medchal Malkajgiri use urban rates, Mancherial rural+urban.
+- Supply: Udyam MSME registrations by district and PIN (Telangana Industries Dept FY files 2020-21 … 2026-27).
+  The raw files contain owner names/phones; `udyam_aggregate.py` reads them from `/workspace/telangana-jobs-src/udyam`
+  (outside the repo) and keeps counts only. Industrial parks / SEZs / ITIs are listed as unsourced gaps.
+- Run: `.venv/bin/pip install openpyxl && python3 pipeline/udyam_aggregate.py && python3 pipeline/build_jobs.py`.
+
+### Privacy
+`pipeline/privacy.py` is shared by all writers and also scans the whole `public/data` tree
+(`python3 pipeline/privacy.py public/data`, run in CI before deploy).
+
+### Weekly refresh — `.github/workflows/weekly-refresh.yml`
+Cron `30 0 * * 0` (Sunday 06:00 IST) + manual `workflow_dispatch` (optional backfill input): run the news pipeline,
+privacy check, commit `public/data/issues` back to the repo, `npm ci && npm run build`, deploy `dist/` to GitHub Pages
+(repo Settings → Pages → Source: GitHub Actions).
 
 ## Data
 | Path | Content |

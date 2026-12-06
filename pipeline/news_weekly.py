@@ -187,17 +187,18 @@ def seats_in(text):
 
 
 # ---------------------------------------------------------------- fetching
-def fetch(url, tries=3):
+def fetch(url, tries=5):
     for i in range(tries):
         try:
             req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/rss+xml,application/xml,text/xml,*/*"})
-            with urllib.request.urlopen(req, timeout=30) as r:
+            with urllib.request.urlopen(req, timeout=25) as r:
                 return r.read()
         except Exception as e:  # noqa: BLE001
             if i == tries - 1:
-                print(f"  ! fetch failed {url[:120]}: {e}", file=sys.stderr)
+                print(f"  ! fetch failed {url[:120]}: {e}", file=sys.stderr, flush=True)
                 return None
-            time.sleep(2 * (i + 1))
+            # back off harder when Google rate-limits (HTTP 429/503)
+            time.sleep(1.5 * (i + 1))  # Google News intermittently answers 503; a short retry usually succeeds
 
 
 def parse_date(s):
@@ -325,8 +326,11 @@ def collect_week(key, now, sleep, include_feeds, feed_cache):
     # always use dated searches (after:/before:) so every week, live or back-filled, is fetched the same way
     for kind, ac, lang, q in queries():
         url = gn_url(q, lang, start, min(end, now.date()))
+        q0 = time.time()
         data = fetch(url)
         stats["queries"] += 1
+        if os.environ.get("NEWS_VERBOSE"):
+            print(f"    [{stats['queries']:>3}] {time.time() - q0:5.1f}s {'FAIL' if data is None else len(data)} {kind} {ac or ''} {lang} {q[:40]}", flush=True)
         if data is None:
             stats["failed"] += 1
         else:
@@ -451,6 +455,7 @@ def main():
     ap.add_argument("--backfill", type=int, default=0, help="also (re)build N weeks before the previous week")
     ap.add_argument("--sleep", type=float, default=0.8)
     ap.add_argument("--no-previous", action="store_true", help="only rebuild the current week")
+    ap.add_argument("--weeks", default="", help="comma-separated ISO weeks to (re)build instead, e.g. 2026-W46,2026-W47")
     a = ap.parse_args()
     now = dt.datetime.now(IST)
     cur = iso_week(now)
@@ -459,6 +464,8 @@ def main():
         keys.append(iso_week(now - dt.timedelta(days=7)))
     for i in range(a.backfill):
         keys.append(iso_week(now - dt.timedelta(days=7 * (i + 2))))
+    if a.weeks:
+        keys = [w.strip() for w in a.weeks.split(",") if w.strip()]
     feed_cache = {}
     for key in keys:
         backfill = key not in (cur, iso_week(now - dt.timedelta(days=7)))

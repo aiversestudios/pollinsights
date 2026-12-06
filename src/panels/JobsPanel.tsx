@@ -87,8 +87,8 @@ function Level({ j, m, title, rows, rowLabel, udyam, udyamNote, sector }: { j: J
             <YAxis type="category" dataKey="name" stroke="#8b949e" width={150} />
             <Tooltip {...tip} cursor={{ fill: '#1c2330' }} formatter={(v: any) => fmt(Number(v))} />
             <Legend wrapperStyle={{ color: '#c9d1d9' }} />
-            <Bar dataKey="men" stackId="a" name="Est. job-seekers, men 18–59" fill="#4f9fe0" />
-            <Bar dataKey="women" stackId="a" name="Est. job-seekers, women 18–59" fill="#e07fb0" radius={[0, 4, 4, 0]} />
+            <Bar isAnimationActive={false} dataKey="men" stackId="a" name="Est. job-seekers, men 18–59" fill="#4f9fe0" />
+            <Bar isAnimationActive={false} dataKey="women" stackId="a" name="Est. job-seekers, women 18–59" fill="#e07fb0" radius={[0, 4, 4, 0]} />
           </BarChart>
         </ResponsiveContainer>
         <table className="mini">
