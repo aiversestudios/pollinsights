@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom'
 import { Bar, BarChart, CartesianGrid, ResponsiveContainer, Tooltip, XAxis, YAxis, Legend } from 'recharts'
 import { fmt, loadJobBooths, loadJobs, titleCase } from '../data'
 import { useAsync } from '../useAsync'
-import type { JobMetrics, JobsData, Udyam } from '../types2'
+import type { JobMetrics, JobsData, SupplySummary, Udyam } from '../types2'
 import { EstBadge, Empty, SourceLinks, tip } from './common'
 import Stat from '../components/Stat'
 
@@ -22,8 +22,8 @@ export default function JobsPanel({ district, ac }: { district?: string; ac?: nu
     <>
       <Drill j={j} dist={dist?.name} distSlug={dist?.slug ?? undefined} seat={seat ? `${seat.ac_no} · ${titleCase(seat.name)}` : undefined} />
       <div className="est-banner"><EstBadge /> {j.headline_note}</div>
-      {seat ? <SeatJobs j={j} ac={seat.ac_no} /> : dist ? <Level j={j} m={dist} title={dist.name} rows={j.seats.filter(s => dist.ac_nos.includes(s.ac_no)).map(s => ({ key: String(s.ac_no), label: `${s.ac_no} · ${titleCase(s.name)}`, to: `/ac/${s.ac_no}/t/jobs`, m: s, voters: s.voters }))} rowLabel="Seat" udyam={dist.supply?.udyam} udyamNote={dist.supply?.note} sector={dist.sector_rates} />
-        : <Level j={j} m={j.state} title={`Telangana — ${j.state.coverage}`} rows={j.districts.map(d => ({ key: d.name, label: d.name, to: d.slug ? `/d/${d.slug}/jobs` : undefined, m: d, voters: undefined, udyam: d.supply?.udyam }))} rowLabel="District" udyam={j.state.supply?.udyam} udyamNote={j.state.supply?.note} />}
+      {seat ? <SeatJobs j={j} ac={seat.ac_no} /> : dist ? <Level j={j} m={dist} title={dist.name} rows={j.seats.filter(s => dist.ac_nos.includes(s.ac_no)).map(s => ({ key: String(s.ac_no), label: `${s.ac_no} · ${titleCase(s.name)}`, to: `/ac/${s.ac_no}/t/jobs`, m: s, voters: s.voters }))} rowLabel="Seat" udyam={dist.supply?.udyam} udyamNote={dist.supply?.note} sector={dist.sector_rates} supply={dist.supply_local} />
+        : <Level j={j} m={j.state} title={`Telangana — ${j.state.coverage}`} rows={j.districts.map(d => ({ key: d.name, label: d.name, to: d.slug ? `/d/${d.slug}/jobs` : undefined, m: d, voters: undefined, udyam: d.supply?.udyam }))} rowLabel="District" udyam={j.state.supply?.udyam} udyamNote={j.state.supply?.note} supply={j.state.supply_local} />}
       <Method j={j} />
     </>
   )
@@ -72,7 +72,7 @@ function UdyamCard({ u, note, title = 'Supply side — registered MSMEs (Udyam)'
 }
 
 type Row = { key: string; label: string; to?: string; m: JobMetrics; voters?: number; udyam?: Udyam }
-function Level({ j, m, title, rows, rowLabel, udyam, udyamNote, sector }: { j: JobsData; m: JobMetrics; title: string; rows: Row[]; rowLabel: string; udyam?: Udyam; udyamNote?: string; sector?: string }) {
+function Level({ j, m, title, rows, rowLabel, udyam, udyamNote, sector, supply }: { j: JobsData; m: JobMetrics; title: string; rows: Row[]; rowLabel: string; udyam?: Udyam; udyamNote?: string; sector?: string; supply?: SupplySummary }) {
   const chart = rows.map(r => ({ name: r.label.replace(/^\d+ · /, ''), men: r.m.est_jobseekers_men_18_59, women: r.m.est_jobseekers_women_18_59, youth: r.m.est_jobseekers_youth_18_35 }))
   const gaps = j.supply_gaps
   return (
@@ -99,10 +99,11 @@ function Level({ j, m, title, rows, rowLabel, udyam, udyamNote, sector }: { j: J
         </table>
         <p className="muted small">Click a {rowLabel.toLowerCase()} to drill down. Est. = estimate.</p>
       </section>
+      <SupplyCard j={j} sum={supply} title={`Supply side — where jobs and training are (${title})`} />
       <div className="grid2 eq">
         <UdyamCard u={udyam} note={udyamNote} />
         <section className="card">
-          <h2>Supply side — not yet sourced</h2>
+          <h2>Supply side — still to source</h2>
           <ul className="gaps">{gaps.map(g => <li key={g.item}><b>{g.item}</b> <span className="pending">{g.status}</span><div className="muted small">{g.note}</div></li>)}</ul>
         </section>
       </div>
@@ -143,6 +144,7 @@ function SeatJobs({ j, ac }: { j: JobsData; ac: number }) {
         )}
         <p className="muted small">Booth estimates use the same state-level PLFS rates for every booth, so they mainly reflect each booth's age and sex mix. Small booths round to small numbers — treat them as indicative.</p>
       </section>
+      <SupplyCard j={j} sum={s.supply_local} title={`Supply side — jobs and training in or next to ${titleCase(s.name)}`} seat={s.ac_no} />
       <div className="grid2 eq">
         <UdyamCard u={dist?.supply?.udyam} note={`${s.district} district — ${dist?.supply?.note ?? ''}`} title={`Supply side — MSMEs in ${s.district} district (Udyam)`} />
         <section className="card">
@@ -157,6 +159,59 @@ function SeatJobs({ j, ac }: { j: JobsData; ac: number }) {
         </section>
       </div>
     </>
+  )
+}
+
+const FACT_LABEL: Record<string, string> = {
+  plots: 'plots', acres: 'acres', plots_occupied: 'plots occupied', sheds: 'sheds', sheds_occupied: 'sheds occupied', occupancy: 'occupancy',
+  manpower: 'manpower', foundation: 'foundation', land_acres: 'land (acres)', min_development_cost_inr_crore: 'min. development cost ₹ crore',
+  claimed_jobs: 'jobs claimed', type: 'type', iti_code: 'ITI code',
+}
+const STATUS_CLS: Record<string, string> = { operational: 'ok', delayed: 'warn' }
+
+function SupplyCard({ j, sum, title, seat }: { j: JobsData; sum?: SupplySummary; title: string; seat?: number }) {
+  const cat = j.supply_catalog
+  const [kind, setKind] = useState<string>('all')
+  if (!cat || !sum) return null
+  const ids = new Set(sum.ids)
+  const list = cat.entries.filter(e => ids.has(e.id) && (kind === 'all' || e.kind === kind))
+  const usedSrc = [...new Set(cat.entries.filter(e => ids.has(e.id)).flatMap(e => e.sources))].map(k => cat.sources[k]).filter(Boolean)
+  return (
+    <section className="card">
+      <h2>{title}</h2>
+      {sum.total === 0 ? <p className="nodata-msg">No industrial estate, SEZ, IT tower, ITI or large employer from the official lists is located in this seat.{seat ? ' Residents commute to neighbouring seats — see the district view.' : ''}</p> : (
+        <>
+          <div className="stats">
+            <Stat label="Industrial estates / parks" value={fmt(sum.counts.industrial_estate)} sub={sum.estates_with_plot_data ? `${fmt(sum.estate_plots)} plots · ${fmt(Math.round(sum.estate_acres))} acres (TSIIC, Feb 2019)` : undefined} />
+            <Stat label="SEZs (IT / biotech)" value={fmt(sum.counts.it_sez)} sub="operational list, May 2024" />
+            <Stat label="IT towers (announced)" value={fmt(sum.counts.it_park)} sub={sum.counts.it_park ? 'delayed per 2025–26 reports' : undefined} />
+            <Stat label="ITIs" value={fmt(sum.counts.iti)} sub={`Govt ${sum.itis_govt} (ATC ${sum.itis_atc}) · Private ${sum.itis_private}`} />
+            {sum.counts.large_employer > 0 && <Stat label="Large employers" value={fmt(sum.counts.large_employer)} sub={`${fmt(sum.employer_manpower)} manpower (DIC profile, Feb 2019)`} />}
+          </div>
+          <div className="chips">
+            {['all', ...Object.keys(cat.kinds)].filter(k => k === 'all' || sum.counts[k]).map(k => (
+              <button key={k} className={`chip btn ${kind === k ? 'on' : ''}`} onClick={() => setKind(k)}>{k === 'all' ? `All (${sum.total})` : `${cat.kinds[k]} (${sum.counts[k]})`}</button>
+            ))}
+          </div>
+          <div className="tablewrap" style={{ maxHeight: 420 }}>
+            <table className="mini">
+              <thead><tr><th>Name</th><th>Locality</th><th>Seat(s)</th><th>Published facts</th><th>Status</th></tr></thead>
+              <tbody>{list.map(e => (
+                <tr key={e.id}>
+                  <td>{e.name}{e.note && <div className="muted small">{e.note}</div>}</td>
+                  <td className="small">{e.locality}</td>
+                  <td className="small" title={e.ac_basis}>{e.ac_nos.length ? e.ac_nos.map(a => <Link key={a} className="chip" to={`/ac/${a}/t/jobs`}>{a}</Link>) : <span className="muted">near (outside our seats)</span>}</td>
+                  <td className="small">{Object.entries(e.facts).map(([k, v]) => <span key={k} className="chip">{FACT_LABEL[k] ?? k}: {typeof v === 'number' ? fmt(v) : v}</span>)}</td>
+                  <td className="small"><span className={`tag sm ${STATUS_CLS[e.status] ?? ''}`}>{e.status}</span> <a className="muted" href={cat.sources[e.sources[0]]?.url} target="_blank" rel="noreferrer">source</a></td>
+                </tr>
+              ))}</tbody>
+            </table>
+          </div>
+          <p className="muted small">{cat.note} Hover a seat number to see why the place is linked to that seat.</p>
+          <SourceLinks sources={usedSrc} />
+        </>
+      )}
+    </section>
   )
 }
 

@@ -7,7 +7,7 @@ Demand side (ESTIMATE): likely job-seekers = roll count x PLFS labour-force part
   PLFS publishes Telangana rates at STATE level only (by rural/urban, sex and age group) — no district rates — so every
   booth in a seat gets the same rates; the variation between booths comes from their age/sex profile.
 Supply side (official counts): Udyam MSME registrations by district and PIN code (Telangana Industries Dept. FY files),
-  aggregated by pipeline/udyam_aggregate.py. Industrial parks / IT SEZs / ITIs: not yet sourced (labelled gaps).
+  aggregated by pipeline/udyam_aggregate.py. Industrial estates, IT SEZs / IT towers, ITIs and large employers near our seats: curated in pipeline/jobs_supply.py (official lists, cited).
 
 Inputs : public/data/state.json, public/data/constituencies/*.json, /workspace/telangana-jobs-src/udyam_agg.json (optional)
 Outputs: public/data/jobs.json, public/data/jobs/<ac_no>.json (booth estimates)
@@ -84,6 +84,26 @@ def add(a, b):
     return a
 
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import jobs_supply  # noqa: E402
+
+
+def supply_summary(entries):
+    """counts only; every number is a sum of figures published in the cited sources"""
+    k = {kind: sum(1 for e in entries if e["kind"] == kind) for kind in jobs_supply.KINDS}
+    est = [e for e in entries if e["kind"] == "industrial_estate"]
+    itis = [e for e in entries if e["kind"] == "iti"]
+    return {"counts": k, "total": len(entries),
+            "estate_acres": round(sum(e["facts"].get("acres", 0) for e in est), 2),
+            "estate_plots": sum(e["facts"].get("plots", 0) for e in est),
+            "estates_with_plot_data": sum(1 for e in est if "plots" in e["facts"]),
+            "itis_govt": sum(1 for e in itis if e["facts"]["type"].startswith("Govt")),
+            "itis_atc": sum(1 for e in itis if "ATC" in e["facts"]["type"]),
+            "itis_private": sum(1 for e in itis if e["facts"]["type"] == "Private"),
+            "employer_manpower": sum(e["facts"].get("manpower", 0) for e in entries if e["kind"] == "large_employer"),
+            "ids": [e["id"] for e in entries]}
+
+
 def main():
     state = json.load(open(os.path.join(DATA, "state.json")))
     udy = None
@@ -110,7 +130,8 @@ def main():
                       "note": "PIN codes printed on booth roll covers (OCR; many covers lack one). PIN areas cross seat boundaries, "
                               "so these are not summed into a seat total."}
         seat = {"ac_no": ac, "name": c["name"], "district": c["district"], "sector_rates": sector,
-                "booth_count": len(booths), "voters": c["voters"], **se, "supply": supply}
+                "booth_count": len(booths), "voters": c["voters"], **se, "supply": supply,
+                "supply_local": supply_summary([e for e in jobs_supply.ENTRIES if ac in e["ac_nos"]])}
         seats.append(seat)
         dump({"ac_no": ac, "name": c["name"], "status": "estimate", "sector_rates": sector, "generated_at": now,
               "booths": booths}, os.path.join(DATA, "jobs", f"{ac}.json"))
@@ -122,7 +143,8 @@ def main():
     for d in dists.values():
         sd = next((x for x in state["districts"] if x["name"] == d["name"]), None)
         out = {"name": d["name"], "slug": sd["slug"] if sd else None, "ac_nos": d["ac_nos"], "sector_rates": d["sector_rates"],
-               "seats_in_our_data": len(d["ac_nos"]), **d["metrics"], "supply": None}
+               "seats_in_our_data": len(d["ac_nos"]), **d["metrics"], "supply": None,
+               "supply_local": supply_summary([e for e in jobs_supply.ENTRIES if e["district"].replace("-", " ") == d["name"].replace("-", " ")])}
         if udy:
             key = d["name"].upper()
             u = udy["district"].get(key)
@@ -158,14 +180,23 @@ def main():
         "sources": [
             {"id": "plfs-2025", "title": PLFS["title"], "publisher": PLFS["publisher"], "url": PLFS["url"], "date": PLFS["published"],
              "used_for": "Labour force participation and unemployment rates (Telangana)"},
+            *[{"id": k, **v, "used_for": "Jobs supply: " + ("ITIs" if k.startswith("iti") else "SEZs" if k.startswith("sez") else
+                                                                 "IT towers" if k in ("tt_it_towers", "hm_kandlakoya") else "industrial estates / large employers")}
+              for k, v in jobs_supply.SOURCES.items()],
             *([{"id": "udyam-tg", "title": udy["source"]["title"], "publisher": "Telangana Industries Department / Ministry of MSME (Udyam)",
                 "url": udy["source"]["url"], "date": "FY files " + ", ".join(udy["source"]["files"]) + f" (downloaded {now[:10]})",
                 "used_for": "Registered MSMEs, self-reported employment at registration, women-owned MSMEs, by district and PIN code"}] if udy else []),
         ],
         "plfs": PLFS,
+        "supply_catalog": {"kinds": jobs_supply.KINDS, "sources": jobs_supply.SOURCES, "entries": jobs_supply.ENTRIES,
+                           "note": "Places of work and training near our seats from official lists (TSIIC district profiles, SEZ India, "
+                                   "Dept of Employment & Training) and dated news for announced IT towers. Facts are as published, with the "
+                                   "source date; plot/acre figures are from 2019 district profiles and may have changed. A place can serve "
+                                   "several seats (ac_nos)."},
         "supply_gaps": [
-            {"item": "Industrial parks / IT SEZs by district", "status": "not yet sourced", "note": "To add from TGIIC and the Ministry of Commerce SEZ list, with links."},
-            {"item": "ITIs and skill centres by district", "status": "not yet sourced", "note": "To add from DGT NCVT MIS / Telangana Dept. of Employment & Training."},
+            {"item": "Industrial estates in Hyderabad district", "status": "partial", "note": "Sanathnagar, Azamabad and Chandulal Baradari are listed (full occupancy) but the profile gives no plot or acre figures."},
+            {"item": "Skill centres beyond ITIs", "status": "not yet sourced", "note": "TASK, NAC, Young India Skills University and polytechnic seats by seat — to add."},
+            {"item": "Current (2026) TSIIC occupancy", "status": "not yet sourced", "note": "Plot and acre figures are from the Feb 2019 district profile; newer TGIIC data not found."},
             {"item": "Large projects with construction jobs", "status": "not yet sourced", "note": "To link from Big Government Ventures once sourced."},
         ],
         "udyam_caveats": [
@@ -173,7 +204,8 @@ def main():
             "Employment is the number declared by the enterprise at registration (self-reported, not verified).",
             "Women-owned = owner gender recorded as female in the registration.",
         ] if udy else [],
-        "state": {"name": "Telangana", "coverage": f"{len(seats)} of 119 seats (our roll data)", **tot, "supply": supply_state},
+        "state": {"name": "Telangana", "coverage": f"{len(seats)} of 119 seats (our roll data)", **tot, "supply": supply_state,
+                  "supply_local": supply_summary(jobs_supply.ENTRIES)},
         "districts": dlist,
         "seats": seats,
     }

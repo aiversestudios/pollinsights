@@ -165,3 +165,5 @@ details summary { cursor:pointer; color:#8b949e; margin-top:.2rem; }
   .tp-section, .tp-point { break-inside: avoid-page; }
   .tp-booths { grid-template-columns: 1fr 1fr; }
 }
+/* P4: jobs supply status tags */
+.tag.ok { border-color:#3fb950; color:#3fb950; } .tag.warn { border-color:var(--warn); color:var(--warn); }
