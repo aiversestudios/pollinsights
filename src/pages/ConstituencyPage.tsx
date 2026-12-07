@@ -47,8 +47,9 @@ export default function ConstituencyPage() {
       <>
         <Breadcrumbs items={crumbs} />
         <section className="card">
+          <p className="eyebrow">Assembly constituency</p>
           <h1>{acNo} · {p.name} {p.reservation !== 'GEN' && <span className="tag">{p.reservation}</span>}</h1>
-          <p className="muted">Parliamentary constituency: {p.pc_name}</p>
+          <p className="lede">Parliamentary constituency: {p.pc_name}</p>
           <p className="nodata-msg">Voter data not yet added for this seat.</p>
         </section>
       </>
@@ -66,8 +67,9 @@ export default function ConstituencyPage() {
       <Breadcrumbs items={crumbs} />
       <section className="card head">
         <div>
+          <p className="eyebrow">Assembly constituency</p>
           <h1>{c.ac_no} · {titleCase(c.name)} {c.reservation !== 'GENERAL' && <span className="tag">{c.reservation}</span>}</h1>
-          <p className="muted">{c.district} district · Parliamentary constituency {c.parliamentary_constituency}</p>
+          <p className="lede">{c.district} district · Parliamentary constituency {c.parliamentary_constituency}</p>
         </div>
         <div className="minimap">{geo && <MapView geo={geo} values={{ [String(acNo)]: 1 }} idProp="ac_no" labelProp="name" height={140} highlight={String(acNo)} />}</div>
       </section>

@@ -7,10 +7,11 @@ import workerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?url'
 maplibregl.setWorkerUrl(new URL(workerUrl, window.location.href).href)
 import type { Geo } from '../types'
 import { NO_DATA, RAMP } from '../metrics'
+import { bg, gold, ink, mapLine } from '../theme'
 
 const STYLE = 'https://basemaps.cartocdn.com/gl/dark-matter-nolabels-gl-style/style.json'
 const FALLBACK: maplibregl.StyleSpecification = {
-  version: 8, sources: {}, layers: [{ id: 'bg', type: 'background', paint: { 'background-color': '#0e1116' } }],
+  version: 8, sources: {}, layers: [{ id: 'bg', type: 'background', paint: { 'background-color': bg } }],
 }
 
 interface Props {
@@ -67,9 +68,9 @@ export default function MapView({ geo, values, idProp, labelProp, onSelect, tool
       const steps: any[] = ['step', ['get', '_t'], NO_DATA, 0, RAMP[0]]
       RAMP.slice(1).forEach((c, i) => steps.push((i + 1) / RAMP.length, c))
       m.addLayer({ id: 'fill', type: 'fill', source: 'areas', paint: { 'fill-color': steps as any, 'fill-opacity': ['case', ['<', ['get', '_t'], 0], 0.55, 0.85] } })
-      m.addLayer({ id: 'line', type: 'line', source: 'areas', paint: { 'line-color': ['case', ['==', ['get', '_hl'], 1], '#ffcc66', '#7d8590'], 'line-width': ['case', ['==', ['get', '_hl'], 1], 2.5, 0.7] } })
+      m.addLayer({ id: 'line', type: 'line', source: 'areas', paint: { 'line-color': ['case', ['==', ['get', '_hl'], 1], gold, mapLine], 'line-width': ['case', ['==', ['get', '_hl'], 1], 2.5, 0.7] } })
       m.addLayer({ id: 'hover', type: 'line', source: 'areas', paint: { 'line-color': '#ffffff', 'line-width': 2 }, filter: ['==', ['get', '_id'], ''] })
-      m.addLayer({ id: 'label', type: 'symbol', source: 'areas', layout: { 'text-field': ['get', labelProp], 'text-size': 10, 'text-font': ['Montserrat Regular'] }, paint: { 'text-color': '#c9d1d9', 'text-halo-color': '#0e1116', 'text-halo-width': 1 } })
+      m.addLayer({ id: 'label', type: 'symbol', source: 'areas', layout: { 'text-field': ['get', labelProp], 'text-size': 10, 'text-font': ['Montserrat Regular'] }, paint: { 'text-color': ink, 'text-halo-color': bg, 'text-halo-width': 1 } })
     }
     m.on('style.load', setup)
     m.on('load', setup)

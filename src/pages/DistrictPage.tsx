@@ -38,7 +38,7 @@ export default function DistrictPage() {
       <div className="grid2">
         <section className="card">
           <div className="row between">
-            <h2>{dfeat.properties.name} — assembly constituencies</h2>
+            <div><p className="eyebrow">District</p><h2>{dfeat.properties.name} — assembly constituencies</h2></div>
             <label className="select">Colour by{' '}
               <select value={metric} onChange={e => setMetric(e.target.value)}>
                 {METRICS.map(x => <option key={x.key} value={x.key}>{x.label}</option>)}

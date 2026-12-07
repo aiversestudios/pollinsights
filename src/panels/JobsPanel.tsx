@@ -6,6 +6,7 @@ import { useAsync } from '../useAsync'
 import type { JobMetrics, JobsData, SupplySummary, Udyam } from '../types2'
 import { EstBadge, Empty, SourceLinks, tip } from './common'
 import Stat from '../components/Stat'
+import { axisStroke, cursorFill, gender, gridStroke, legendStyle } from '../theme'
 
 const SECTOR_LABEL: Record<string, string> = { urban: 'PLFS urban rates', total: 'PLFS rural+urban rates', rural: 'PLFS rural rates' }
 
@@ -82,13 +83,13 @@ function Level({ j, m, title, rows, rowLabel, udyam, udyamNote, sector, supply }
         <Cards m={m} />
         <ResponsiveContainer width="100%" height={Math.max(220, rows.length * 30)}>
           <BarChart data={chart} layout="vertical" margin={{ left: 30, right: 20 }}>
-            <CartesianGrid stroke="#21262d" horizontal={false} />
-            <XAxis type="number" stroke="#8b949e" tickFormatter={v => (v >= 1000 ? Math.round(v / 1000) + 'k' : String(v))} />
-            <YAxis type="category" dataKey="name" stroke="#8b949e" width={150} />
-            <Tooltip {...tip} cursor={{ fill: '#1c2330' }} formatter={(v: any) => fmt(Number(v))} />
-            <Legend wrapperStyle={{ color: '#c9d1d9' }} />
-            <Bar isAnimationActive={false} dataKey="men" stackId="a" name="Est. job-seekers, men 18–59" fill="#4f9fe0" />
-            <Bar isAnimationActive={false} dataKey="women" stackId="a" name="Est. job-seekers, women 18–59" fill="#e07fb0" radius={[0, 4, 4, 0]} />
+            <CartesianGrid stroke={gridStroke} horizontal={false} />
+            <XAxis type="number" stroke={axisStroke} tickFormatter={v => (v >= 1000 ? Math.round(v / 1000) + 'k' : String(v))} />
+            <YAxis type="category" dataKey="name" stroke={axisStroke} width={150} />
+            <Tooltip {...tip} cursor={{ fill: cursorFill }} formatter={(v: any) => fmt(Number(v))} />
+            <Legend wrapperStyle={legendStyle} />
+            <Bar isAnimationActive={false} dataKey="men" stackId="a" name="Est. job-seekers, men 18–59" fill={gender.men} />
+            <Bar isAnimationActive={false} dataKey="women" stackId="a" name="Est. job-seekers, women 18–59" fill={gender.women} radius={[0, 4, 4, 0]} />
           </BarChart>
         </ResponsiveContainer>
         <table className="mini">

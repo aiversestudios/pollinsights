@@ -4,12 +4,13 @@ import { fmtDate, loadPromisesRaw } from '../data'
 import { useAsync } from '../useAsync'
 import { Empty, SourceLinks, tip } from './common'
 import { normalizePromises, STATUS_LABEL, STATUS_ORDER, type Promise_ } from './promises'
+import { axisStroke, coral, cursorFill, dim, gold2, gridStroke, leaf, legendStyle, muted, sky } from '../theme'
 
 export const STATUS_COLOR: Record<string, string> = {
-  delivered: '#3fb950', partially_delivered: '#9bd36a', in_progress: '#58a6ff', stalled: '#f0883e', not_started: '#f85149', unknown: '#6e7681', unverified: '#a371f7', not_tracked: '#6e7681',
-  dropped: '#8b949e', withdrawn: '#8b949e',
+  delivered: leaf, partially_delivered: '#c9d97a', in_progress: sky, stalled: coral, not_started: '#d98a7a', unknown: dim, unverified: gold2, not_tracked: dim,
+  dropped: muted, withdrawn: muted,
 }
-export const StatusBadge = ({ s }: { s: string }) => <span className="status" style={{ borderColor: STATUS_COLOR[s] ?? '#6e7681', color: STATUS_COLOR[s] ?? '#c9d1d9' }}>{STATUS_LABEL[s] ?? s}</span>
+export const StatusBadge = ({ s }: { s: string }) => <span className="status" style={{ borderColor: STATUS_COLOR[s] ?? dim, color: STATUS_COLOR[s] ?? muted }}>{STATUS_LABEL[s] ?? s}</span>
 const cap = (s: string) => s.replace(/_/g, ' ').replace(/\b\w/g, c => c.toUpperCase())
 
 export default function PromisesPanel({ ac, seatName }: { ac?: number; seatName?: string }) {
@@ -44,11 +45,11 @@ export default function PromisesPanel({ ac, seatName }: { ac?: number; seatName?
         {score.length > 0 && (
           <ResponsiveContainer width="100%" height={Math.max(120, score.length * 46 + 40)}>
             <BarChart data={score} layout="vertical" margin={{ left: 20, right: 20 }}>
-              <CartesianGrid stroke="#21262d" horizontal={false} />
-              <XAxis type="number" stroke="#8b949e" allowDecimals={false} />
-              <YAxis type="category" dataKey="party" stroke="#8b949e" width={110} />
-              <Tooltip {...tip} cursor={{ fill: '#1c2330' }} />
-              <Legend wrapperStyle={{ color: '#c9d1d9' }} />
+              <CartesianGrid stroke={gridStroke} horizontal={false} />
+              <XAxis type="number" stroke={axisStroke} allowDecimals={false} />
+              <YAxis type="category" dataKey="party" stroke={axisStroke} width={110} />
+              <Tooltip {...tip} cursor={{ fill: cursorFill }} />
+              <Legend wrapperStyle={legendStyle} />
               {STATUS_ORDER.filter(s => totals.some(t => t.s === s)).map(s => <Bar key={s} dataKey={s} stackId="a" name={STATUS_LABEL[s]} fill={STATUS_COLOR[s]} />)}
             </BarChart>
           </ResponsiveContainer>
@@ -68,7 +69,7 @@ export default function PromisesPanel({ ac, seatName }: { ac?: number; seatName?
         </div>
         <div className="promises">
           {list.map(p => (
-            <article key={p.id} className="promise" style={{ borderLeftColor: STATUS_COLOR[p.status] ?? '#6e7681' }}>
+            <article key={p.id} className="promise" style={{ borderLeftColor: STATUS_COLOR[p.status] ?? dim }}>
               <div className="row between">
                 <div className="row"><span className="party">{p.party}</span><span className="chip">{cap(p.category)}</span>{p.seats.length > 0 ? <span className="chip">Seat {p.seats.join(', ')}</span> : <span className="chip">State-wide</span>}{p.election && <span className="muted small">{p.election}</span>}</div>
                 <StatusBadge s={p.status} />

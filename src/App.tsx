@@ -9,8 +9,9 @@ export default function App() {
   return (
     <HashRouter>
       <header className="top">
-        <Link to="/" className="brand">Telangana <span>Poll Insights</span></Link>
-        <span className="muted small">Booth-level aggregates only · no individual voter data</span>
+        <p className="eyebrow">Telangana</p>
+        <Link to="/" className="brand">Poll Insights</Link>
+        <p className="lede">Booth-level aggregates only · no individual voter data</p>
       </header>
       <main>
         <Routes>

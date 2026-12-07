@@ -4,10 +4,11 @@ import 'maplibre-gl/dist/maplibre-gl.css'
 import type { Booth, Geo } from '../types'
 import { NO_DATA, RAMP } from '../metrics'
 import { fmt, getOptionalJSON, pct } from '../data'
+import { bg, gold, ink, line, mapFill, muted } from '../theme'
 
 const STYLE = 'https://basemaps.cartocdn.com/gl/dark-matter-gl-style/style.json'
 const FALLBACK: maplibregl.StyleSpecification = {
-  version: 8, sources: {}, layers: [{ id: 'bg', type: 'background', paint: { 'background-color': '#0e1116' } }],
+  version: 8, sources: {}, layers: [{ id: 'bg', type: 'background', paint: { 'background-color': bg } }],
 }
 
 export interface BoothPoint { part_no: number; lon: number; lat: number; precision: 'building' | 'locality' | 'area' | 'seat'; matched: string; osm: string }
@@ -81,8 +82,8 @@ export default function BoothMap({ geo, booths, points, onSelect, height = 520 }
     const setup = () => {
       if (mp.getSource('seat')) return
       mp.addSource('seat', { type: 'geojson', data: geo as any })
-      mp.addLayer({ id: 'seat-fill', type: 'fill', source: 'seat', paint: { 'fill-color': '#1b2a3a', 'fill-opacity': 0.25 } })
-      mp.addLayer({ id: 'seat-line', type: 'line', source: 'seat', paint: { 'line-color': '#ffcc66', 'line-width': 2 } })
+      mp.addLayer({ id: 'seat-fill', type: 'fill', source: 'seat', paint: { 'fill-color': mapFill, 'fill-opacity': 0.25 } })
+      mp.addLayer({ id: 'seat-line', type: 'line', source: 'seat', paint: { 'line-color': gold, 'line-width': 2 } })
       mp.addSource('booths', { type: 'geojson', data: data as any })
       const steps: any[] = ['step', ['get', 't'], NO_DATA, 0, RAMP[0]]
       RAMP.slice(1).forEach((c, i) => steps.push((i + 1) / RAMP.length, c))
@@ -90,7 +91,7 @@ export default function BoothMap({ geo, booths, points, onSelect, height = 520 }
         id: 'dots', type: 'circle', source: 'booths', paint: {
           'circle-color': steps as any,
           'circle-radius': ['interpolate', ['linear'], ['zoom'], 10, 3, 13, 5, 16, 9],
-          'circle-stroke-color': ['match', ['get', 'prec'], 'building', '#e6edf3', 'locality', '#8b949e', '#6e7681'],
+          'circle-stroke-color': ['match', ['get', 'prec'], 'building', ink, 'locality', muted, line],
           'circle-stroke-width': ['match', ['get', 'prec'], 'building', 1.2, 0.6],
           'circle-opacity': ['match', ['get', 'prec'], 'area', 0.7, 'seat', 0.45, 0.95],
         },

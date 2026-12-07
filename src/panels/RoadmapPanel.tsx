@@ -9,10 +9,10 @@ interface Item { label?: string; rationale?: string; costBasis?: string; id: str
   cost?: string; costCrore?: number; sources: Src[]; costSources: Src[]; status?: string; seats: number[] }
 
 const LANES = [
-  { id: '100d', label: '100 days', sub: 'Day 1 – 100', glow: '#3fb9a0' },
-  { id: '365d', label: '365 days', sub: 'Day 101 – 365', glow: '#58a6ff' },
-  { id: '1000d', label: '1000 days', sub: 'Day 366 – 1000', glow: '#b07fe0' },
-  { id: 'unscheduled', label: 'To be scheduled', sub: 'Timeline needs internal review', glow: '#d6b15c' },
+  { id: '100d', label: '100 days', sub: 'Day 1 – 100', glow: '#8fd19a' },
+  { id: '365d', label: '365 days', sub: 'Day 101 – 365', glow: '#9fd4e4' },
+  { id: '1000d', label: '1000 days', sub: 'Day 366 – 1000', glow: '#f2c14e' },
+  { id: 'unscheduled', label: 'To be scheduled', sub: 'Timeline needs internal review', glow: '#e7a090' },
 ] as const
 const arr = (v: any): any[] => (Array.isArray(v) ? v : [])
 const srcs = (v: any): Src[] => arr(v).map(x => (typeof x === 'string' ? { url: x } : x))

@@ -5,6 +5,7 @@ import { useAsync } from '../useAsync'
 import type { IssueScope, IssuesLatest } from '../types2'
 import { CAT_COLORS, Change, Empty, tip } from './common'
 import Stat from '../components/Stat'
+import { axisStroke, cursorFill, gridStroke, ink, legendStyle, sky } from '../theme'
 
 export default function IssuesPanel({ ac, seatName }: { ac?: number; seatName?: string }) {
   const q = useAsync(loadIssues, [])
@@ -49,12 +50,12 @@ function IssuesView({ d, scope, title, isSeat }: { d: IssuesLatest; scope: Issue
           {top.length === 0 ? <p className="muted">No tagged headlines this week.</p> : (
             <ResponsiveContainer width="100%" height={Math.max(180, top.length * 34)}>
               <BarChart data={top} layout="vertical" margin={{ left: 20, right: 30 }}>
-                <CartesianGrid stroke="#21262d" horizontal={false} />
-                <XAxis type="number" stroke="#8b949e" allowDecimals={false} />
-                <YAxis type="category" dataKey="label" stroke="#8b949e" width={130} />
-                <Tooltip {...tip} cursor={{ fill: '#1c2330' }} />
-                <Bar dataKey="n" name="Headlines" radius={[0, 4, 4, 0]} fill="#3a95b8" isAnimationActive={false}
-                  shape={(p: any) => <rect x={p.x} y={p.y} width={p.width} height={p.height} rx={4} fill={CAT_COLORS[p.payload.id] ?? '#3a95b8'} />} />
+                <CartesianGrid stroke={gridStroke} horizontal={false} />
+                <XAxis type="number" stroke={axisStroke} allowDecimals={false} />
+                <YAxis type="category" dataKey="label" stroke={axisStroke} width={130} />
+                <Tooltip {...tip} cursor={{ fill: cursorFill }} />
+                <Bar dataKey="n" name="Headlines" radius={[0, 4, 4, 0]} fill={sky} isAnimationActive={false}
+                  shape={(p: any) => <rect x={p.x} y={p.y} width={p.width} height={p.height} rx={4} fill={CAT_COLORS[p.payload.id] ?? sky} />} />
               </BarChart>
             </ResponsiveContainer>
           )}
@@ -77,15 +78,15 @@ function IssuesView({ d, scope, title, isSeat }: { d: IssuesLatest; scope: Issue
           </div>
           <ResponsiveContainer width="100%" height={260}>
             <LineChart data={trend} margin={{ left: 0, right: 16, top: 8 }}>
-              <CartesianGrid stroke="#21262d" vertical={false} />
-              <XAxis dataKey="label" stroke="#8b949e" />
-              <YAxis stroke="#8b949e" allowDecimals={false} />
+              <CartesianGrid stroke={gridStroke} vertical={false} />
+              <XAxis dataKey="label" stroke={axisStroke} />
+              <YAxis stroke={axisStroke} allowDecimals={false} />
               <Tooltip {...tip} />
-              <Legend wrapperStyle={{ color: '#c9d1d9' }} />
+              <Legend wrapperStyle={legendStyle} />
               {trendCat === 'n_gn'
                 ? top.slice(0, 4).map(c => <Line key={c.id} type="monotone" dataKey={c.id} name={c.label} stroke={CAT_COLORS[c.id]} strokeWidth={1.5} dot={false} />)
                 : null}
-              <Line isAnimationActive={false} type="monotone" dataKey={trendCat} name={trendCat === 'n_gn' ? 'All headlines' : labelOf(trendCat)} stroke={trendCat === 'n_gn' ? '#e6edf3' : CAT_COLORS[trendCat]} strokeWidth={2.5} dot={{ r: 3 }} />
+              <Line isAnimationActive={false} type="monotone" dataKey={trendCat} name={trendCat === 'n_gn' ? 'All headlines' : labelOf(trendCat)} stroke={trendCat === 'n_gn' ? ink : CAT_COLORS[trendCat]} strokeWidth={2.5} dot={{ r: 3 }} />
             </LineChart>
           </ResponsiveContainer>
           <p className="muted small">Weekly counts of headlines found by Google News search (comparable across weeks). {d.weeks.some(w => w.backfilled) ? 'Some earlier weeks were back-filled with dated searches. ' : ''}{d.weeks.length < 3 ? `Only ${d.weeks.length} week(s) collected so far — the trend grows by one point every Sunday. ` : ''}{!cw.complete ? 'The latest week is week-to-date.' : ''}</p>

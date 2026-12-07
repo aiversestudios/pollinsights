@@ -6,6 +6,7 @@ import { fmtDate, fmtDateTime, getOptionalJSON } from '../data'
 import { useAsync } from '../useAsync'
 import { Empty, SourceLinks } from './common'
 import { StatusBadge } from './PromisesPanel'
+import { coral, dim, gold, leaf, muted, sky } from '../theme'
 
 export type Lang = 'en' | 'te' | 'hi'
 type T = Partial<Record<Lang, string>>
@@ -55,7 +56,7 @@ const STATUS_T: Record<string, Record<Lang, string>> = {
 }
 const tx = (t: T | undefined | null, l: Lang) => (t ? t[l] ?? t.en ?? '' : '')
 const ui = (k: string, l: Lang) => UI[k]?.[l] ?? UI[k]?.en ?? k
-const Status = ({ s, l }: { s?: string; l: Lang }) => (s ? (l === 'en' ? <StatusBadge s={s} /> : <span className="status" style={{ borderColor: '#6e7681', color: '#c9d1d9' }}>{STATUS_T[s]?.[l] ?? s}</span>) : null)
+const Status = ({ s, l }: { s?: string; l: Lang }) => (s ? (l === 'en' ? <StatusBadge s={s} /> : <span className="status" style={{ borderColor: dim, color: muted }}>{STATUS_T[s]?.[l] ?? s}</span>) : null)
 
 export function useLang(available: Lang[]): [Lang, (l: Lang) => void] {
   const [l, setL] = useState<Lang>(() => (localStorage.getItem('tp-lang') as Lang) || 'en')
@@ -332,7 +333,7 @@ function StateTalkingPoints() {
   const total = useMemo(() => (sc ? Object.values(sc.counts as Record<string, number>).reduce((a, b) => a + b, 0) : 0), [sc])
   if (q.data === undefined && !q.error) return <div className="loading">Loading talking points…</div>
   if (!d) return <Empty title="Talking Points">Not generated yet. Run <code>python3 pipeline/build_talking_points.py</code>.</Empty>
-  const COLORS: Record<string, string> = { delivered: '#3fb950', partial: '#d6b15c', in_progress: '#58a6ff', stalled: '#f0883e', not_started: '#f85149', unverified: '#6e7681' }
+  const COLORS: Record<string, string> = { delivered: leaf, partial: gold, in_progress: sky, stalled: coral, not_started: '#d98a7a', unverified: dim }
   const stateText = () => [`Telangana — statewide themes`, `Generated from data as of ${fmtDateTime(d.data_as_of.issues)}`, '',
     ...d.themes.flatMap((t: any, i: number) => [`${i + 1}. ${tx(t.text, l)}`, ...t.points.map((p: Point) => `   - ${tx(p.text, l)}`), ...t.headlines.map((h: Head) => `   · ${h.title} ${h.url}`)])].join('\n')
   return (
@@ -365,7 +366,7 @@ function StateTalkingPoints() {
       <div className="grid2">
         <section className="card tp-section">
           <h2>Promise scorecard — {sc.party} 2023 manifesto (ruling party)</h2>
-          <div className="tp-score">{Object.entries(sc.counts as Record<string, number>).map(([k, v]) => <div key={k} style={{ flex: v, background: COLORS[k] ?? '#6e7681' }} title={`${k}: ${v}`} />)}</div>
+          <div className="tp-score">{Object.entries(sc.counts as Record<string, number>).map(([k, v]) => <div key={k} style={{ flex: v, background: COLORS[k] ?? dim }} title={`${k}: ${v}`} />)}</div>
           <div className="row" style={{ margin: '.5rem 0' }}>{Object.entries(sc.counts as Record<string, number>).map(([k, v]) => <span key={k} className="row" style={{ gap: '.3rem' }}><Status s={k} l={l} /><b>{v}</b></span>)}<span className="muted small">of {total} tracked</span></div>
           <table className="mini"><tbody>
             {sc.items.map((it: any) => <tr key={it.ref}><td lang={l}>{tx(it.label, l)}</td><td><Status s={it.status} l={l} /></td><td><SourceLinks sources={it.sources} label="" /></td></tr>)}

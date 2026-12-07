@@ -7,5 +7,5 @@ export const METRICS: Metric[] = [
   { key: 'senior_share', label: 'Seniors (60+) share', kind: 'share' },
   { key: 'booth_count', label: 'Booths', kind: 'count' },
 ]
-export const RAMP = ['#1d3b5c', '#24577f', '#2b75a0', '#3a95b8', '#5bb5c8', '#8fd3d0', '#c9eedb']
-export const NO_DATA = '#2a2d34'
+export const RAMP = ['#16343c', '#1a5560', '#24717a', '#3d7c72', '#c9841a', '#f0b429', '#f2c14e']
+export const NO_DATA = '#0c1c20'

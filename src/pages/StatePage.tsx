@@ -32,7 +32,7 @@ export default function StatePage() {
       <div className="grid2">
         <section className="card">
           <div className="row between">
-            <h2>Districts</h2>
+            <div><p className="eyebrow">Statewide</p><h2>Districts</h2></div>
             <label className="select">Colour by{' '}
               <select value={metric} onChange={e => setMetric(e.target.value)}>
                 {METRICS.map(x => <option key={x.key} value={x.key}>{x.label}</option>)}
@@ -50,6 +50,7 @@ export default function StatePage() {
         </section>
         <aside className="col">
           <section className="card">
+            <p className="eyebrow">Coverage</p>
             <h2>Telangana — roll coverage</h2>
             <div className="stats">
               <Stat label="Voters in our data" value={fmt(s.voters)} sub={`${s.coverage.constituencies_with_data} of ${s.coverage.constituencies_total} seats`} />
